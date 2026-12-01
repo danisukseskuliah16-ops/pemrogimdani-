@@ -1,0 +1,238 @@
+{
+  "id": "08_bone_serpent",
+  "name": "Spine Naga Serpent",
+  "role": "Slithering Vertebra Pit Fiend",
+  "description": "Ular naga kerangka dengan tudung tulang rusuk melebar, ekor tulang belakang panjang, dan semburan bisa.",
+  "native_frame_size": [
+    48,
+    48
+  ],
+  "upscaled_frame_size": [
+    128,
+    128
+  ],
+  "animations": {
+    "idle_right": {
+      "row_index_in_spritesheet": 0,
+      "frame_count": 4,
+      "fps": 6,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_01.png",
+        "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_02.png",
+        "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_03.png",
+        "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_04.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_01.png",
+        "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_02.png",
+        "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_03.png",
+        "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_04.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_idle_right.gif"
+    },
+    "idle_left": {
+      "row_index_in_spritesheet": 1,
+      "frame_count": 4,
+      "fps": 6,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_01.png",
+        "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_02.png",
+        "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_03.png",
+        "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_04.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_01.png",
+        "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_02.png",
+        "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_03.png",
+        "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_04.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_idle_left.gif"
+    },
+    "walk_right": {
+      "row_index_in_spritesheet": 2,
+      "frame_count": 6,
+      "fps": 10,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_01.png",
+        "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_02.png",
+        "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_03.png",
+        "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_04.png",
+        "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_05.png",
+        "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_01.png",
+        "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_02.png",
+        "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_03.png",
+        "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_04.png",
+        "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_05.png",
+        "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_walk_right.gif"
+    },
+    "walk_left": {
+      "row_index_in_spritesheet": 3,
+      "frame_count": 6,
+      "fps": 10,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_01.png",
+        "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_02.png",
+        "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_03.png",
+        "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_04.png",
+        "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_05.png",
+        "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_01.png",
+        "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_02.png",
+        "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_03.png",
+        "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_04.png",
+        "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_05.png",
+        "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_walk_left.gif"
+    },
+    "attack_right": {
+      "row_index_in_spritesheet": 4,
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_01.png",
+        "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_02.png",
+        "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_03.png",
+        "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_04.png",
+        "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_05.png",
+        "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_01.png",
+        "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_02.png",
+        "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_03.png",
+        "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_04.png",
+        "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_05.png",
+        "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_attack_right.gif"
+    },
+    "attack_left": {
+      "row_index_in_spritesheet": 5,
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_01.png",
+        "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_02.png",
+        "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_03.png",
+        "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_04.png",
+        "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_05.png",
+        "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_01.png",
+        "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_02.png",
+        "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_03.png",
+        "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_04.png",
+        "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_05.png",
+        "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_attack_left.gif"
+    },
+    "skill_right": {
+      "row_index_in_spritesheet": 6,
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_01.png",
+        "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_02.png",
+        "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_03.png",
+        "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_04.png",
+        "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_05.png",
+        "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_01.png",
+        "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_02.png",
+        "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_03.png",
+        "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_04.png",
+        "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_05.png",
+        "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_skill_right.gif"
+    },
+    "skill_left": {
+      "row_index_in_spritesheet": 7,
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_01.png",
+        "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_02.png",
+        "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_03.png",
+        "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_04.png",
+        "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_05.png",
+        "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_01.png",
+        "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_02.png",
+        "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_03.png",
+        "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_04.png",
+        "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_05.png",
+        "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_skill_left.gif"
+    },
+    "death_right": {
+      "row_index_in_spritesheet": 8,
+      "frame_count": 6,
+      "fps": 8,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/death_right/08_bone_serpent_death_right_frame_01.png",
+        "frames_128x128/death_right/08_bone_serpent_death_right_frame_02.png",
+        "frames_128x128/death_right/08_bone_serpent_death_right_frame_03.png",
+        "frames_128x128/death_right/08_bone_serpent_death_right_frame_04.png",
+        "frames_128x128/death_right/08_bone_serpent_death_right_frame_05.png",
+        "frames_128x128/death_right/08_bone_serpent_death_right_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_01.png",
+        "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_02.png",
+        "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_03.png",
+        "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_04.png",
+        "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_05.png",
+        "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_death_right.gif"
+    },
+    "death_left": {
+      "row_index_in_spritesheet": 9,
+      "frame_count": 6,
+      "fps": 8,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/death_left/08_bone_serpent_death_left_frame_01.png",
+        "frames_128x128/death_left/08_bone_serpent_death_left_frame_02.png",
+        "frames_128x128/death_left/08_bone_serpent_death_left_frame_03.png",
+        "frames_128x128/death_left/08_bone_serpent_death_left_frame_04.png",
+        "frames_128x128/death_left/08_bone_serpent_death_left_frame_05.png",
+        "frames_128x128/death_left/08_bone_serpent_death_left_frame_06.png"
+      ],
+      "frames_48x48": [
+        "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_01.png",
+        "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_02.png",
+        "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_03.png",
+        "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_04.png",
+        "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_05.png",
+        "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_bone_serpent_death_left.gif"
+    }
+  }
+}

@@ -1,0 +1,2108 @@
+fileFormatVersion: 2
+guid: 847f049e859ed67488147e86f747dcd4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4792122236778674501
+    second: sheet_03_forest_trees_and_vines_pixel1x_0
+  - first:
+      213: 6697955934319629854
+    second: sheet_03_forest_trees_and_vines_pixel1x_1
+  - first:
+      213: -7176570027539520531
+    second: sheet_03_forest_trees_and_vines_pixel1x_2
+  - first:
+      213: 8063215156540873632
+    second: sheet_03_forest_trees_and_vines_pixel1x_3
+  - first:
+      213: 6011682179034293759
+    second: sheet_03_forest_trees_and_vines_pixel1x_4
+  - first:
+      213: 6405838532354896959
+    second: sheet_03_forest_trees_and_vines_pixel1x_5
+  - first:
+      213: -8057616882454525066
+    second: sheet_03_forest_trees_and_vines_pixel1x_6
+  - first:
+      213: 2085147199238611585
+    second: sheet_03_forest_trees_and_vines_pixel1x_7
+  - first:
+      213: 2617226508003869879
+    second: sheet_03_forest_trees_and_vines_pixel1x_8
+  - first:
+      213: 7596352107551924592
+    second: sheet_03_forest_trees_and_vines_pixel1x_9
+  - first:
+      213: 3936783953561541799
+    second: sheet_03_forest_trees_and_vines_pixel1x_10
+  - first:
+      213: 3263405598662598127
+    second: sheet_03_forest_trees_and_vines_pixel1x_11
+  - first:
+      213: 2381423498133947621
+    second: sheet_03_forest_trees_and_vines_pixel1x_12
+  - first:
+      213: -2901030022560661671
+    second: sheet_03_forest_trees_and_vines_pixel1x_13
+  - first:
+      213: -1907002366195956547
+    second: sheet_03_forest_trees_and_vines_pixel1x_14
+  - first:
+      213: 595318404636111705
+    second: sheet_03_forest_trees_and_vines_pixel1x_15
+  - first:
+      213: 6890161744643149810
+    second: sheet_03_forest_trees_and_vines_pixel1x_16
+  - first:
+      213: 1047652058445892420
+    second: sheet_03_forest_trees_and_vines_pixel1x_17
+  - first:
+      213: -9105835916404663411
+    second: sheet_03_forest_trees_and_vines_pixel1x_18
+  - first:
+      213: -5902797615865424710
+    second: sheet_03_forest_trees_and_vines_pixel1x_19
+  - first:
+      213: 3960513371880489959
+    second: sheet_03_forest_trees_and_vines_pixel1x_20
+  - first:
+      213: -9026260437847523447
+    second: sheet_03_forest_trees_and_vines_pixel1x_21
+  - first:
+      213: -3963152107320913239
+    second: sheet_03_forest_trees_and_vines_pixel1x_22
+  - first:
+      213: -3848830050607396779
+    second: sheet_03_forest_trees_and_vines_pixel1x_23
+  - first:
+      213: -430232358770930447
+    second: sheet_03_forest_trees_and_vines_pixel1x_24
+  - first:
+      213: 2575121616975579883
+    second: sheet_03_forest_trees_and_vines_pixel1x_25
+  - first:
+      213: 4243193597226109546
+    second: sheet_03_forest_trees_and_vines_pixel1x_26
+  - first:
+      213: 2399054538549472754
+    second: sheet_03_forest_trees_and_vines_pixel1x_27
+  - first:
+      213: 4353882862117750140
+    second: sheet_03_forest_trees_and_vines_pixel1x_28
+  - first:
+      213: 5414259712741087539
+    second: sheet_03_forest_trees_and_vines_pixel1x_29
+  - first:
+      213: -4932467410942412076
+    second: sheet_03_forest_trees_and_vines_pixel1x_30
+  - first:
+      213: 3193504211027026005
+    second: sheet_03_forest_trees_and_vines_pixel1x_31
+  - first:
+      213: 1459318220500925315
+    second: sheet_03_forest_trees_and_vines_pixel1x_32
+  - first:
+      213: 4643126160093862429
+    second: sheet_03_forest_trees_and_vines_pixel1x_33
+  - first:
+      213: 2399130888735415172
+    second: sheet_03_forest_trees_and_vines_pixel1x_34
+  - first:
+      213: 4272183198370075346
+    second: sheet_03_forest_trees_and_vines_pixel1x_35
+  - first:
+      213: -6104156972218323664
+    second: sheet_03_forest_trees_and_vines_pixel1x_36
+  - first:
+      213: 7643340266983709685
+    second: sheet_03_forest_trees_and_vines_pixel1x_37
+  - first:
+      213: 7665809254317082597
+    second: sheet_03_forest_trees_and_vines_pixel1x_38
+  - first:
+      213: -8161218059132293998
+    second: sheet_03_forest_trees_and_vines_pixel1x_39
+  - first:
+      213: 7766869099002732879
+    second: sheet_03_forest_trees_and_vines_pixel1x_40
+  - first:
+      213: 4986187768065174695
+    second: sheet_03_forest_trees_and_vines_pixel1x_41
+  - first:
+      213: 3893837135591249567
+    second: sheet_03_forest_trees_and_vines_pixel1x_42
+  - first:
+      213: -8935716425779069443
+    second: sheet_03_forest_trees_and_vines_pixel1x_43
+  - first:
+      213: 3777340810001401806
+    second: sheet_03_forest_trees_and_vines_pixel1x_44
+  - first:
+      213: 7406243541196239422
+    second: sheet_03_forest_trees_and_vines_pixel1x_45
+  - first:
+      213: -3763899937525027116
+    second: sheet_03_forest_trees_and_vines_pixel1x_46
+  - first:
+      213: 5482058817962305321
+    second: sheet_03_forest_trees_and_vines_pixel1x_47
+  - first:
+      213: -2923789798125463049
+    second: sheet_03_forest_trees_and_vines_pixel1x_48
+  - first:
+      213: -6379433412241524520
+    second: sheet_03_forest_trees_and_vines_pixel1x_49
+  - first:
+      213: -5996615511814502425
+    second: sheet_03_forest_trees_and_vines_pixel1x_50
+  - first:
+      213: -7682137958744115628
+    second: sheet_03_forest_trees_and_vines_pixel1x_51
+  - first:
+      213: -5377726428165724417
+    second: sheet_03_forest_trees_and_vines_pixel1x_52
+  - first:
+      213: 5852405794108520892
+    second: sheet_03_forest_trees_and_vines_pixel1x_53
+  - first:
+      213: 2768140908261904156
+    second: sheet_03_forest_trees_and_vines_pixel1x_54
+  - first:
+      213: 5208318208227855698
+    second: sheet_03_forest_trees_and_vines_pixel1x_55
+  - first:
+      213: -6581447499442391481
+    second: sheet_03_forest_trees_and_vines_pixel1x_56
+  - first:
+      213: -3108904988040027963
+    second: sheet_03_forest_trees_and_vines_pixel1x_57
+  - first:
+      213: -2273070595786893546
+    second: sheet_03_forest_trees_and_vines_pixel1x_58
+  - first:
+      213: 2005635533996712200
+    second: sheet_03_forest_trees_and_vines_pixel1x_59
+  - first:
+      213: -2980921077148512582
+    second: sheet_03_forest_trees_and_vines_pixel1x_60
+  - first:
+      213: 7689726939294144531
+    second: sheet_03_forest_trees_and_vines_pixel1x_61
+  - first:
+      213: -4978525410064782185
+    second: sheet_03_forest_trees_and_vines_pixel1x_62
+  - first:
+      213: -2437585508664248650
+    second: sheet_03_forest_trees_and_vines_pixel1x_63
+  - first:
+      213: -5509832307102548244
+    second: sheet_03_forest_trees_and_vines_pixel1x_64
+  - first:
+      213: 5811307664608178287
+    second: sheet_03_forest_trees_and_vines_pixel1x_65
+  - first:
+      213: 5229762891396035822
+    second: sheet_03_forest_trees_and_vines_pixel1x_66
+  - first:
+      213: -2875121374242700618
+    second: sheet_03_forest_trees_and_vines_pixel1x_67
+  - first:
+      213: 4368726698661757823
+    second: sheet_03_forest_trees_and_vines_pixel1x_68
+  - first:
+      213: 6711844798350742157
+    second: sheet_03_forest_trees_and_vines_pixel1x_69
+  - first:
+      213: -8680480202576646581
+    second: sheet_03_forest_trees_and_vines_pixel1x_70
+  - first:
+      213: 8566215005987232059
+    second: sheet_03_forest_trees_and_vines_pixel1x_71
+  - first:
+      213: -5617308139472809336
+    second: sheet_03_forest_trees_and_vines_pixel1x_72
+  - first:
+      213: -388197966301518843
+    second: sheet_03_forest_trees_and_vines_pixel1x_73
+  - first:
+      213: -4752357659615018939
+    second: sheet_03_forest_trees_and_vines_pixel1x_74
+  - first:
+      213: 6733549750222649497
+    second: sheet_03_forest_trees_and_vines_pixel1x_75
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 322
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb68e842736fe7db0800000000000000
+      internalID: -4792122236778674501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 322
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16575a5f6be3fc50800000000000000
+      internalID: 6697955934319629854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_2
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 322
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3aac24593b76c90800000000000000
+      internalID: -7176570027539520531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_3
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 322
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab1a21d67b46ef60800000000000000
+      internalID: 8063215156540873632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_4
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 322
+        width: 55
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff5a2ef2719cd6350800000000000000
+      internalID: 6011682179034293759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_5
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 322
+        width: 48
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34f581a43c16e850800000000000000
+      internalID: 6405838532354896959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_6
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 258
+        width: 96
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b8b11f2289d2090800000000000000
+      internalID: -8057616882454525066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_7
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 257
+        width: 133
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182a403845eefec10800000000000000
+      internalID: 2085147199238611585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_8
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 257
+        width: 113
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b48e4274a1425420800000000000000
+      internalID: 2617226508003869879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_9
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 258
+        width: 55
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0712c6f9ef9ab6960800000000000000
+      internalID: 7596352107551924592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_10
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 259
+        width: 56
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac5e75d52442a630800000000000000
+      internalID: 3936783953561541799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_11
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 258
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed1e4a0a12f94d20800000000000000
+      internalID: 3263405598662598127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_12
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 259
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4ca02ed048c0120800000000000000
+      internalID: 2381423498133947621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_13
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 260
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95f378690987db7d0800000000000000
+      internalID: -2901030022560661671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_14
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 258
+        width: 52
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db48f01a377f885e0800000000000000
+      internalID: -1907002366195956547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 214
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95376945feef24800800000000000000
+      internalID: 595318404636111705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 215
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffc072e995ce9f50800000000000000
+      internalID: 6890161744643149810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_17
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 195
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bcfd71ff10a8e00800000000000000
+      internalID: 1047652058445892420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_18
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 225
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bd4b39a7291a180800000000000000
+      internalID: -9105835916404663411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_19
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 192
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4915db7dc051ea0800000000000000
+      internalID: -5902797615865424710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_20
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 192
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e30f139de196f630800000000000000
+      internalID: 3960513371880489959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_21
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 192
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fbfe774f74cb280800000000000000
+      internalID: -9026260437847523447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_22
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 192
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2db44f72e0009c0800000000000000
+      internalID: -3963152107320913239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_23
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 193
+        width: 48
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55882b00675369ac0800000000000000
+      internalID: -3848830050607396779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_24
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 194
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc849cf2f1870af0800000000000000
+      internalID: -430232358770930447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_25
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 192
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea4241977bacb320800000000000000
+      internalID: 2575121616975579883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_26
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 192
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6acfd3681ad2ea30800000000000000
+      internalID: 4243193597226109546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_27
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 193
+        width: 55
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fda70f54672b4120800000000000000
+      internalID: 2399054538549472754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_28
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 192
+        width: 56
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75803e25691c6c30800000000000000
+      internalID: 4353882862117750140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_29
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 195
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33914a3d580532b40800000000000000
+      internalID: 5414259712741087539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_30
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 194
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da3698e50b5c8bb0800000000000000
+      internalID: -4932467410942412076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_31
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 195
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550eaf6f82b915c20800000000000000
+      internalID: 3193504211027026005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_32
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 127
+        width: 22
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b7633903a804410800000000000000
+      internalID: 1459318220500925315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_33
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 127
+        width: 22
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ad7bb64a2bf6040800000000000000
+      internalID: 4643126160093862429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_34
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 127
+        width: 21
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bddb805dc6b4120800000000000000
+      internalID: 2399130888735415172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_35
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 127
+        width: 21
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d29d32ebf7d94b30800000000000000
+      internalID: 4272183198370075346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_36
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 162
+        width: 58
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03de3b1339da94ba0800000000000000
+      internalID: -6104156972218323664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_37
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 151
+        width: 58
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fbd0070a79921a60800000000000000
+      internalID: 7643340266983709685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_38
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 128
+        width: 58
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7c87fc6ec626a60800000000000000
+      internalID: 7665809254317082597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_39
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 128
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29caaea4a678dbe80800000000000000
+      internalID: -8161218059132293998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_40
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 129
+        width: 47
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41240f7b4679cb60800000000000000
+      internalID: 7766869099002732879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_41
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 128
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac2cea6b5f723540800000000000000
+      internalID: 4986187768065174695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_42
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 128
+        width: 52
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9614209e30b90630800000000000000
+      internalID: 3893837135591249567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_43
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 128
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdb0d31145fdf380800000000000000
+      internalID: -8935716425779069443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_44
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 129
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec748b7147fcb6430800000000000000
+      internalID: 3777340810001401806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_45
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 128
+        width: 56
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e327801c24348c660800000000000000
+      internalID: 7406243541196239422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_46
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 129
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dea4b5e2f0f3cbc0800000000000000
+      internalID: -3763899937525027116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_47
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 129
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927e072237f241c40800000000000000
+      internalID: 5482058817962305321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_48
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 64
+        width: 22
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f912d46bac9c67d0800000000000000
+      internalID: -2923789798125463049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_49
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 64
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8f51b7c13b777a0800000000000000
+      internalID: -6379433412241524520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_50
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e703b3a6fdb7cca0800000000000000
+      internalID: -5996615511814502425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_51
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 64
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456338d6a30936590800000000000000
+      internalID: -7682137958744115628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_52
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 67
+        width: 55
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6a3f55e4a7e55b0800000000000000
+      internalID: -5377726428165724417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_53
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 64
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9b647ff0ce73150800000000000000
+      internalID: 5852405794108520892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_54
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 63
+        width: 53
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f8d256d796a6620800000000000000
+      internalID: 2768140908261904156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_55
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 64
+        width: 35
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25dce96c0d9a74840800000000000000
+      internalID: 5208318208227855698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_56
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 71
+        width: 18
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7467ad78e500aa4a0800000000000000
+      internalID: -6581447499442391481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_57
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 64
+        width: 58
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c02f639263fad4d0800000000000000
+      internalID: -3108904988040027963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_58
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 65
+        width: 56
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6179cbc165e6470e0800000000000000
+      internalID: -2273070595786893546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_59
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 64
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80166c054e275db10800000000000000
+      internalID: 2005635533996712200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_60
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 65
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe861de214a1a6d0800000000000000
+      internalID: -2980921077148512582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_61
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 66
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318116cc8e567ba60800000000000000
+      internalID: 7689726939294144531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_62
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 65
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c25d35489b8eab0800000000000000
+      internalID: -4978525410064782185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_63
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 0
+        width: 21
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b67d6e05e4fb2ed0800000000000000
+      internalID: -2437585508664248650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_64
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 0
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee7e2385b42983b0800000000000000
+      internalID: -5509832307102548244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_65
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 19
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60b9750889e5a050800000000000000
+      internalID: 5811307664608178287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_66
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 0
+        width: 18
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee43e2924a9d39840800000000000000
+      internalID: 5229762891396035822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_67
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 42
+        width: 58
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b2812ad7548918d0800000000000000
+      internalID: -2875121374242700618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_68
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 42
+        width: 58
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73cf7239c5d0ac30800000000000000
+      internalID: 4368726698661757823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_69
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 0
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82df318843452d50800000000000000
+      internalID: 6711844798350742157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_70
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 2
+        width: 57
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4eab953f3db88780800000000000000
+      internalID: -8680480202576646581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_71
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 0
+        width: 57
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b395d75892f41e670800000000000000
+      internalID: 8566215005987232059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_72
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88210d842005b02b0800000000000000
+      internalID: -5617308139472809336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_73
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 1
+        width: 57
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504a114a108dc9af0800000000000000
+      internalID: -388197966301518843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_74
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 0
+        width: 58
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5404a0d33eb3c0eb0800000000000000
+      internalID: -4752357659615018939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_03_forest_trees_and_vines_pixel1x_75
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 0
+        width: 116
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998f07b62df527d50800000000000000
+      internalID: 6733549750222649497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sheet_03_forest_trees_and_vines_pixel1x_0: -4792122236778674501
+      sheet_03_forest_trees_and_vines_pixel1x_1: 6697955934319629854
+      sheet_03_forest_trees_and_vines_pixel1x_10: 3936783953561541799
+      sheet_03_forest_trees_and_vines_pixel1x_11: 3263405598662598127
+      sheet_03_forest_trees_and_vines_pixel1x_12: 2381423498133947621
+      sheet_03_forest_trees_and_vines_pixel1x_13: -2901030022560661671
+      sheet_03_forest_trees_and_vines_pixel1x_14: -1907002366195956547
+      sheet_03_forest_trees_and_vines_pixel1x_15: 595318404636111705
+      sheet_03_forest_trees_and_vines_pixel1x_16: 6890161744643149810
+      sheet_03_forest_trees_and_vines_pixel1x_17: 1047652058445892420
+      sheet_03_forest_trees_and_vines_pixel1x_18: -9105835916404663411
+      sheet_03_forest_trees_and_vines_pixel1x_19: -5902797615865424710
+      sheet_03_forest_trees_and_vines_pixel1x_2: -7176570027539520531
+      sheet_03_forest_trees_and_vines_pixel1x_20: 3960513371880489959
+      sheet_03_forest_trees_and_vines_pixel1x_21: -9026260437847523447
+      sheet_03_forest_trees_and_vines_pixel1x_22: -3963152107320913239
+      sheet_03_forest_trees_and_vines_pixel1x_23: -3848830050607396779
+      sheet_03_forest_trees_and_vines_pixel1x_24: -430232358770930447
+      sheet_03_forest_trees_and_vines_pixel1x_25: 2575121616975579883
+      sheet_03_forest_trees_and_vines_pixel1x_26: 4243193597226109546
+      sheet_03_forest_trees_and_vines_pixel1x_27: 2399054538549472754
+      sheet_03_forest_trees_and_vines_pixel1x_28: 4353882862117750140
+      sheet_03_forest_trees_and_vines_pixel1x_29: 5414259712741087539
+      sheet_03_forest_trees_and_vines_pixel1x_3: 8063215156540873632
+      sheet_03_forest_trees_and_vines_pixel1x_30: -4932467410942412076
+      sheet_03_forest_trees_and_vines_pixel1x_31: 3193504211027026005
+      sheet_03_forest_trees_and_vines_pixel1x_32: 1459318220500925315
+      sheet_03_forest_trees_and_vines_pixel1x_33: 4643126160093862429
+      sheet_03_forest_trees_and_vines_pixel1x_34: 2399130888735415172
+      sheet_03_forest_trees_and_vines_pixel1x_35: 4272183198370075346
+      sheet_03_forest_trees_and_vines_pixel1x_36: -6104156972218323664
+      sheet_03_forest_trees_and_vines_pixel1x_37: 7643340266983709685
+      sheet_03_forest_trees_and_vines_pixel1x_38: 7665809254317082597
+      sheet_03_forest_trees_and_vines_pixel1x_39: -8161218059132293998
+      sheet_03_forest_trees_and_vines_pixel1x_4: 6011682179034293759
+      sheet_03_forest_trees_and_vines_pixel1x_40: 7766869099002732879
+      sheet_03_forest_trees_and_vines_pixel1x_41: 4986187768065174695
+      sheet_03_forest_trees_and_vines_pixel1x_42: 3893837135591249567
+      sheet_03_forest_trees_and_vines_pixel1x_43: -8935716425779069443
+      sheet_03_forest_trees_and_vines_pixel1x_44: 3777340810001401806
+      sheet_03_forest_trees_and_vines_pixel1x_45: 7406243541196239422
+      sheet_03_forest_trees_and_vines_pixel1x_46: -3763899937525027116
+      sheet_03_forest_trees_and_vines_pixel1x_47: 5482058817962305321
+      sheet_03_forest_trees_and_vines_pixel1x_48: -2923789798125463049
+      sheet_03_forest_trees_and_vines_pixel1x_49: -6379433412241524520
+      sheet_03_forest_trees_and_vines_pixel1x_5: 6405838532354896959
+      sheet_03_forest_trees_and_vines_pixel1x_50: -5996615511814502425
+      sheet_03_forest_trees_and_vines_pixel1x_51: -7682137958744115628
+      sheet_03_forest_trees_and_vines_pixel1x_52: -5377726428165724417
+      sheet_03_forest_trees_and_vines_pixel1x_53: 5852405794108520892
+      sheet_03_forest_trees_and_vines_pixel1x_54: 2768140908261904156
+      sheet_03_forest_trees_and_vines_pixel1x_55: 5208318208227855698
+      sheet_03_forest_trees_and_vines_pixel1x_56: -6581447499442391481
+      sheet_03_forest_trees_and_vines_pixel1x_57: -3108904988040027963
+      sheet_03_forest_trees_and_vines_pixel1x_58: -2273070595786893546
+      sheet_03_forest_trees_and_vines_pixel1x_59: 2005635533996712200
+      sheet_03_forest_trees_and_vines_pixel1x_6: -8057616882454525066
+      sheet_03_forest_trees_and_vines_pixel1x_60: -2980921077148512582
+      sheet_03_forest_trees_and_vines_pixel1x_61: 7689726939294144531
+      sheet_03_forest_trees_and_vines_pixel1x_62: -4978525410064782185
+      sheet_03_forest_trees_and_vines_pixel1x_63: -2437585508664248650
+      sheet_03_forest_trees_and_vines_pixel1x_64: -5509832307102548244
+      sheet_03_forest_trees_and_vines_pixel1x_65: 5811307664608178287
+      sheet_03_forest_trees_and_vines_pixel1x_66: 5229762891396035822
+      sheet_03_forest_trees_and_vines_pixel1x_67: -2875121374242700618
+      sheet_03_forest_trees_and_vines_pixel1x_68: 4368726698661757823
+      sheet_03_forest_trees_and_vines_pixel1x_69: 6711844798350742157
+      sheet_03_forest_trees_and_vines_pixel1x_7: 2085147199238611585
+      sheet_03_forest_trees_and_vines_pixel1x_70: -8680480202576646581
+      sheet_03_forest_trees_and_vines_pixel1x_71: 8566215005987232059
+      sheet_03_forest_trees_and_vines_pixel1x_72: -5617308139472809336
+      sheet_03_forest_trees_and_vines_pixel1x_73: -388197966301518843
+      sheet_03_forest_trees_and_vines_pixel1x_74: -4752357659615018939
+      sheet_03_forest_trees_and_vines_pixel1x_75: 6733549750222649497
+      sheet_03_forest_trees_and_vines_pixel1x_8: 2617226508003869879
+      sheet_03_forest_trees_and_vines_pixel1x_9: 7596352107551924592
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

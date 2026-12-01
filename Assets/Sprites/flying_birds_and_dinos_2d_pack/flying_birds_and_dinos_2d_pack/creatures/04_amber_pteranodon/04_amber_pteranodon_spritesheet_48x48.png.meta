@@ -1,0 +1,1276 @@
+fileFormatVersion: 2
+guid: 77c530ac4c766bf4299ff95f672f0f61
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7696747039006255651
+    second: 04_amber_pteranodon_spritesheet_48x48_0
+  - first:
+      213: 9020065838729850190
+    second: 04_amber_pteranodon_spritesheet_48x48_1
+  - first:
+      213: -5664960319715386161
+    second: 04_amber_pteranodon_spritesheet_48x48_2
+  - first:
+      213: -5351282175018844026
+    second: 04_amber_pteranodon_spritesheet_48x48_3
+  - first:
+      213: -3818246413741510220
+    second: 04_amber_pteranodon_spritesheet_48x48_4
+  - first:
+      213: -8556252644060703500
+    second: 04_amber_pteranodon_spritesheet_48x48_5
+  - first:
+      213: -2766522726349106522
+    second: 04_amber_pteranodon_spritesheet_48x48_6
+  - first:
+      213: 3454277820099377423
+    second: 04_amber_pteranodon_spritesheet_48x48_7
+  - first:
+      213: 665603783304308055
+    second: 04_amber_pteranodon_spritesheet_48x48_8
+  - first:
+      213: 9179842270791664262
+    second: 04_amber_pteranodon_spritesheet_48x48_9
+  - first:
+      213: -3263921470527432293
+    second: 04_amber_pteranodon_spritesheet_48x48_10
+  - first:
+      213: -2825959692577364731
+    second: 04_amber_pteranodon_spritesheet_48x48_11
+  - first:
+      213: 4262731347676842156
+    second: 04_amber_pteranodon_spritesheet_48x48_12
+  - first:
+      213: -7579796534852751598
+    second: 04_amber_pteranodon_spritesheet_48x48_13
+  - first:
+      213: -8048542114546580199
+    second: 04_amber_pteranodon_spritesheet_48x48_14
+  - first:
+      213: 1518298285982516608
+    second: 04_amber_pteranodon_spritesheet_48x48_15
+  - first:
+      213: -8325539959209838066
+    second: 04_amber_pteranodon_spritesheet_48x48_16
+  - first:
+      213: 6511414353611321966
+    second: 04_amber_pteranodon_spritesheet_48x48_17
+  - first:
+      213: -1859249051177475720
+    second: 04_amber_pteranodon_spritesheet_48x48_18
+  - first:
+      213: -4832802004837105768
+    second: 04_amber_pteranodon_spritesheet_48x48_19
+  - first:
+      213: -3563089168337135068
+    second: 04_amber_pteranodon_spritesheet_48x48_20
+  - first:
+      213: 5130659798624597123
+    second: 04_amber_pteranodon_spritesheet_48x48_21
+  - first:
+      213: -2406538225300231778
+    second: 04_amber_pteranodon_spritesheet_48x48_22
+  - first:
+      213: 1885830899315233364
+    second: 04_amber_pteranodon_spritesheet_48x48_23
+  - first:
+      213: 2244382359966400965
+    second: 04_amber_pteranodon_spritesheet_48x48_24
+  - first:
+      213: 8634006148843982770
+    second: 04_amber_pteranodon_spritesheet_48x48_25
+  - first:
+      213: -1455616808785225973
+    second: 04_amber_pteranodon_spritesheet_48x48_26
+  - first:
+      213: 3291268670706990790
+    second: 04_amber_pteranodon_spritesheet_48x48_27
+  - first:
+      213: 1265624355275201225
+    second: 04_amber_pteranodon_spritesheet_48x48_28
+  - first:
+      213: -720171001919479522
+    second: 04_amber_pteranodon_spritesheet_48x48_29
+  - first:
+      213: -3020652612518769280
+    second: 04_amber_pteranodon_spritesheet_48x48_30
+  - first:
+      213: -81268665621759336
+    second: 04_amber_pteranodon_spritesheet_48x48_31
+  - first:
+      213: -7752635804972818490
+    second: 04_amber_pteranodon_spritesheet_48x48_32
+  - first:
+      213: 2271405316429102997
+    second: 04_amber_pteranodon_spritesheet_48x48_33
+  - first:
+      213: -3461441668320159659
+    second: 04_amber_pteranodon_spritesheet_48x48_34
+  - first:
+      213: 3699483434367444915
+    second: 04_amber_pteranodon_spritesheet_48x48_35
+  - first:
+      213: -3609568481444107461
+    second: 04_amber_pteranodon_spritesheet_48x48_36
+  - first:
+      213: 6552720012904923133
+    second: 04_amber_pteranodon_spritesheet_48x48_37
+  - first:
+      213: 5014934312838581711
+    second: 04_amber_pteranodon_spritesheet_48x48_38
+  - first:
+      213: 2986699520104552463
+    second: 04_amber_pteranodon_spritesheet_48x48_39
+  - first:
+      213: -2002853124287245972
+    second: 04_amber_pteranodon_spritesheet_48x48_40
+  - first:
+      213: -1268827034801174256
+    second: 04_amber_pteranodon_spritesheet_48x48_41
+  - first:
+      213: -1400976558127622135
+    second: 04_amber_pteranodon_spritesheet_48x48_42
+  - first:
+      213: -5268652072821741527
+    second: 04_amber_pteranodon_spritesheet_48x48_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 351
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ae10227a650da60800000000000000
+      internalID: 7696747039006255651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 352
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4de0280716bd2d70800000000000000
+      internalID: 9020065838729850190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 353
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc5eac7a940261b0800000000000000
+      internalID: -5664960319715386161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 350
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6804f11d63d6cb5b0800000000000000
+      internalID: -5351282175018844026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 347
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1370cdd1dd20bc0800000000000000
+      internalID: -3818246413741510220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 351
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4d34e9d85124980800000000000000
+      internalID: -8556252644060703500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 351
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a29ae0fc365b99d0800000000000000
+      internalID: -2766522726349106522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 350
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09b886306f00ff20800000000000000
+      internalID: 3454277820099377423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 303
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75562094d13bc3900800000000000000
+      internalID: 665603783304308055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 304
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68207ac88e9556f70800000000000000
+      internalID: 9179842270791664262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 305
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99117e27b834b2d0800000000000000
+      internalID: -3263921470527432293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 302
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505aa56d1ac28c8d0800000000000000
+      internalID: -2825959692577364731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 299
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca843376393482b30800000000000000
+      internalID: 4262731347676842156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 303
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f6d5606372fc690800000000000000
+      internalID: -7579796534852751598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 303
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9150eaef695dd4090800000000000000
+      internalID: -8048542114546580199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 302
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085821f2f34121510800000000000000
+      internalID: 1518298285982516608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 256
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a3af7848db57c80800000000000000
+      internalID: -8325539959209838066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 257
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62f16c0bd03d5a50800000000000000
+      internalID: 6511414353611321966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 256
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871a593b6de9236e0800000000000000
+      internalID: -1859249051177475720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 255
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f73ef8e207eecb0800000000000000
+      internalID: -4832802004837105768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 208
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a193a874d5d8ec0800000000000000
+      internalID: -3563089168337135068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 209
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384756847e3c33740800000000000000
+      internalID: 5130659798624597123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 208
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99a4960c324a9ed0800000000000000
+      internalID: -2406538225300231778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 207
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452d32c1631db2a10800000000000000
+      internalID: 1885830899315233364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 163
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c143f97dd5a52f10800000000000000
+      internalID: 2244382359966400965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 164
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf4262f8d622d770800000000000000
+      internalID: 8634006148843982770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 159
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07d44f793c9ccbe0800000000000000
+      internalID: -1455616808785225973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 156
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cebcd90b6fecad20800000000000000
+      internalID: 3291268670706990790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 154
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cad24345a6609110800000000000000
+      internalID: 1265624355275201225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 159
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e116d051a407106f0800000000000000
+      internalID: -720171001919479522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 115
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d86f8f37c7416d0800000000000000
+      internalID: -3020652612518769280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 116
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89abe3644964fdef0800000000000000
+      internalID: -81268665621759336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 111
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfde938fca196490800000000000000
+      internalID: -7752635804972818490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 108
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fb0b2d917a58f10800000000000000
+      internalID: 2271405316429102997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 106
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5589a05642d76ffc0800000000000000
+      internalID: -3461441668320159659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 111
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7e9e53594375330800000000000000
+      internalID: 3699483434367444915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 61
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3be317279c38edc0800000000000000
+      internalID: -3609568481444107461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 57
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff7ac94220ffea50800000000000000
+      internalID: 6552720012904923133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 53
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd49a0ff20a89540800000000000000
+      internalID: 5014934312838581711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 6
+        width: 125
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0859aaa363e27920800000000000000
+      internalID: 2986699520104552463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 13
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61d39de1bf6434e0800000000000000
+      internalID: -2002853124287245972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 9
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019834dc888346ee0800000000000000
+      internalID: -1268827034801174256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 5
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 908572a3e3bbe8ce0800000000000000
+      internalID: -1400976558127622135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_amber_pteranodon_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1
+        width: 58
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928a552badcf1e6b0800000000000000
+      internalID: -5268652072821741527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_amber_pteranodon_spritesheet_48x48_0: 7696747039006255651
+      04_amber_pteranodon_spritesheet_48x48_1: 9020065838729850190
+      04_amber_pteranodon_spritesheet_48x48_10: -3263921470527432293
+      04_amber_pteranodon_spritesheet_48x48_11: -2825959692577364731
+      04_amber_pteranodon_spritesheet_48x48_12: 4262731347676842156
+      04_amber_pteranodon_spritesheet_48x48_13: -7579796534852751598
+      04_amber_pteranodon_spritesheet_48x48_14: -8048542114546580199
+      04_amber_pteranodon_spritesheet_48x48_15: 1518298285982516608
+      04_amber_pteranodon_spritesheet_48x48_16: -8325539959209838066
+      04_amber_pteranodon_spritesheet_48x48_17: 6511414353611321966
+      04_amber_pteranodon_spritesheet_48x48_18: -1859249051177475720
+      04_amber_pteranodon_spritesheet_48x48_19: -4832802004837105768
+      04_amber_pteranodon_spritesheet_48x48_2: -5664960319715386161
+      04_amber_pteranodon_spritesheet_48x48_20: -3563089168337135068
+      04_amber_pteranodon_spritesheet_48x48_21: 5130659798624597123
+      04_amber_pteranodon_spritesheet_48x48_22: -2406538225300231778
+      04_amber_pteranodon_spritesheet_48x48_23: 1885830899315233364
+      04_amber_pteranodon_spritesheet_48x48_24: 2244382359966400965
+      04_amber_pteranodon_spritesheet_48x48_25: 8634006148843982770
+      04_amber_pteranodon_spritesheet_48x48_26: -1455616808785225973
+      04_amber_pteranodon_spritesheet_48x48_27: 3291268670706990790
+      04_amber_pteranodon_spritesheet_48x48_28: 1265624355275201225
+      04_amber_pteranodon_spritesheet_48x48_29: -720171001919479522
+      04_amber_pteranodon_spritesheet_48x48_3: -5351282175018844026
+      04_amber_pteranodon_spritesheet_48x48_30: -3020652612518769280
+      04_amber_pteranodon_spritesheet_48x48_31: -81268665621759336
+      04_amber_pteranodon_spritesheet_48x48_32: -7752635804972818490
+      04_amber_pteranodon_spritesheet_48x48_33: 2271405316429102997
+      04_amber_pteranodon_spritesheet_48x48_34: -3461441668320159659
+      04_amber_pteranodon_spritesheet_48x48_35: 3699483434367444915
+      04_amber_pteranodon_spritesheet_48x48_36: -3609568481444107461
+      04_amber_pteranodon_spritesheet_48x48_37: 6552720012904923133
+      04_amber_pteranodon_spritesheet_48x48_38: 5014934312838581711
+      04_amber_pteranodon_spritesheet_48x48_39: 2986699520104552463
+      04_amber_pteranodon_spritesheet_48x48_4: -3818246413741510220
+      04_amber_pteranodon_spritesheet_48x48_40: -2002853124287245972
+      04_amber_pteranodon_spritesheet_48x48_41: -1268827034801174256
+      04_amber_pteranodon_spritesheet_48x48_42: -1400976558127622135
+      04_amber_pteranodon_spritesheet_48x48_43: -5268652072821741527
+      04_amber_pteranodon_spritesheet_48x48_5: -8556252644060703500
+      04_amber_pteranodon_spritesheet_48x48_6: -2766522726349106522
+      04_amber_pteranodon_spritesheet_48x48_7: 3454277820099377423
+      04_amber_pteranodon_spritesheet_48x48_8: 665603783304308055
+      04_amber_pteranodon_spritesheet_48x48_9: 9179842270791664262
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

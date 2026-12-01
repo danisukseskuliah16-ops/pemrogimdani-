@@ -1,0 +1,3848 @@
+{
+  "sheet_01_buildings_and_shop": {
+    "original_width": 2752,
+    "original_height": 1536,
+    "pixel1x_width": 688,
+    "pixel1x_height": 384,
+    "tile_count": 94,
+    "tiles": [
+      {
+        "id": 1,
+        "filename": "tile_001.png",
+        "x": 52,
+        "y": 15,
+        "width": 726,
+        "height": 697,
+        "pixel1x_width": 182,
+        "pixel1x_height": 174
+      },
+      {
+        "id": 2,
+        "filename": "tile_002.png",
+        "x": 826,
+        "y": 81,
+        "width": 517,
+        "height": 584,
+        "pixel1x_width": 129,
+        "pixel1x_height": 146
+      },
+      {
+        "id": 3,
+        "filename": "tile_003.png",
+        "x": 1407,
+        "y": 155,
+        "width": 962,
+        "height": 550,
+        "pixel1x_width": 240,
+        "pixel1x_height": 138
+      },
+      {
+        "id": 4,
+        "filename": "tile_004.png",
+        "x": 2403,
+        "y": 275,
+        "width": 292,
+        "height": 376,
+        "pixel1x_width": 73,
+        "pixel1x_height": 94
+      },
+      {
+        "id": 5,
+        "filename": "tile_005.png",
+        "x": 931,
+        "y": 451,
+        "width": 193,
+        "height": 55,
+        "pixel1x_width": 48,
+        "pixel1x_height": 14
+      },
+      {
+        "id": 6,
+        "filename": "tile_006.png",
+        "x": 963,
+        "y": 520,
+        "width": 161,
+        "height": 101,
+        "pixel1x_width": 40,
+        "pixel1x_height": 25
+      },
+      {
+        "id": 7,
+        "filename": "tile_007.png",
+        "x": 2405,
+        "y": 514,
+        "width": 214,
+        "height": 137,
+        "pixel1x_width": 54,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 8,
+        "filename": "tile_008.png",
+        "x": 4,
+        "y": 768,
+        "width": 269,
+        "height": 244,
+        "pixel1x_width": 67,
+        "pixel1x_height": 61
+      },
+      {
+        "id": 9,
+        "filename": "tile_009.png",
+        "x": 279,
+        "y": 797,
+        "width": 133,
+        "height": 109,
+        "pixel1x_width": 33,
+        "pixel1x_height": 27
+      },
+      {
+        "id": 10,
+        "filename": "tile_010.png",
+        "x": 418,
+        "y": 797,
+        "width": 132,
+        "height": 87,
+        "pixel1x_width": 33,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 11,
+        "filename": "tile_011.png",
+        "x": 556,
+        "y": 786,
+        "width": 127,
+        "height": 94,
+        "pixel1x_width": 32,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 12,
+        "filename": "tile_012.png",
+        "x": 712,
+        "y": 768,
+        "width": 91,
+        "height": 143,
+        "pixel1x_width": 23,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 13,
+        "filename": "tile_013.png",
+        "x": 830,
+        "y": 768,
+        "width": 128,
+        "height": 143,
+        "pixel1x_width": 32,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 14,
+        "filename": "tile_014.png",
+        "x": 965,
+        "y": 768,
+        "width": 130,
+        "height": 143,
+        "pixel1x_width": 32,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 15,
+        "filename": "tile_015.png",
+        "x": 1103,
+        "y": 768,
+        "width": 129,
+        "height": 143,
+        "pixel1x_width": 32,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 16,
+        "filename": "tile_016.png",
+        "x": 1252,
+        "y": 768,
+        "width": 105,
+        "height": 146,
+        "pixel1x_width": 26,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 17,
+        "filename": "tile_017.png",
+        "x": 1390,
+        "y": 768,
+        "width": 235,
+        "height": 91,
+        "pixel1x_width": 59,
+        "pixel1x_height": 23
+      },
+      {
+        "id": 18,
+        "filename": "tile_018.png",
+        "x": 1670,
+        "y": 768,
+        "width": 235,
+        "height": 91,
+        "pixel1x_width": 59,
+        "pixel1x_height": 23
+      },
+      {
+        "id": 19,
+        "filename": "tile_019.png",
+        "x": 1930,
+        "y": 777,
+        "width": 135,
+        "height": 134,
+        "pixel1x_width": 34,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 20,
+        "filename": "tile_020.png",
+        "x": 2073,
+        "y": 777,
+        "width": 132,
+        "height": 123,
+        "pixel1x_width": 33,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 21,
+        "filename": "tile_021.png",
+        "x": 2226,
+        "y": 768,
+        "width": 98,
+        "height": 120,
+        "pixel1x_width": 24,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 22,
+        "filename": "tile_022.png",
+        "x": 2363,
+        "y": 768,
+        "width": 98,
+        "height": 120,
+        "pixel1x_width": 24,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 23,
+        "filename": "tile_023.png",
+        "x": 2492,
+        "y": 768,
+        "width": 117,
+        "height": 126,
+        "pixel1x_width": 29,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 24,
+        "filename": "tile_024.png",
+        "x": 2672,
+        "y": 777,
+        "width": 19,
+        "height": 117,
+        "pixel1x_width": 5,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 25,
+        "filename": "tile_025.png",
+        "x": 279,
+        "y": 951,
+        "width": 133,
+        "height": 148,
+        "pixel1x_width": 33,
+        "pixel1x_height": 37
+      },
+      {
+        "id": 26,
+        "filename": "tile_026.png",
+        "x": 418,
+        "y": 951,
+        "width": 132,
+        "height": 148,
+        "pixel1x_width": 33,
+        "pixel1x_height": 37
+      },
+      {
+        "id": 27,
+        "filename": "tile_027.png",
+        "x": 557,
+        "y": 918,
+        "width": 126,
+        "height": 108,
+        "pixel1x_width": 32,
+        "pixel1x_height": 27
+      },
+      {
+        "id": 28,
+        "filename": "tile_028.png",
+        "x": 712,
+        "y": 946,
+        "width": 91,
+        "height": 143,
+        "pixel1x_width": 23,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 29,
+        "filename": "tile_029.png",
+        "x": 830,
+        "y": 945,
+        "width": 128,
+        "height": 144,
+        "pixel1x_width": 32,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 30,
+        "filename": "tile_030.png",
+        "x": 965,
+        "y": 945,
+        "width": 130,
+        "height": 144,
+        "pixel1x_width": 32,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 31,
+        "filename": "tile_031.png",
+        "x": 1103,
+        "y": 945,
+        "width": 129,
+        "height": 144,
+        "pixel1x_width": 32,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 32,
+        "filename": "tile_032.png",
+        "x": 1252,
+        "y": 945,
+        "width": 105,
+        "height": 150,
+        "pixel1x_width": 26,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 33,
+        "filename": "tile_033.png",
+        "x": 1400,
+        "y": 917,
+        "width": 234,
+        "height": 178,
+        "pixel1x_width": 58,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 34,
+        "filename": "tile_034.png",
+        "x": 1652,
+        "y": 917,
+        "width": 128,
+        "height": 109,
+        "pixel1x_width": 32,
+        "pixel1x_height": 27
+      },
+      {
+        "id": 35,
+        "filename": "tile_035.png",
+        "x": 1803,
+        "y": 917,
+        "width": 105,
+        "height": 158,
+        "pixel1x_width": 26,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 36,
+        "filename": "tile_036.png",
+        "x": 2218,
+        "y": 930,
+        "width": 112,
+        "height": 87,
+        "pixel1x_width": 28,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 37,
+        "filename": "tile_037.png",
+        "x": 2364,
+        "y": 903,
+        "width": 93,
+        "height": 113,
+        "pixel1x_width": 23,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 38,
+        "filename": "tile_038.png",
+        "x": 2508,
+        "y": 898,
+        "width": 79,
+        "height": 118,
+        "pixel1x_width": 20,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 39,
+        "filename": "tile_039.png",
+        "x": 2665,
+        "y": 896,
+        "width": 32,
+        "height": 119,
+        "pixel1x_width": 8,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 40,
+        "filename": "tile_040.png",
+        "x": 12,
+        "y": 1026,
+        "width": 253,
+        "height": 71,
+        "pixel1x_width": 63,
+        "pixel1x_height": 18
+      },
+      {
+        "id": 41,
+        "filename": "tile_041.png",
+        "x": 556,
+        "y": 1020,
+        "width": 127,
+        "height": 79,
+        "pixel1x_width": 32,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 42,
+        "filename": "tile_042.png",
+        "x": 1951,
+        "y": 984,
+        "width": 95,
+        "height": 133,
+        "pixel1x_width": 24,
+        "pixel1x_height": 33
+      },
+      {
+        "id": 43,
+        "filename": "tile_043.png",
+        "x": 2086,
+        "y": 984,
+        "width": 103,
+        "height": 130,
+        "pixel1x_width": 26,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 44,
+        "filename": "tile_044.png",
+        "x": 2228,
+        "y": 1028,
+        "width": 91,
+        "height": 107,
+        "pixel1x_width": 23,
+        "pixel1x_height": 27
+      },
+      {
+        "id": 45,
+        "filename": "tile_045.png",
+        "x": 2368,
+        "y": 1026,
+        "width": 85,
+        "height": 109,
+        "pixel1x_width": 21,
+        "pixel1x_height": 27
+      },
+      {
+        "id": 46,
+        "filename": "tile_046.png",
+        "x": 2521,
+        "y": 1025,
+        "width": 53,
+        "height": 111,
+        "pixel1x_width": 13,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 47,
+        "filename": "tile_047.png",
+        "x": 2651,
+        "y": 1026,
+        "width": 60,
+        "height": 84,
+        "pixel1x_width": 15,
+        "pixel1x_height": 21
+      },
+      {
+        "id": 48,
+        "filename": "tile_048.png",
+        "x": 1399,
+        "y": 1110,
+        "width": 103,
+        "height": 146,
+        "pixel1x_width": 26,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 49,
+        "filename": "tile_049.png",
+        "x": 1675,
+        "y": 1118,
+        "width": 227,
+        "height": 139,
+        "pixel1x_width": 57,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 50,
+        "filename": "tile_050.png",
+        "x": 17,
+        "y": 1140,
+        "width": 98,
+        "height": 137,
+        "pixel1x_width": 24,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 51,
+        "filename": "tile_051.png",
+        "x": 155,
+        "y": 1140,
+        "width": 97,
+        "height": 136,
+        "pixel1x_width": 24,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 52,
+        "filename": "tile_052.png",
+        "x": 286,
+        "y": 1140,
+        "width": 113,
+        "height": 130,
+        "pixel1x_width": 28,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 53,
+        "filename": "tile_053.png",
+        "x": 423,
+        "y": 1140,
+        "width": 115,
+        "height": 130,
+        "pixel1x_width": 29,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 54,
+        "filename": "tile_054.png",
+        "x": 575,
+        "y": 1140,
+        "width": 92,
+        "height": 134,
+        "pixel1x_width": 23,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 55,
+        "filename": "tile_055.png",
+        "x": 700,
+        "y": 1140,
+        "width": 117,
+        "height": 134,
+        "pixel1x_width": 29,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 56,
+        "filename": "tile_056.png",
+        "x": 837,
+        "y": 1140,
+        "width": 116,
+        "height": 134,
+        "pixel1x_width": 29,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 57,
+        "filename": "tile_057.png",
+        "x": 968,
+        "y": 1141,
+        "width": 122,
+        "height": 133,
+        "pixel1x_width": 30,
+        "pixel1x_height": 33
+      },
+      {
+        "id": 58,
+        "filename": "tile_058.png",
+        "x": 1108,
+        "y": 1141,
+        "width": 120,
+        "height": 133,
+        "pixel1x_width": 30,
+        "pixel1x_height": 33
+      },
+      {
+        "id": 59,
+        "filename": "tile_059.png",
+        "x": 1251,
+        "y": 1138,
+        "width": 108,
+        "height": 138,
+        "pixel1x_width": 27,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 60,
+        "filename": "tile_060.png",
+        "x": 1542,
+        "y": 1136,
+        "width": 92,
+        "height": 120,
+        "pixel1x_width": 23,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 61,
+        "filename": "tile_061.png",
+        "x": 1943,
+        "y": 1159,
+        "width": 110,
+        "height": 97,
+        "pixel1x_width": 28,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 62,
+        "filename": "tile_062.png",
+        "x": 2088,
+        "y": 1134,
+        "width": 94,
+        "height": 127,
+        "pixel1x_width": 24,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 63,
+        "filename": "tile_063.png",
+        "x": 2214,
+        "y": 1157,
+        "width": 125,
+        "height": 105,
+        "pixel1x_width": 31,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 64,
+        "filename": "tile_064.png",
+        "x": 2346,
+        "y": 1157,
+        "width": 127,
+        "height": 105,
+        "pixel1x_width": 32,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 65,
+        "filename": "tile_065.png",
+        "x": 2483,
+        "y": 1157,
+        "width": 131,
+        "height": 105,
+        "pixel1x_width": 33,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 66,
+        "filename": "tile_066.png",
+        "x": 2660,
+        "y": 1147,
+        "width": 44,
+        "height": 114,
+        "pixel1x_width": 11,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 67,
+        "filename": "tile_067.png",
+        "x": 1376,
+        "y": 1278,
+        "width": 134,
+        "height": 128,
+        "pixel1x_width": 34,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 68,
+        "filename": "tile_068.png",
+        "x": 1515,
+        "y": 1278,
+        "width": 133,
+        "height": 128,
+        "pixel1x_width": 33,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 69,
+        "filename": "tile_069.png",
+        "x": 1653,
+        "y": 1278,
+        "width": 136,
+        "height": 128,
+        "pixel1x_width": 34,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 70,
+        "filename": "tile_070.png",
+        "x": 1794,
+        "y": 1278,
+        "width": 132,
+        "height": 128,
+        "pixel1x_width": 33,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 71,
+        "filename": "tile_071.png",
+        "x": 1931,
+        "y": 1278,
+        "width": 134,
+        "height": 128,
+        "pixel1x_width": 34,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 72,
+        "filename": "tile_072.png",
+        "x": 2070,
+        "y": 1278,
+        "width": 133,
+        "height": 128,
+        "pixel1x_width": 33,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 73,
+        "filename": "tile_073.png",
+        "x": 2214,
+        "y": 1278,
+        "width": 116,
+        "height": 258,
+        "pixel1x_width": 29,
+        "pixel1x_height": 64
+      },
+      {
+        "id": 74,
+        "filename": "tile_074.png",
+        "x": 2352,
+        "y": 1278,
+        "width": 116,
+        "height": 258,
+        "pixel1x_width": 29,
+        "pixel1x_height": 64
+      },
+      {
+        "id": 75,
+        "filename": "tile_075.png",
+        "x": 12,
+        "y": 1297,
+        "width": 109,
+        "height": 105,
+        "pixel1x_width": 27,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 76,
+        "filename": "tile_076.png",
+        "x": 149,
+        "y": 1297,
+        "width": 110,
+        "height": 105,
+        "pixel1x_width": 28,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 77,
+        "filename": "tile_077.png",
+        "x": 287,
+        "y": 1297,
+        "width": 112,
+        "height": 222,
+        "pixel1x_width": 28,
+        "pixel1x_height": 56
+      },
+      {
+        "id": 78,
+        "filename": "tile_078.png",
+        "x": 425,
+        "y": 1297,
+        "width": 111,
+        "height": 221,
+        "pixel1x_width": 28,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 79,
+        "filename": "tile_079.png",
+        "x": 575,
+        "y": 1297,
+        "width": 92,
+        "height": 221,
+        "pixel1x_width": 23,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 80,
+        "filename": "tile_080.png",
+        "x": 703,
+        "y": 1297,
+        "width": 112,
+        "height": 221,
+        "pixel1x_width": 28,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 81,
+        "filename": "tile_081.png",
+        "x": 839,
+        "y": 1297,
+        "width": 112,
+        "height": 221,
+        "pixel1x_width": 28,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 82,
+        "filename": "tile_082.png",
+        "x": 968,
+        "y": 1297,
+        "width": 122,
+        "height": 222,
+        "pixel1x_width": 30,
+        "pixel1x_height": 56
+      },
+      {
+        "id": 83,
+        "filename": "tile_083.png",
+        "x": 1119,
+        "y": 1297,
+        "width": 96,
+        "height": 221,
+        "pixel1x_width": 24,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 84,
+        "filename": "tile_084.png",
+        "x": 1257,
+        "y": 1297,
+        "width": 96,
+        "height": 220,
+        "pixel1x_width": 24,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 85,
+        "filename": "tile_085.png",
+        "x": 2493,
+        "y": 1295,
+        "width": 110,
+        "height": 104,
+        "pixel1x_width": 28,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 86,
+        "filename": "tile_086.png",
+        "x": 154,
+        "y": 1425,
+        "width": 100,
+        "height": 98,
+        "pixel1x_width": 25,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 87,
+        "filename": "tile_087.png",
+        "x": 1376,
+        "y": 1411,
+        "width": 134,
+        "height": 125,
+        "pixel1x_width": 34,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 88,
+        "filename": "tile_088.png",
+        "x": 1515,
+        "y": 1411,
+        "width": 133,
+        "height": 125,
+        "pixel1x_width": 33,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 89,
+        "filename": "tile_089.png",
+        "x": 1653,
+        "y": 1412,
+        "width": 136,
+        "height": 124,
+        "pixel1x_width": 34,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 90,
+        "filename": "tile_090.png",
+        "x": 1794,
+        "y": 1411,
+        "width": 132,
+        "height": 125,
+        "pixel1x_width": 33,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 91,
+        "filename": "tile_091.png",
+        "x": 1931,
+        "y": 1411,
+        "width": 134,
+        "height": 125,
+        "pixel1x_width": 34,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 92,
+        "filename": "tile_092.png",
+        "x": 2070,
+        "y": 1411,
+        "width": 133,
+        "height": 125,
+        "pixel1x_width": 33,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 93,
+        "filename": "tile_093.png",
+        "x": 2236,
+        "y": 1369,
+        "width": 28,
+        "height": 28,
+        "pixel1x_width": 7,
+        "pixel1x_height": 7
+      },
+      {
+        "id": 94,
+        "filename": "tile_094.png",
+        "x": 2489,
+        "y": 1419,
+        "width": 118,
+        "height": 117,
+        "pixel1x_width": 30,
+        "pixel1x_height": 29
+      }
+    ]
+  },
+  "sheet_02_medieval_rpg_town": {
+    "original_width": 2752,
+    "original_height": 1536,
+    "pixel1x_width": 688,
+    "pixel1x_height": 384,
+    "tile_count": 140,
+    "tiles": [
+      {
+        "id": 1,
+        "filename": "tile_001.png",
+        "x": 47,
+        "y": 39,
+        "width": 149,
+        "height": 140,
+        "pixel1x_width": 37,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 2,
+        "filename": "tile_002.png",
+        "x": 218,
+        "y": 39,
+        "width": 141,
+        "height": 140,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 3,
+        "filename": "tile_003.png",
+        "x": 389,
+        "y": 59,
+        "width": 126,
+        "height": 120,
+        "pixel1x_width": 32,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 4,
+        "filename": "tile_004.png",
+        "x": 550,
+        "y": 39,
+        "width": 136,
+        "height": 139,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 5,
+        "filename": "tile_005.png",
+        "x": 716,
+        "y": 39,
+        "width": 138,
+        "height": 139,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 6,
+        "filename": "tile_006.png",
+        "x": 884,
+        "y": 39,
+        "width": 137,
+        "height": 139,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 7,
+        "filename": "tile_007.png",
+        "x": 1054,
+        "y": 39,
+        "width": 138,
+        "height": 139,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 8,
+        "filename": "tile_008.png",
+        "x": 1219,
+        "y": 39,
+        "width": 139,
+        "height": 139,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 9,
+        "filename": "tile_009.png",
+        "x": 1390,
+        "y": 39,
+        "width": 143,
+        "height": 139,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 10,
+        "filename": "tile_010.png",
+        "x": 1557,
+        "y": 39,
+        "width": 145,
+        "height": 139,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 11,
+        "filename": "tile_011.png",
+        "x": 1726,
+        "y": 39,
+        "width": 144,
+        "height": 139,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 12,
+        "filename": "tile_012.png",
+        "x": 1894,
+        "y": 39,
+        "width": 143,
+        "height": 140,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 13,
+        "filename": "tile_013.png",
+        "x": 2062,
+        "y": 39,
+        "width": 141,
+        "height": 140,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 14,
+        "filename": "tile_014.png",
+        "x": 2247,
+        "y": 39,
+        "width": 116,
+        "height": 140,
+        "pixel1x_width": 29,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 15,
+        "filename": "tile_015.png",
+        "x": 2431,
+        "y": 39,
+        "width": 71,
+        "height": 139,
+        "pixel1x_width": 18,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 16,
+        "filename": "tile_016.png",
+        "x": 2598,
+        "y": 39,
+        "width": 65,
+        "height": 140,
+        "pixel1x_width": 16,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 17,
+        "filename": "tile_017.png",
+        "x": 50,
+        "y": 201,
+        "width": 141,
+        "height": 139,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 18,
+        "filename": "tile_018.png",
+        "x": 218,
+        "y": 200,
+        "width": 141,
+        "height": 140,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 19,
+        "filename": "tile_019.png",
+        "x": 389,
+        "y": 223,
+        "width": 127,
+        "height": 117,
+        "pixel1x_width": 32,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 20,
+        "filename": "tile_020.png",
+        "x": 550,
+        "y": 199,
+        "width": 137,
+        "height": 141,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 21,
+        "filename": "tile_021.png",
+        "x": 716,
+        "y": 199,
+        "width": 138,
+        "height": 141,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 22,
+        "filename": "tile_022.png",
+        "x": 884,
+        "y": 199,
+        "width": 137,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 23,
+        "filename": "tile_023.png",
+        "x": 1054,
+        "y": 199,
+        "width": 138,
+        "height": 141,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 24,
+        "filename": "tile_024.png",
+        "x": 1219,
+        "y": 199,
+        "width": 139,
+        "height": 140,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 25,
+        "filename": "tile_025.png",
+        "x": 1391,
+        "y": 199,
+        "width": 142,
+        "height": 141,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 26,
+        "filename": "tile_026.png",
+        "x": 1557,
+        "y": 199,
+        "width": 145,
+        "height": 141,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 27,
+        "filename": "tile_027.png",
+        "x": 1726,
+        "y": 199,
+        "width": 144,
+        "height": 140,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 28,
+        "filename": "tile_028.png",
+        "x": 1894,
+        "y": 199,
+        "width": 143,
+        "height": 141,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 29,
+        "filename": "tile_029.png",
+        "x": 2062,
+        "y": 199,
+        "width": 141,
+        "height": 141,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 30,
+        "filename": "tile_030.png",
+        "x": 2247,
+        "y": 199,
+        "width": 116,
+        "height": 141,
+        "pixel1x_width": 29,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 31,
+        "filename": "tile_031.png",
+        "x": 2431,
+        "y": 199,
+        "width": 71,
+        "height": 140,
+        "pixel1x_width": 18,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 32,
+        "filename": "tile_032.png",
+        "x": 2591,
+        "y": 200,
+        "width": 79,
+        "height": 139,
+        "pixel1x_width": 20,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 33,
+        "filename": "tile_033.png",
+        "x": 48,
+        "y": 368,
+        "width": 148,
+        "height": 130,
+        "pixel1x_width": 37,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 34,
+        "filename": "tile_034.png",
+        "x": 221,
+        "y": 373,
+        "width": 134,
+        "height": 102,
+        "pixel1x_width": 34,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 35,
+        "filename": "tile_035.png",
+        "x": 389,
+        "y": 383,
+        "width": 126,
+        "height": 112,
+        "pixel1x_width": 32,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 36,
+        "filename": "tile_036.png",
+        "x": 550,
+        "y": 360,
+        "width": 134,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 37,
+        "filename": "tile_037.png",
+        "x": 716,
+        "y": 360,
+        "width": 137,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 38,
+        "filename": "tile_038.png",
+        "x": 884,
+        "y": 360,
+        "width": 137,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 39,
+        "filename": "tile_039.png",
+        "x": 1054,
+        "y": 360,
+        "width": 138,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 40,
+        "filename": "tile_040.png",
+        "x": 1220,
+        "y": 360,
+        "width": 138,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 41,
+        "filename": "tile_041.png",
+        "x": 1394,
+        "y": 360,
+        "width": 137,
+        "height": 140,
+        "pixel1x_width": 34,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 42,
+        "filename": "tile_042.png",
+        "x": 1560,
+        "y": 360,
+        "width": 140,
+        "height": 140,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 43,
+        "filename": "tile_043.png",
+        "x": 1726,
+        "y": 360,
+        "width": 142,
+        "height": 140,
+        "pixel1x_width": 36,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 44,
+        "filename": "tile_044.png",
+        "x": 1896,
+        "y": 360,
+        "width": 140,
+        "height": 140,
+        "pixel1x_width": 35,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 45,
+        "filename": "tile_045.png",
+        "x": 2070,
+        "y": 372,
+        "width": 132,
+        "height": 128,
+        "pixel1x_width": 33,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 46,
+        "filename": "tile_046.png",
+        "x": 2431,
+        "y": 360,
+        "width": 71,
+        "height": 140,
+        "pixel1x_width": 18,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 47,
+        "filename": "tile_047.png",
+        "x": 2591,
+        "y": 360,
+        "width": 80,
+        "height": 140,
+        "pixel1x_width": 20,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 48,
+        "filename": "tile_048.png",
+        "x": 2247,
+        "y": 407,
+        "width": 115,
+        "height": 93,
+        "pixel1x_width": 29,
+        "pixel1x_height": 23
+      },
+      {
+        "id": 49,
+        "filename": "tile_049.png",
+        "x": 67,
+        "y": 543,
+        "width": 110,
+        "height": 150,
+        "pixel1x_width": 28,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 50,
+        "filename": "tile_050.png",
+        "x": 230,
+        "y": 543,
+        "width": 115,
+        "height": 150,
+        "pixel1x_width": 29,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 51,
+        "filename": "tile_051.png",
+        "x": 395,
+        "y": 543,
+        "width": 115,
+        "height": 150,
+        "pixel1x_width": 29,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 52,
+        "filename": "tile_052.png",
+        "x": 561,
+        "y": 543,
+        "width": 115,
+        "height": 151,
+        "pixel1x_width": 29,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 53,
+        "filename": "tile_053.png",
+        "x": 726,
+        "y": 543,
+        "width": 116,
+        "height": 151,
+        "pixel1x_width": 29,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 54,
+        "filename": "tile_054.png",
+        "x": 1731,
+        "y": 543,
+        "width": 145,
+        "height": 158,
+        "pixel1x_width": 36,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 55,
+        "filename": "tile_055.png",
+        "x": 1897,
+        "y": 543,
+        "width": 145,
+        "height": 158,
+        "pixel1x_width": 36,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 56,
+        "filename": "tile_056.png",
+        "x": 2064,
+        "y": 543,
+        "width": 143,
+        "height": 158,
+        "pixel1x_width": 36,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 57,
+        "filename": "tile_057.png",
+        "x": 2229,
+        "y": 543,
+        "width": 145,
+        "height": 158,
+        "pixel1x_width": 36,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 58,
+        "filename": "tile_058.png",
+        "x": 2397,
+        "y": 543,
+        "width": 299,
+        "height": 163,
+        "pixel1x_width": 75,
+        "pixel1x_height": 41
+      },
+      {
+        "id": 59,
+        "filename": "tile_059.png",
+        "x": 876,
+        "y": 561,
+        "width": 149,
+        "height": 104,
+        "pixel1x_width": 37,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 60,
+        "filename": "tile_060.png",
+        "x": 1046,
+        "y": 561,
+        "width": 150,
+        "height": 104,
+        "pixel1x_width": 38,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 61,
+        "filename": "tile_061.png",
+        "x": 1218,
+        "y": 561,
+        "width": 148,
+        "height": 104,
+        "pixel1x_width": 37,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 62,
+        "filename": "tile_062.png",
+        "x": 1419,
+        "y": 561,
+        "width": 86,
+        "height": 104,
+        "pixel1x_width": 22,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 63,
+        "filename": "tile_063.png",
+        "x": 1590,
+        "y": 561,
+        "width": 87,
+        "height": 104,
+        "pixel1x_width": 22,
+        "pixel1x_height": 26
+      },
+      {
+        "id": 64,
+        "filename": "tile_064.png",
+        "x": 49,
+        "y": 740,
+        "width": 151,
+        "height": 194,
+        "pixel1x_width": 38,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 65,
+        "filename": "tile_065.png",
+        "x": 215,
+        "y": 740,
+        "width": 150,
+        "height": 194,
+        "pixel1x_width": 38,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 66,
+        "filename": "tile_066.png",
+        "x": 381,
+        "y": 740,
+        "width": 150,
+        "height": 194,
+        "pixel1x_width": 38,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 67,
+        "filename": "tile_067.png",
+        "x": 546,
+        "y": 740,
+        "width": 146,
+        "height": 194,
+        "pixel1x_width": 36,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 68,
+        "filename": "tile_068.png",
+        "x": 709,
+        "y": 740,
+        "width": 151,
+        "height": 194,
+        "pixel1x_width": 38,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 69,
+        "filename": "tile_069.png",
+        "x": 876,
+        "y": 740,
+        "width": 150,
+        "height": 194,
+        "pixel1x_width": 38,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 70,
+        "filename": "tile_070.png",
+        "x": 1055,
+        "y": 728,
+        "width": 133,
+        "height": 115,
+        "pixel1x_width": 33,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 71,
+        "filename": "tile_071.png",
+        "x": 1230,
+        "y": 728,
+        "width": 123,
+        "height": 115,
+        "pixel1x_width": 31,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 72,
+        "filename": "tile_072.png",
+        "x": 1398,
+        "y": 727,
+        "width": 129,
+        "height": 116,
+        "pixel1x_width": 32,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 73,
+        "filename": "tile_073.png",
+        "x": 1570,
+        "y": 728,
+        "width": 130,
+        "height": 115,
+        "pixel1x_width": 32,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 74,
+        "filename": "tile_074.png",
+        "x": 1731,
+        "y": 746,
+        "width": 145,
+        "height": 211,
+        "pixel1x_width": 36,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 75,
+        "filename": "tile_075.png",
+        "x": 1896,
+        "y": 746,
+        "width": 146,
+        "height": 211,
+        "pixel1x_width": 36,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 76,
+        "filename": "tile_076.png",
+        "x": 2063,
+        "y": 746,
+        "width": 143,
+        "height": 211,
+        "pixel1x_width": 36,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 77,
+        "filename": "tile_077.png",
+        "x": 2227,
+        "y": 746,
+        "width": 147,
+        "height": 212,
+        "pixel1x_width": 37,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 78,
+        "filename": "tile_078.png",
+        "x": 2397,
+        "y": 746,
+        "width": 300,
+        "height": 212,
+        "pixel1x_width": 75,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 79,
+        "filename": "tile_079.png",
+        "x": 1388,
+        "y": 872,
+        "width": 17,
+        "height": 62,
+        "pixel1x_width": 4,
+        "pixel1x_height": 16
+      },
+      {
+        "id": 80,
+        "filename": "tile_080.png",
+        "x": 1520,
+        "y": 872,
+        "width": 18,
+        "height": 62,
+        "pixel1x_width": 4,
+        "pixel1x_height": 16
+      },
+      {
+        "id": 81,
+        "filename": "tile_081.png",
+        "x": 1560,
+        "y": 872,
+        "width": 16,
+        "height": 62,
+        "pixel1x_width": 4,
+        "pixel1x_height": 16
+      },
+      {
+        "id": 82,
+        "filename": "tile_082.png",
+        "x": 1693,
+        "y": 872,
+        "width": 16,
+        "height": 62,
+        "pixel1x_width": 4,
+        "pixel1x_height": 16
+      },
+      {
+        "id": 83,
+        "filename": "tile_083.png",
+        "x": 46,
+        "y": 1035,
+        "width": 72,
+        "height": 98,
+        "pixel1x_width": 18,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 84,
+        "filename": "tile_084.png",
+        "x": 132,
+        "y": 980,
+        "width": 74,
+        "height": 153,
+        "pixel1x_width": 18,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 85,
+        "filename": "tile_085.png",
+        "x": 218,
+        "y": 986,
+        "width": 58,
+        "height": 68,
+        "pixel1x_width": 14,
+        "pixel1x_height": 17
+      },
+      {
+        "id": 86,
+        "filename": "tile_086.png",
+        "x": 378,
+        "y": 980,
+        "width": 70,
+        "height": 74,
+        "pixel1x_width": 18,
+        "pixel1x_height": 18
+      },
+      {
+        "id": 87,
+        "filename": "tile_087.png",
+        "x": 465,
+        "y": 981,
+        "width": 59,
+        "height": 73,
+        "pixel1x_width": 15,
+        "pixel1x_height": 18
+      },
+      {
+        "id": 88,
+        "filename": "tile_088.png",
+        "x": 560,
+        "y": 980,
+        "width": 195,
+        "height": 228,
+        "pixel1x_width": 49,
+        "pixel1x_height": 57
+      },
+      {
+        "id": 89,
+        "filename": "tile_089.png",
+        "x": 775,
+        "y": 991,
+        "width": 182,
+        "height": 230,
+        "pixel1x_width": 46,
+        "pixel1x_height": 58
+      },
+      {
+        "id": 90,
+        "filename": "tile_090.png",
+        "x": 977,
+        "y": 1030,
+        "width": 119,
+        "height": 88,
+        "pixel1x_width": 30,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 91,
+        "filename": "tile_091.png",
+        "x": 1113,
+        "y": 980,
+        "width": 120,
+        "height": 138,
+        "pixel1x_width": 30,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 92,
+        "filename": "tile_092.png",
+        "x": 1251,
+        "y": 980,
+        "width": 121,
+        "height": 138,
+        "pixel1x_width": 30,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 93,
+        "filename": "tile_093.png",
+        "x": 2076,
+        "y": 1007,
+        "width": 138,
+        "height": 88,
+        "pixel1x_width": 34,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 94,
+        "filename": "tile_094.png",
+        "x": 2229,
+        "y": 1007,
+        "width": 145,
+        "height": 88,
+        "pixel1x_width": 36,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 95,
+        "filename": "tile_095.png",
+        "x": 2397,
+        "y": 1007,
+        "width": 148,
+        "height": 88,
+        "pixel1x_width": 37,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 96,
+        "filename": "tile_096.png",
+        "x": 2591,
+        "y": 1000,
+        "width": 82,
+        "height": 221,
+        "pixel1x_width": 20,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 97,
+        "filename": "tile_097.png",
+        "x": 218,
+        "y": 1061,
+        "width": 58,
+        "height": 71,
+        "pixel1x_width": 14,
+        "pixel1x_height": 18
+      },
+      {
+        "id": 98,
+        "filename": "tile_098.png",
+        "x": 297,
+        "y": 1061,
+        "width": 66,
+        "height": 72,
+        "pixel1x_width": 16,
+        "pixel1x_height": 18
+      },
+      {
+        "id": 99,
+        "filename": "tile_099.png",
+        "x": 385,
+        "y": 1068,
+        "width": 55,
+        "height": 65,
+        "pixel1x_width": 14,
+        "pixel1x_height": 16
+      },
+      {
+        "id": 100,
+        "filename": "tile_100.png",
+        "x": 459,
+        "y": 1065,
+        "width": 70,
+        "height": 68,
+        "pixel1x_width": 18,
+        "pixel1x_height": 17
+      },
+      {
+        "id": 101,
+        "filename": "tile_101.png",
+        "x": 585,
+        "y": 1094,
+        "width": 145,
+        "height": 109,
+        "pixel1x_width": 36,
+        "pixel1x_height": 27
+      },
+      {
+        "id": 102,
+        "filename": "tile_102.png",
+        "x": 798,
+        "y": 1117,
+        "width": 135,
+        "height": 85,
+        "pixel1x_width": 34,
+        "pixel1x_height": 21
+      },
+      {
+        "id": 103,
+        "filename": "tile_103.png",
+        "x": 1385,
+        "y": 1066,
+        "width": 168,
+        "height": 150,
+        "pixel1x_width": 42,
+        "pixel1x_height": 38
+      },
+      {
+        "id": 104,
+        "filename": "tile_104.png",
+        "x": 1569,
+        "y": 1066,
+        "width": 87,
+        "height": 155,
+        "pixel1x_width": 22,
+        "pixel1x_height": 39
+      },
+      {
+        "id": 105,
+        "filename": "tile_105.png",
+        "x": 1676,
+        "y": 1063,
+        "width": 82,
+        "height": 158,
+        "pixel1x_width": 20,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 106,
+        "filename": "tile_106.png",
+        "x": 1778,
+        "y": 1047,
+        "width": 116,
+        "height": 163,
+        "pixel1x_width": 29,
+        "pixel1x_height": 41
+      },
+      {
+        "id": 107,
+        "filename": "tile_107.png",
+        "x": 1911,
+        "y": 1049,
+        "width": 152,
+        "height": 172,
+        "pixel1x_width": 38,
+        "pixel1x_height": 43
+      },
+      {
+        "id": 108,
+        "filename": "tile_108.png",
+        "x": 46,
+        "y": 1140,
+        "width": 72,
+        "height": 81,
+        "pixel1x_width": 18,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 109,
+        "filename": "tile_109.png",
+        "x": 131,
+        "y": 1139,
+        "width": 71,
+        "height": 82,
+        "pixel1x_width": 18,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 110,
+        "filename": "tile_110.png",
+        "x": 219,
+        "y": 1141,
+        "width": 57,
+        "height": 79,
+        "pixel1x_width": 14,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 111,
+        "filename": "tile_111.png",
+        "x": 297,
+        "y": 1140,
+        "width": 67,
+        "height": 81,
+        "pixel1x_width": 17,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 112,
+        "filename": "tile_112.png",
+        "x": 380,
+        "y": 1140,
+        "width": 66,
+        "height": 81,
+        "pixel1x_width": 16,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 113,
+        "filename": "tile_113.png",
+        "x": 463,
+        "y": 1140,
+        "width": 65,
+        "height": 81,
+        "pixel1x_width": 16,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 114,
+        "filename": "tile_114.png",
+        "x": 979,
+        "y": 1129,
+        "width": 114,
+        "height": 98,
+        "pixel1x_width": 28,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 115,
+        "filename": "tile_115.png",
+        "x": 1112,
+        "y": 1140,
+        "width": 123,
+        "height": 87,
+        "pixel1x_width": 31,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 116,
+        "filename": "tile_116.png",
+        "x": 1250,
+        "y": 1140,
+        "width": 123,
+        "height": 87,
+        "pixel1x_width": 31,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 117,
+        "filename": "tile_117.png",
+        "x": 2076,
+        "y": 1135,
+        "width": 169,
+        "height": 86,
+        "pixel1x_width": 42,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 118,
+        "filename": "tile_118.png",
+        "x": 2250,
+        "y": 1136,
+        "width": 124,
+        "height": 85,
+        "pixel1x_width": 31,
+        "pixel1x_height": 21
+      },
+      {
+        "id": 119,
+        "filename": "tile_119.png",
+        "x": 2391,
+        "y": 1139,
+        "width": 159,
+        "height": 82,
+        "pixel1x_width": 40,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 120,
+        "filename": "tile_120.png",
+        "x": 45,
+        "y": 1266,
+        "width": 277,
+        "height": 242,
+        "pixel1x_width": 69,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 121,
+        "filename": "tile_121.png",
+        "x": 333,
+        "y": 1266,
+        "width": 230,
+        "height": 242,
+        "pixel1x_width": 58,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 122,
+        "filename": "tile_122.png",
+        "x": 574,
+        "y": 1266,
+        "width": 114,
+        "height": 242,
+        "pixel1x_width": 28,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 123,
+        "filename": "tile_123.png",
+        "x": 700,
+        "y": 1266,
+        "width": 126,
+        "height": 116,
+        "pixel1x_width": 32,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 124,
+        "filename": "tile_124.png",
+        "x": 837,
+        "y": 1266,
+        "width": 127,
+        "height": 242,
+        "pixel1x_width": 32,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 125,
+        "filename": "tile_125.png",
+        "x": 975,
+        "y": 1266,
+        "width": 125,
+        "height": 242,
+        "pixel1x_width": 31,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 126,
+        "filename": "tile_126.png",
+        "x": 1112,
+        "y": 1265,
+        "width": 258,
+        "height": 243,
+        "pixel1x_width": 64,
+        "pixel1x_height": 61
+      },
+      {
+        "id": 127,
+        "filename": "tile_127.png",
+        "x": 1382,
+        "y": 1266,
+        "width": 120,
+        "height": 242,
+        "pixel1x_width": 30,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 128,
+        "filename": "tile_128.png",
+        "x": 1513,
+        "y": 1266,
+        "width": 127,
+        "height": 242,
+        "pixel1x_width": 32,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 129,
+        "filename": "tile_129.png",
+        "x": 1651,
+        "y": 1266,
+        "width": 104,
+        "height": 115,
+        "pixel1x_width": 26,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 130,
+        "filename": "tile_130.png",
+        "x": 1789,
+        "y": 1268,
+        "width": 127,
+        "height": 113,
+        "pixel1x_width": 32,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 131,
+        "filename": "tile_131.png",
+        "x": 1927,
+        "y": 1270,
+        "width": 102,
+        "height": 111,
+        "pixel1x_width": 26,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 132,
+        "filename": "tile_132.png",
+        "x": 2205,
+        "y": 1267,
+        "width": 81,
+        "height": 115,
+        "pixel1x_width": 20,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 133,
+        "filename": "tile_133.png",
+        "x": 2316,
+        "y": 1266,
+        "width": 91,
+        "height": 115,
+        "pixel1x_width": 23,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 134,
+        "filename": "tile_134.png",
+        "x": 2059,
+        "y": 1286,
+        "width": 109,
+        "height": 95,
+        "pixel1x_width": 27,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 135,
+        "filename": "tile_135.png",
+        "x": 700,
+        "y": 1392,
+        "width": 126,
+        "height": 116,
+        "pixel1x_width": 32,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 136,
+        "filename": "tile_136.png",
+        "x": 1651,
+        "y": 1393,
+        "width": 104,
+        "height": 116,
+        "pixel1x_width": 26,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 137,
+        "filename": "tile_137.png",
+        "x": 1796,
+        "y": 1390,
+        "width": 112,
+        "height": 118,
+        "pixel1x_width": 28,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 138,
+        "filename": "tile_138.png",
+        "x": 1939,
+        "y": 1393,
+        "width": 79,
+        "height": 115,
+        "pixel1x_width": 20,
+        "pixel1x_height": 29
+      },
+      {
+        "id": 139,
+        "filename": "tile_139.png",
+        "x": 2041,
+        "y": 1394,
+        "width": 150,
+        "height": 114,
+        "pixel1x_width": 38,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 140,
+        "filename": "tile_140.png",
+        "x": 2212,
+        "y": 1416,
+        "width": 234,
+        "height": 92,
+        "pixel1x_width": 58,
+        "pixel1x_height": 23
+      }
+    ]
+  },
+  "sheet_03_forest_trees_and_vines": {
+    "original_width": 2752,
+    "original_height": 1536,
+    "pixel1x_width": 688,
+    "pixel1x_height": 384,
+    "tile_count": 80,
+    "tiles": [
+      {
+        "id": 1,
+        "filename": "tile_001.png",
+        "x": 16,
+        "y": 28,
+        "width": 203,
+        "height": 218,
+        "pixel1x_width": 51,
+        "pixel1x_height": 54
+      },
+      {
+        "id": 2,
+        "filename": "tile_002.png",
+        "x": 236,
+        "y": 46,
+        "width": 218,
+        "height": 200,
+        "pixel1x_width": 54,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 3,
+        "filename": "tile_003.png",
+        "x": 466,
+        "y": 46,
+        "width": 217,
+        "height": 198,
+        "pixel1x_width": 54,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 4,
+        "filename": "tile_004.png",
+        "x": 702,
+        "y": 42,
+        "width": 203,
+        "height": 203,
+        "pixel1x_width": 51,
+        "pixel1x_height": 51
+      },
+      {
+        "id": 5,
+        "filename": "tile_005.png",
+        "x": 927,
+        "y": 20,
+        "width": 214,
+        "height": 224,
+        "pixel1x_width": 54,
+        "pixel1x_height": 56
+      },
+      {
+        "id": 6,
+        "filename": "tile_006.png",
+        "x": 1168,
+        "y": 31,
+        "width": 185,
+        "height": 215,
+        "pixel1x_width": 46,
+        "pixel1x_height": 54
+      },
+      {
+        "id": 7,
+        "filename": "tile_007.png",
+        "x": 1382,
+        "y": 6,
+        "width": 374,
+        "height": 495,
+        "pixel1x_width": 94,
+        "pixel1x_height": 124
+      },
+      {
+        "id": 8,
+        "filename": "tile_008.png",
+        "x": 1763,
+        "y": 8,
+        "width": 527,
+        "height": 496,
+        "pixel1x_width": 132,
+        "pixel1x_height": 124
+      },
+      {
+        "id": 9,
+        "filename": "tile_009.png",
+        "x": 2302,
+        "y": 11,
+        "width": 442,
+        "height": 492,
+        "pixel1x_width": 110,
+        "pixel1x_height": 123
+      },
+      {
+        "id": 10,
+        "filename": "tile_010.png",
+        "x": 10,
+        "y": 280,
+        "width": 212,
+        "height": 220,
+        "pixel1x_width": 53,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 11,
+        "filename": "tile_011.png",
+        "x": 234,
+        "y": 286,
+        "width": 220,
+        "height": 212,
+        "pixel1x_width": 55,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 12,
+        "filename": "tile_012.png",
+        "x": 468,
+        "y": 279,
+        "width": 215,
+        "height": 221,
+        "pixel1x_width": 54,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 13,
+        "filename": "tile_013.png",
+        "x": 701,
+        "y": 279,
+        "width": 212,
+        "height": 219,
+        "pixel1x_width": 53,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 14,
+        "filename": "tile_014.png",
+        "x": 925,
+        "y": 278,
+        "width": 218,
+        "height": 213,
+        "pixel1x_width": 54,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 15,
+        "filename": "tile_015.png",
+        "x": 1163,
+        "y": 283,
+        "width": 202,
+        "height": 219,
+        "pixel1x_width": 50,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 16,
+        "filename": "tile_016.png",
+        "x": 1635,
+        "y": 361,
+        "width": 105,
+        "height": 140,
+        "pixel1x_width": 26,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 17,
+        "filename": "tile_017.png",
+        "x": 21,
+        "y": 527,
+        "width": 187,
+        "height": 149,
+        "pixel1x_width": 47,
+        "pixel1x_height": 37
+      },
+      {
+        "id": 18,
+        "filename": "tile_018.png",
+        "x": 259,
+        "y": 532,
+        "width": 85,
+        "height": 142,
+        "pixel1x_width": 21,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 19,
+        "filename": "tile_019.png",
+        "x": 342,
+        "y": 550,
+        "width": 91,
+        "height": 81,
+        "pixel1x_width": 23,
+        "pixel1x_height": 20
+      },
+      {
+        "id": 20,
+        "filename": "tile_020.png",
+        "x": 462,
+        "y": 524,
+        "width": 224,
+        "height": 241,
+        "pixel1x_width": 56,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 21,
+        "filename": "tile_021.png",
+        "x": 692,
+        "y": 524,
+        "width": 224,
+        "height": 241,
+        "pixel1x_width": 56,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 22,
+        "filename": "tile_022.png",
+        "x": 922,
+        "y": 528,
+        "width": 225,
+        "height": 237,
+        "pixel1x_width": 56,
+        "pixel1x_height": 59
+      },
+      {
+        "id": 23,
+        "filename": "tile_023.png",
+        "x": 1152,
+        "y": 535,
+        "width": 224,
+        "height": 230,
+        "pixel1x_width": 56,
+        "pixel1x_height": 58
+      },
+      {
+        "id": 24,
+        "filename": "tile_024.png",
+        "x": 1403,
+        "y": 520,
+        "width": 184,
+        "height": 241,
+        "pixel1x_width": 46,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 25,
+        "filename": "tile_025.png",
+        "x": 1632,
+        "y": 514,
+        "width": 178,
+        "height": 244,
+        "pixel1x_width": 44,
+        "pixel1x_height": 61
+      },
+      {
+        "id": 26,
+        "filename": "tile_026.png",
+        "x": 1858,
+        "y": 516,
+        "width": 184,
+        "height": 247,
+        "pixel1x_width": 46,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 27,
+        "filename": "tile_027.png",
+        "x": 2095,
+        "y": 515,
+        "width": 166,
+        "height": 248,
+        "pixel1x_width": 42,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 28,
+        "filename": "tile_028.png",
+        "x": 2527,
+        "y": 521,
+        "width": 217,
+        "height": 242,
+        "pixel1x_width": 54,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 29,
+        "filename": "tile_029.png",
+        "x": 325,
+        "y": 637,
+        "width": 113,
+        "height": 114,
+        "pixel1x_width": 28,
+        "pixel1x_height": 28
+      },
+      {
+        "id": 30,
+        "filename": "tile_030.png",
+        "x": 2298,
+        "y": 594,
+        "width": 210,
+        "height": 168,
+        "pixel1x_width": 52,
+        "pixel1x_height": 42
+      },
+      {
+        "id": 31,
+        "filename": "tile_031.png",
+        "x": 19,
+        "y": 699,
+        "width": 80,
+        "height": 55,
+        "pixel1x_width": 20,
+        "pixel1x_height": 14
+      },
+      {
+        "id": 32,
+        "filename": "tile_032.png",
+        "x": 143,
+        "y": 699,
+        "width": 68,
+        "height": 59,
+        "pixel1x_width": 17,
+        "pixel1x_height": 15
+      },
+      {
+        "id": 33,
+        "filename": "tile_033.png",
+        "x": 251,
+        "y": 662,
+        "width": 75,
+        "height": 89,
+        "pixel1x_width": 19,
+        "pixel1x_height": 22
+      },
+      {
+        "id": 34,
+        "filename": "tile_034.png",
+        "x": 26,
+        "y": 772,
+        "width": 80,
+        "height": 251,
+        "pixel1x_width": 20,
+        "pixel1x_height": 63
+      },
+      {
+        "id": 35,
+        "filename": "tile_035.png",
+        "x": 133,
+        "y": 772,
+        "width": 79,
+        "height": 251,
+        "pixel1x_width": 20,
+        "pixel1x_height": 63
+      },
+      {
+        "id": 36,
+        "filename": "tile_036.png",
+        "x": 253,
+        "y": 772,
+        "width": 77,
+        "height": 251,
+        "pixel1x_width": 19,
+        "pixel1x_height": 63
+      },
+      {
+        "id": 37,
+        "filename": "tile_037.png",
+        "x": 359,
+        "y": 772,
+        "width": 77,
+        "height": 251,
+        "pixel1x_width": 19,
+        "pixel1x_height": 63
+      },
+      {
+        "id": 38,
+        "filename": "tile_038.png",
+        "x": 462,
+        "y": 787,
+        "width": 224,
+        "height": 98,
+        "pixel1x_width": 56,
+        "pixel1x_height": 24
+      },
+      {
+        "id": 39,
+        "filename": "tile_039.png",
+        "x": 692,
+        "y": 784,
+        "width": 223,
+        "height": 143,
+        "pixel1x_width": 56,
+        "pixel1x_height": 36
+      },
+      {
+        "id": 40,
+        "filename": "tile_040.png",
+        "x": 922,
+        "y": 781,
+        "width": 222,
+        "height": 238,
+        "pixel1x_width": 56,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 41,
+        "filename": "tile_041.png",
+        "x": 1160,
+        "y": 781,
+        "width": 206,
+        "height": 240,
+        "pixel1x_width": 52,
+        "pixel1x_height": 60
+      },
+      {
+        "id": 42,
+        "filename": "tile_042.png",
+        "x": 1401,
+        "y": 773,
+        "width": 180,
+        "height": 245,
+        "pixel1x_width": 45,
+        "pixel1x_height": 61
+      },
+      {
+        "id": 43,
+        "filename": "tile_043.png",
+        "x": 1610,
+        "y": 773,
+        "width": 223,
+        "height": 249,
+        "pixel1x_width": 56,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 44,
+        "filename": "tile_044.png",
+        "x": 1851,
+        "y": 772,
+        "width": 201,
+        "height": 248,
+        "pixel1x_width": 50,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 45,
+        "filename": "tile_045.png",
+        "x": 2087,
+        "y": 772,
+        "width": 183,
+        "height": 249,
+        "pixel1x_width": 46,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 46,
+        "filename": "tile_046.png",
+        "x": 2527,
+        "y": 773,
+        "width": 218,
+        "height": 249,
+        "pixel1x_width": 54,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 47,
+        "filename": "tile_047.png",
+        "x": 2297,
+        "y": 801,
+        "width": 218,
+        "height": 217,
+        "pixel1x_width": 54,
+        "pixel1x_height": 54
+      },
+      {
+        "id": 48,
+        "filename": "tile_048.png",
+        "x": 462,
+        "y": 946,
+        "width": 223,
+        "height": 69,
+        "pixel1x_width": 56,
+        "pixel1x_height": 17
+      },
+      {
+        "id": 49,
+        "filename": "tile_049.png",
+        "x": 692,
+        "y": 945,
+        "width": 224,
+        "height": 70,
+        "pixel1x_width": 56,
+        "pixel1x_height": 18
+      },
+      {
+        "id": 50,
+        "filename": "tile_050.png",
+        "x": 26,
+        "y": 1029,
+        "width": 80,
+        "height": 249,
+        "pixel1x_width": 20,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 51,
+        "filename": "tile_051.png",
+        "x": 137,
+        "y": 1029,
+        "width": 74,
+        "height": 249,
+        "pixel1x_width": 18,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 52,
+        "filename": "tile_052.png",
+        "x": 262,
+        "y": 1028,
+        "width": 72,
+        "height": 250,
+        "pixel1x_width": 18,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 53,
+        "filename": "tile_053.png",
+        "x": 359,
+        "y": 1029,
+        "width": 77,
+        "height": 249,
+        "pixel1x_width": 19,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 54,
+        "filename": "tile_054.png",
+        "x": 468,
+        "y": 1029,
+        "width": 212,
+        "height": 235,
+        "pixel1x_width": 53,
+        "pixel1x_height": 59
+      },
+      {
+        "id": 55,
+        "filename": "tile_055.png",
+        "x": 704,
+        "y": 1030,
+        "width": 206,
+        "height": 247,
+        "pixel1x_width": 52,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 56,
+        "filename": "tile_056.png",
+        "x": 933,
+        "y": 1029,
+        "width": 205,
+        "height": 250,
+        "pixel1x_width": 51,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 57,
+        "filename": "tile_057.png",
+        "x": 1164,
+        "y": 1029,
+        "width": 133,
+        "height": 249,
+        "pixel1x_width": 33,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 58,
+        "filename": "tile_058.png",
+        "x": 1298,
+        "y": 1030,
+        "width": 62,
+        "height": 219,
+        "pixel1x_width": 16,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 59,
+        "filename": "tile_059.png",
+        "x": 1382,
+        "y": 1057,
+        "width": 222,
+        "height": 219,
+        "pixel1x_width": 56,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 60,
+        "filename": "tile_060.png",
+        "x": 1612,
+        "y": 1071,
+        "width": 217,
+        "height": 200,
+        "pixel1x_width": 54,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 61,
+        "filename": "tile_061.png",
+        "x": 1841,
+        "y": 1077,
+        "width": 219,
+        "height": 198,
+        "pixel1x_width": 55,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 62,
+        "filename": "tile_062.png",
+        "x": 2069,
+        "y": 1046,
+        "width": 221,
+        "height": 227,
+        "pixel1x_width": 55,
+        "pixel1x_height": 57
+      },
+      {
+        "id": 63,
+        "filename": "tile_063.png",
+        "x": 2303,
+        "y": 1048,
+        "width": 210,
+        "height": 220,
+        "pixel1x_width": 52,
+        "pixel1x_height": 55
+      },
+      {
+        "id": 64,
+        "filename": "tile_064.png",
+        "x": 2530,
+        "y": 1062,
+        "width": 208,
+        "height": 212,
+        "pixel1x_width": 52,
+        "pixel1x_height": 53
+      },
+      {
+        "id": 65,
+        "filename": "tile_065.png",
+        "x": 32,
+        "y": 1284,
+        "width": 75,
+        "height": 250,
+        "pixel1x_width": 19,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 66,
+        "filename": "tile_066.png",
+        "x": 135,
+        "y": 1284,
+        "width": 73,
+        "height": 252,
+        "pixel1x_width": 18,
+        "pixel1x_height": 63
+      },
+      {
+        "id": 67,
+        "filename": "tile_067.png",
+        "x": 251,
+        "y": 1284,
+        "width": 70,
+        "height": 250,
+        "pixel1x_width": 18,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 68,
+        "filename": "tile_068.png",
+        "x": 360,
+        "y": 1284,
+        "width": 66,
+        "height": 250,
+        "pixel1x_width": 16,
+        "pixel1x_height": 62
+      },
+      {
+        "id": 69,
+        "filename": "tile_069.png",
+        "x": 462,
+        "y": 1297,
+        "width": 224,
+        "height": 68,
+        "pixel1x_width": 56,
+        "pixel1x_height": 17
+      },
+      {
+        "id": 70,
+        "filename": "tile_070.png",
+        "x": 692,
+        "y": 1296,
+        "width": 224,
+        "height": 69,
+        "pixel1x_width": 56,
+        "pixel1x_height": 17
+      },
+      {
+        "id": 71,
+        "filename": "tile_071.png",
+        "x": 1382,
+        "y": 1301,
+        "width": 221,
+        "height": 233,
+        "pixel1x_width": 55,
+        "pixel1x_height": 58
+      },
+      {
+        "id": 72,
+        "filename": "tile_072.png",
+        "x": 1613,
+        "y": 1331,
+        "width": 218,
+        "height": 192,
+        "pixel1x_width": 54,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 73,
+        "filename": "tile_073.png",
+        "x": 2071,
+        "y": 1304,
+        "width": 217,
+        "height": 224,
+        "pixel1x_width": 54,
+        "pixel1x_height": 56
+      },
+      {
+        "id": 74,
+        "filename": "tile_074.png",
+        "x": 2299,
+        "y": 1329,
+        "width": 220,
+        "height": 201,
+        "pixel1x_width": 55,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 75,
+        "filename": "tile_075.png",
+        "x": 2525,
+        "y": 1302,
+        "width": 222,
+        "height": 232,
+        "pixel1x_width": 56,
+        "pixel1x_height": 58
+      },
+      {
+        "id": 76,
+        "filename": "tile_076.png",
+        "x": 462,
+        "y": 1387,
+        "width": 454,
+        "height": 147,
+        "pixel1x_width": 114,
+        "pixel1x_height": 37
+      },
+      {
+        "id": 77,
+        "filename": "tile_077.png",
+        "x": 1840,
+        "y": 1361,
+        "width": 220,
+        "height": 170,
+        "pixel1x_width": 55,
+        "pixel1x_height": 42
+      },
+      {
+        "id": 78,
+        "filename": "tile_078.png",
+        "x": 2252,
+        "y": 1435,
+        "width": 19,
+        "height": 16,
+        "pixel1x_width": 5,
+        "pixel1x_height": 4
+      },
+      {
+        "id": 79,
+        "filename": "tile_079.png",
+        "x": 2011,
+        "y": 1501,
+        "width": 34,
+        "height": 24,
+        "pixel1x_width": 8,
+        "pixel1x_height": 6
+      },
+      {
+        "id": 80,
+        "filename": "tile_080.png",
+        "x": 2203,
+        "y": 1470,
+        "width": 62,
+        "height": 49,
+        "pixel1x_width": 16,
+        "pixel1x_height": 12
+      }
+    ]
+  },
+  "sheet_04_plants_flowers_and_trees": {
+    "original_width": 2400,
+    "original_height": 1792,
+    "pixel1x_width": 600,
+    "pixel1x_height": 448,
+    "tile_count": 67,
+    "tiles": [
+      {
+        "id": 1,
+        "filename": "tile_001.png",
+        "x": 17,
+        "y": 55,
+        "width": 170,
+        "height": 136,
+        "pixel1x_width": 42,
+        "pixel1x_height": 34
+      },
+      {
+        "id": 2,
+        "filename": "tile_002.png",
+        "x": 215,
+        "y": 54,
+        "width": 175,
+        "height": 139,
+        "pixel1x_width": 44,
+        "pixel1x_height": 35
+      },
+      {
+        "id": 3,
+        "filename": "tile_003.png",
+        "x": 411,
+        "y": 40,
+        "width": 180,
+        "height": 160,
+        "pixel1x_width": 45,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 4,
+        "filename": "tile_004.png",
+        "x": 609,
+        "y": 22,
+        "width": 183,
+        "height": 178,
+        "pixel1x_width": 46,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 5,
+        "filename": "tile_005.png",
+        "x": 810,
+        "y": 22,
+        "width": 185,
+        "height": 181,
+        "pixel1x_width": 46,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 6,
+        "filename": "tile_006.png",
+        "x": 1008,
+        "y": 22,
+        "width": 182,
+        "height": 181,
+        "pixel1x_width": 46,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 7,
+        "filename": "tile_007.png",
+        "x": 1210,
+        "y": 22,
+        "width": 180,
+        "height": 176,
+        "pixel1x_width": 45,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 8,
+        "filename": "tile_008.png",
+        "x": 1420,
+        "y": 31,
+        "width": 85,
+        "height": 161,
+        "pixel1x_width": 21,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 9,
+        "filename": "tile_009.png",
+        "x": 1505,
+        "y": 72,
+        "width": 78,
+        "height": 125,
+        "pixel1x_width": 20,
+        "pixel1x_height": 31
+      },
+      {
+        "id": 10,
+        "filename": "tile_010.png",
+        "x": 1620,
+        "y": 27,
+        "width": 160,
+        "height": 174,
+        "pixel1x_width": 40,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 11,
+        "filename": "tile_011.png",
+        "x": 1819,
+        "y": 22,
+        "width": 162,
+        "height": 176,
+        "pixel1x_width": 40,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 12,
+        "filename": "tile_012.png",
+        "x": 2011,
+        "y": 27,
+        "width": 180,
+        "height": 181,
+        "pixel1x_width": 45,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 13,
+        "filename": "tile_013.png",
+        "x": 2220,
+        "y": 57,
+        "width": 150,
+        "height": 128,
+        "pixel1x_width": 38,
+        "pixel1x_height": 32
+      },
+      {
+        "id": 14,
+        "filename": "tile_014.png",
+        "x": 215,
+        "y": 237,
+        "width": 170,
+        "height": 179,
+        "pixel1x_width": 42,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 15,
+        "filename": "tile_015.png",
+        "x": 419,
+        "y": 237,
+        "width": 173,
+        "height": 179,
+        "pixel1x_width": 43,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 16,
+        "filename": "tile_016.png",
+        "x": 609,
+        "y": 235,
+        "width": 184,
+        "height": 181,
+        "pixel1x_width": 46,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 17,
+        "filename": "tile_017.png",
+        "x": 810,
+        "y": 234,
+        "width": 185,
+        "height": 182,
+        "pixel1x_width": 46,
+        "pixel1x_height": 46
+      },
+      {
+        "id": 18,
+        "filename": "tile_018.png",
+        "x": 1008,
+        "y": 235,
+        "width": 182,
+        "height": 181,
+        "pixel1x_width": 46,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 19,
+        "filename": "tile_019.png",
+        "x": 1630,
+        "y": 238,
+        "width": 141,
+        "height": 178,
+        "pixel1x_width": 35,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 20,
+        "filename": "tile_020.png",
+        "x": 16,
+        "y": 275,
+        "width": 173,
+        "height": 131,
+        "pixel1x_width": 43,
+        "pixel1x_height": 33
+      },
+      {
+        "id": 21,
+        "filename": "tile_021.png",
+        "x": 1210,
+        "y": 242,
+        "width": 179,
+        "height": 165,
+        "pixel1x_width": 45,
+        "pixel1x_height": 41
+      },
+      {
+        "id": 22,
+        "filename": "tile_022.png",
+        "x": 1420,
+        "y": 247,
+        "width": 160,
+        "height": 157,
+        "pixel1x_width": 40,
+        "pixel1x_height": 39
+      },
+      {
+        "id": 23,
+        "filename": "tile_023.png",
+        "x": 1809,
+        "y": 241,
+        "width": 182,
+        "height": 180,
+        "pixel1x_width": 46,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 24,
+        "filename": "tile_024.png",
+        "x": 2010,
+        "y": 240,
+        "width": 182,
+        "height": 181,
+        "pixel1x_width": 46,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 25,
+        "filename": "tile_025.png",
+        "x": 2219,
+        "y": 267,
+        "width": 86,
+        "height": 99,
+        "pixel1x_width": 22,
+        "pixel1x_height": 25
+      },
+      {
+        "id": 26,
+        "filename": "tile_026.png",
+        "x": 2309,
+        "y": 311,
+        "width": 66,
+        "height": 75,
+        "pixel1x_width": 16,
+        "pixel1x_height": 19
+      },
+      {
+        "id": 27,
+        "filename": "tile_027.png",
+        "x": 14,
+        "y": 476,
+        "width": 177,
+        "height": 194,
+        "pixel1x_width": 44,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 28,
+        "filename": "tile_028.png",
+        "x": 210,
+        "y": 477,
+        "width": 182,
+        "height": 189,
+        "pixel1x_width": 46,
+        "pixel1x_height": 47
+      },
+      {
+        "id": 29,
+        "filename": "tile_029.png",
+        "x": 410,
+        "y": 477,
+        "width": 186,
+        "height": 188,
+        "pixel1x_width": 46,
+        "pixel1x_height": 47
+      },
+      {
+        "id": 30,
+        "filename": "tile_030.png",
+        "x": 610,
+        "y": 476,
+        "width": 185,
+        "height": 194,
+        "pixel1x_width": 46,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 31,
+        "filename": "tile_031.png",
+        "x": 810,
+        "y": 476,
+        "width": 175,
+        "height": 195,
+        "pixel1x_width": 44,
+        "pixel1x_height": 49
+      },
+      {
+        "id": 32,
+        "filename": "tile_032.png",
+        "x": 1016,
+        "y": 477,
+        "width": 175,
+        "height": 193,
+        "pixel1x_width": 44,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 33,
+        "filename": "tile_033.png",
+        "x": 1209,
+        "y": 471,
+        "width": 186,
+        "height": 200,
+        "pixel1x_width": 46,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 34,
+        "filename": "tile_034.png",
+        "x": 1607,
+        "y": 477,
+        "width": 184,
+        "height": 191,
+        "pixel1x_width": 46,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 35,
+        "filename": "tile_035.png",
+        "x": 2225,
+        "y": 471,
+        "width": 154,
+        "height": 195,
+        "pixel1x_width": 38,
+        "pixel1x_height": 49
+      },
+      {
+        "id": 36,
+        "filename": "tile_036.png",
+        "x": 1405,
+        "y": 532,
+        "width": 190,
+        "height": 132,
+        "pixel1x_width": 48,
+        "pixel1x_height": 33
+      },
+      {
+        "id": 37,
+        "filename": "tile_037.png",
+        "x": 1811,
+        "y": 506,
+        "width": 179,
+        "height": 159,
+        "pixel1x_width": 45,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 38,
+        "filename": "tile_038.png",
+        "x": 2025,
+        "y": 487,
+        "width": 155,
+        "height": 179,
+        "pixel1x_width": 39,
+        "pixel1x_height": 45
+      },
+      {
+        "id": 39,
+        "filename": "tile_039.png",
+        "x": 11,
+        "y": 691,
+        "width": 179,
+        "height": 195,
+        "pixel1x_width": 45,
+        "pixel1x_height": 49
+      },
+      {
+        "id": 40,
+        "filename": "tile_040.png",
+        "x": 210,
+        "y": 696,
+        "width": 185,
+        "height": 190,
+        "pixel1x_width": 46,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 41,
+        "filename": "tile_041.png",
+        "x": 410,
+        "y": 696,
+        "width": 186,
+        "height": 190,
+        "pixel1x_width": 46,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 42,
+        "filename": "tile_042.png",
+        "x": 614,
+        "y": 711,
+        "width": 176,
+        "height": 175,
+        "pixel1x_width": 44,
+        "pixel1x_height": 44
+      },
+      {
+        "id": 43,
+        "filename": "tile_043.png",
+        "x": 808,
+        "y": 692,
+        "width": 187,
+        "height": 194,
+        "pixel1x_width": 47,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 44,
+        "filename": "tile_044.png",
+        "x": 1015,
+        "y": 689,
+        "width": 174,
+        "height": 201,
+        "pixel1x_width": 44,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 45,
+        "filename": "tile_045.png",
+        "x": 1207,
+        "y": 687,
+        "width": 188,
+        "height": 203,
+        "pixel1x_width": 47,
+        "pixel1x_height": 51
+      },
+      {
+        "id": 46,
+        "filename": "tile_046.png",
+        "x": 1405,
+        "y": 701,
+        "width": 190,
+        "height": 186,
+        "pixel1x_width": 48,
+        "pixel1x_height": 46
+      },
+      {
+        "id": 47,
+        "filename": "tile_047.png",
+        "x": 1607,
+        "y": 697,
+        "width": 183,
+        "height": 190,
+        "pixel1x_width": 46,
+        "pixel1x_height": 48
+      },
+      {
+        "id": 48,
+        "filename": "tile_048.png",
+        "x": 2020,
+        "y": 702,
+        "width": 160,
+        "height": 184,
+        "pixel1x_width": 40,
+        "pixel1x_height": 46
+      },
+      {
+        "id": 49,
+        "filename": "tile_049.png",
+        "x": 2225,
+        "y": 691,
+        "width": 155,
+        "height": 195,
+        "pixel1x_width": 39,
+        "pixel1x_height": 49
+      },
+      {
+        "id": 50,
+        "filename": "tile_050.png",
+        "x": 1205,
+        "y": 785,
+        "width": 38,
+        "height": 41,
+        "pixel1x_width": 10,
+        "pixel1x_height": 10
+      },
+      {
+        "id": 51,
+        "filename": "tile_051.png",
+        "x": 1820,
+        "y": 726,
+        "width": 156,
+        "height": 160,
+        "pixel1x_width": 39,
+        "pixel1x_height": 40
+      },
+      {
+        "id": 52,
+        "filename": "tile_052.png",
+        "x": 605,
+        "y": 903,
+        "width": 189,
+        "height": 338,
+        "pixel1x_width": 47,
+        "pixel1x_height": 84
+      },
+      {
+        "id": 53,
+        "filename": "tile_053.png",
+        "x": 806,
+        "y": 951,
+        "width": 189,
+        "height": 295,
+        "pixel1x_width": 47,
+        "pixel1x_height": 74
+      },
+      {
+        "id": 54,
+        "filename": "tile_054.png",
+        "x": 1010,
+        "y": 906,
+        "width": 185,
+        "height": 339,
+        "pixel1x_width": 46,
+        "pixel1x_height": 85
+      },
+      {
+        "id": 55,
+        "filename": "tile_055.png",
+        "x": 1410,
+        "y": 941,
+        "width": 184,
+        "height": 309,
+        "pixel1x_width": 46,
+        "pixel1x_height": 77
+      },
+      {
+        "id": 56,
+        "filename": "tile_056.png",
+        "x": 1606,
+        "y": 904,
+        "width": 189,
+        "height": 346,
+        "pixel1x_width": 47,
+        "pixel1x_height": 86
+      },
+      {
+        "id": 57,
+        "filename": "tile_057.png",
+        "x": 1811,
+        "y": 936,
+        "width": 269,
+        "height": 315,
+        "pixel1x_width": 67,
+        "pixel1x_height": 79
+      },
+      {
+        "id": 58,
+        "filename": "tile_058.png",
+        "x": 2095,
+        "y": 916,
+        "width": 298,
+        "height": 336,
+        "pixel1x_width": 74,
+        "pixel1x_height": 84
+      },
+      {
+        "id": 59,
+        "filename": "tile_059.png",
+        "x": 410,
+        "y": 971,
+        "width": 181,
+        "height": 280,
+        "pixel1x_width": 45,
+        "pixel1x_height": 70
+      },
+      {
+        "id": 60,
+        "filename": "tile_060.png",
+        "x": 1206,
+        "y": 972,
+        "width": 188,
+        "height": 274,
+        "pixel1x_width": 47,
+        "pixel1x_height": 68
+      },
+      {
+        "id": 61,
+        "filename": "tile_061.png",
+        "x": 229,
+        "y": 1046,
+        "width": 151,
+        "height": 200,
+        "pixel1x_width": 38,
+        "pixel1x_height": 50
+      },
+      {
+        "id": 62,
+        "filename": "tile_062.png",
+        "x": 41,
+        "y": 1127,
+        "width": 123,
+        "height": 119,
+        "pixel1x_width": 31,
+        "pixel1x_height": 30
+      },
+      {
+        "id": 63,
+        "filename": "tile_063.png",
+        "x": 5,
+        "y": 1266,
+        "width": 491,
+        "height": 526,
+        "pixel1x_width": 123,
+        "pixel1x_height": 132
+      },
+      {
+        "id": 64,
+        "filename": "tile_064.png",
+        "x": 535,
+        "y": 1270,
+        "width": 566,
+        "height": 522,
+        "pixel1x_width": 142,
+        "pixel1x_height": 130
+      },
+      {
+        "id": 65,
+        "filename": "tile_065.png",
+        "x": 1145,
+        "y": 1266,
+        "width": 379,
+        "height": 526,
+        "pixel1x_width": 95,
+        "pixel1x_height": 132
+      },
+      {
+        "id": 66,
+        "filename": "tile_066.png",
+        "x": 1558,
+        "y": 1296,
+        "width": 438,
+        "height": 496,
+        "pixel1x_width": 110,
+        "pixel1x_height": 124
+      },
+      {
+        "id": 67,
+        "filename": "tile_067.png",
+        "x": 2028,
+        "y": 1290,
+        "width": 352,
+        "height": 502,
+        "pixel1x_width": 88,
+        "pixel1x_height": 126
+      }
+    ]
+  }
+}

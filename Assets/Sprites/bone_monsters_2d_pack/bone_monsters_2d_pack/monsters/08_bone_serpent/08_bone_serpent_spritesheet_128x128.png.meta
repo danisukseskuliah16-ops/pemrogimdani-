@@ -1,0 +1,1692 @@
+fileFormatVersion: 2
+guid: 2e81a4f983ab5644eb4f56115be32b11
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3051590152705556723
+    second: 08_bone_serpent_spritesheet_128x128_0
+  - first:
+      213: 2411882857075075567
+    second: 08_bone_serpent_spritesheet_128x128_1
+  - first:
+      213: -6839757186788520910
+    second: 08_bone_serpent_spritesheet_128x128_2
+  - first:
+      213: -4344771594890807326
+    second: 08_bone_serpent_spritesheet_128x128_3
+  - first:
+      213: -6043195147080878799
+    second: 08_bone_serpent_spritesheet_128x128_4
+  - first:
+      213: -6916068670942406585
+    second: 08_bone_serpent_spritesheet_128x128_5
+  - first:
+      213: 8270992371668570591
+    second: 08_bone_serpent_spritesheet_128x128_6
+  - first:
+      213: -791144905273743555
+    second: 08_bone_serpent_spritesheet_128x128_7
+  - first:
+      213: 150175128070532572
+    second: 08_bone_serpent_spritesheet_128x128_8
+  - first:
+      213: -2089168833654805208
+    second: 08_bone_serpent_spritesheet_128x128_9
+  - first:
+      213: -8759818026044197457
+    second: 08_bone_serpent_spritesheet_128x128_10
+  - first:
+      213: 4643203087949388794
+    second: 08_bone_serpent_spritesheet_128x128_11
+  - first:
+      213: -4954956884503984517
+    second: 08_bone_serpent_spritesheet_128x128_12
+  - first:
+      213: -223402963855752277
+    second: 08_bone_serpent_spritesheet_128x128_13
+  - first:
+      213: -4555838899129426038
+    second: 08_bone_serpent_spritesheet_128x128_14
+  - first:
+      213: 145015941805553879
+    second: 08_bone_serpent_spritesheet_128x128_15
+  - first:
+      213: 7913249231205830995
+    second: 08_bone_serpent_spritesheet_128x128_16
+  - first:
+      213: -3004413616308477414
+    second: 08_bone_serpent_spritesheet_128x128_17
+  - first:
+      213: 2006733754647677154
+    second: 08_bone_serpent_spritesheet_128x128_18
+  - first:
+      213: -7384551816004991332
+    second: 08_bone_serpent_spritesheet_128x128_19
+  - first:
+      213: 4907002782226146163
+    second: 08_bone_serpent_spritesheet_128x128_20
+  - first:
+      213: 4747314221402772510
+    second: 08_bone_serpent_spritesheet_128x128_21
+  - first:
+      213: -8660399908251720766
+    second: 08_bone_serpent_spritesheet_128x128_22
+  - first:
+      213: 4244371379678715536
+    second: 08_bone_serpent_spritesheet_128x128_23
+  - first:
+      213: -7220983880323269760
+    second: 08_bone_serpent_spritesheet_128x128_24
+  - first:
+      213: 9045221461705241104
+    second: 08_bone_serpent_spritesheet_128x128_25
+  - first:
+      213: -8970115517470779164
+    second: 08_bone_serpent_spritesheet_128x128_26
+  - first:
+      213: -7313768571219818462
+    second: 08_bone_serpent_spritesheet_128x128_27
+  - first:
+      213: -5446845037496890489
+    second: 08_bone_serpent_spritesheet_128x128_28
+  - first:
+      213: 7820071732057538600
+    second: 08_bone_serpent_spritesheet_128x128_29
+  - first:
+      213: -5842014038316727331
+    second: 08_bone_serpent_spritesheet_128x128_30
+  - first:
+      213: 8883581937563916882
+    second: 08_bone_serpent_spritesheet_128x128_31
+  - first:
+      213: 2857377889440176685
+    second: 08_bone_serpent_spritesheet_128x128_32
+  - first:
+      213: -7003652393670762064
+    second: 08_bone_serpent_spritesheet_128x128_33
+  - first:
+      213: 804923602012014779
+    second: 08_bone_serpent_spritesheet_128x128_34
+  - first:
+      213: 953269576054539933
+    second: 08_bone_serpent_spritesheet_128x128_35
+  - first:
+      213: 2246842953841176396
+    second: 08_bone_serpent_spritesheet_128x128_36
+  - first:
+      213: -4600442896574015976
+    second: 08_bone_serpent_spritesheet_128x128_37
+  - first:
+      213: 3350411324777078567
+    second: 08_bone_serpent_spritesheet_128x128_38
+  - first:
+      213: 1319814493588633218
+    second: 08_bone_serpent_spritesheet_128x128_39
+  - first:
+      213: 7403816223329680108
+    second: 08_bone_serpent_spritesheet_128x128_40
+  - first:
+      213: 6538081511043156251
+    second: 08_bone_serpent_spritesheet_128x128_41
+  - first:
+      213: 1314984550522367871
+    second: 08_bone_serpent_spritesheet_128x128_42
+  - first:
+      213: -1068125579605024034
+    second: 08_bone_serpent_spritesheet_128x128_43
+  - first:
+      213: 1212026228439322821
+    second: 08_bone_serpent_spritesheet_128x128_44
+  - first:
+      213: 8855541289761743133
+    second: 08_bone_serpent_spritesheet_128x128_45
+  - first:
+      213: -7573369817776233181
+    second: 08_bone_serpent_spritesheet_128x128_46
+  - first:
+      213: 1966351592185295923
+    second: 08_bone_serpent_spritesheet_128x128_47
+  - first:
+      213: 3119294203441124035
+    second: 08_bone_serpent_spritesheet_128x128_48
+  - first:
+      213: -4213119272204392492
+    second: 08_bone_serpent_spritesheet_128x128_49
+  - first:
+      213: -2561918988993990299
+    second: 08_bone_serpent_spritesheet_128x128_50
+  - first:
+      213: -6070075875531469914
+    second: 08_bone_serpent_spritesheet_128x128_51
+  - first:
+      213: -7434807598093692030
+    second: 08_bone_serpent_spritesheet_128x128_52
+  - first:
+      213: 4146701721560294827
+    second: 08_bone_serpent_spritesheet_128x128_53
+  - first:
+      213: -2159590700844763036
+    second: 08_bone_serpent_spritesheet_128x128_54
+  - first:
+      213: 7132125492998793190
+    second: 08_bone_serpent_spritesheet_128x128_55
+  - first:
+      213: 2623918277216677752
+    second: 08_bone_serpent_spritesheet_128x128_56
+  - first:
+      213: 2320856840986823524
+    second: 08_bone_serpent_spritesheet_128x128_57
+  - first:
+      213: -5319231855129554169
+    second: 08_bone_serpent_spritesheet_128x128_58
+  - first:
+      213: -3434422776504844654
+    second: 08_bone_serpent_spritesheet_128x128_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1164
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f0481c631d695a20800000000000000
+      internalID: 3051590152705556723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1164
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe960d70eaab87120800000000000000
+      internalID: 2411882857075075567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1164
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c8b83c31d4411a0800000000000000
+      internalID: -6839757186788520910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1164
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e77358014544b3c0800000000000000
+      internalID: -4344771594890807326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1036
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13531ed2802422ca0800000000000000
+      internalID: -6043195147080878799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1036
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748154acf203500a0800000000000000
+      internalID: -6916068670942406585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1036
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1554d8db778c270800000000000000
+      internalID: 8270992371668570591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 1036
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d376c4b76e94505f0800000000000000
+      internalID: -791144905273743555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 908
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd2ebabb77851200800000000000000
+      internalID: 150175128070532572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 908
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d2032c308c103e0800000000000000
+      internalID: -2089168833654805208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 908
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa57294baefde6680800000000000000
+      internalID: -8759818026044197457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 908
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb58359b98ff6040800000000000000
+      internalID: 4643203087949388794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 908
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7683cd47f47c3bb0800000000000000
+      internalID: -4954956884503984517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 908
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3cb91203056ecf0800000000000000
+      internalID: -223402963855752277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 780
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fdb7bb8a866c0c0800000000000000
+      internalID: -4555838899129426038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 780
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8b6121b33330200800000000000000
+      internalID: 145015941805553879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 780
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3511825ef3281dd60800000000000000
+      internalID: 7913249231205830995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 780
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a122699ebbd2e46d0800000000000000
+      internalID: -3004413616308477414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 780
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e88f8cb7b959db10800000000000000
+      internalID: 2006733754647677154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 780
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c968e859f3dc48990800000000000000
+      internalID: -7384551816004991332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 652
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3736172380d291440800000000000000
+      internalID: 4907002782226146163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 652
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e145fdbc129d1e140800000000000000
+      internalID: 4747314221402772510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 652
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3a4df0b2410d780800000000000000
+      internalID: -8660399908251720766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 652
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e959c384907ea30800000000000000
+      internalID: 4244371379678715536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 652
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b72845b69e9cb90800000000000000
+      internalID: -7220983880323269760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 652
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0123eabeef4178d70800000000000000
+      internalID: 9045221461705241104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 524
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e85fea667fb38380800000000000000
+      internalID: -8970115517470779164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 524
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228c6070c36408a90800000000000000
+      internalID: -7313768571219818462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 524
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b06690c4be864b0800000000000000
+      internalID: -5446845037496890489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 524
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8200d5bcec9768c60800000000000000
+      internalID: 7820071732057538600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 524
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd349493f2ffceea0800000000000000
+      internalID: -5842014038316727331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 524
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ad29974b2d84b70800000000000000
+      internalID: 8883581937563916882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 396
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a13292d0277a720800000000000000
+      internalID: 2857377889440176685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 396
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1a0f041470ece90800000000000000
+      internalID: -7003652393670762064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 396
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb8014950c9ab2b00800000000000000
+      internalID: 804923602012014779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 396
+        width: 60
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d960be7f0a1ba3d00800000000000000
+      internalID: 953269576054539933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 428
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4feac123c36e2f10800000000000000
+      internalID: 2246842953841176396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 396
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8169c3c4f81f720c0800000000000000
+      internalID: -4600442896574015976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 428
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72f98c0495d0f7e20800000000000000
+      internalID: 3350411324777078567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 396
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28633cb0a4ce05210800000000000000
+      internalID: 1319814493588633218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 268
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceaf6d5c0a3afb660800000000000000
+      internalID: 7403816223329680108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 268
+        width: 79
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b19c64a7e7eebba50800000000000000
+      internalID: 6538081511043156251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 268
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f230b4b73cf3210800000000000000
+      internalID: 1314984550522367871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 300
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2622cc1714d21f0800000000000000
+      internalID: -1068125579605024034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 268
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c01594ee6bf1d010800000000000000
+      internalID: 1212026228439322821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 300
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11ad0662e335ea70800000000000000
+      internalID: 8855541289761743133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 268
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32568c2b64cf5e690800000000000000
+      internalID: -7573369817776233181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 268
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3347abbda52e94b10800000000000000
+      internalID: 1966351592185295923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 140
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c21b022d85f94b20800000000000000
+      internalID: 3119294203441124035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 140
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7a7ef085ef785c0800000000000000
+      internalID: -4213119272204392492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 140
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5617fadc04c327cd0800000000000000
+      internalID: -2561918988993990299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab474fd622c2cba0800000000000000
+      internalID: -6070075875531469914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283104e71e142d890800000000000000
+      internalID: -7434807598093692030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 140
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba52a1fde3b0c8930800000000000000
+      internalID: 4146701721560294827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 12
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46839e713b79702e0800000000000000
+      internalID: -2159590700844763036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 12
+        width: 58
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e763b729566af260800000000000000
+      internalID: 7132125492998793190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 12
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fa72165c70a6420800000000000000
+      internalID: 2623918277216677752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b0e8d1007553020800000000000000
+      internalID: 2320856840986823524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7039f0d6fca4e26b0800000000000000
+      internalID: -5319231855129554169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_bone_serpent_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 12
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29efaed5eaa7650d0800000000000000
+      internalID: -3434422776504844654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      08_bone_serpent_spritesheet_128x128_0: 3051590152705556723
+      08_bone_serpent_spritesheet_128x128_1: 2411882857075075567
+      08_bone_serpent_spritesheet_128x128_10: -8759818026044197457
+      08_bone_serpent_spritesheet_128x128_11: 4643203087949388794
+      08_bone_serpent_spritesheet_128x128_12: -4954956884503984517
+      08_bone_serpent_spritesheet_128x128_13: -223402963855752277
+      08_bone_serpent_spritesheet_128x128_14: -4555838899129426038
+      08_bone_serpent_spritesheet_128x128_15: 145015941805553879
+      08_bone_serpent_spritesheet_128x128_16: 7913249231205830995
+      08_bone_serpent_spritesheet_128x128_17: -3004413616308477414
+      08_bone_serpent_spritesheet_128x128_18: 2006733754647677154
+      08_bone_serpent_spritesheet_128x128_19: -7384551816004991332
+      08_bone_serpent_spritesheet_128x128_2: -6839757186788520910
+      08_bone_serpent_spritesheet_128x128_20: 4907002782226146163
+      08_bone_serpent_spritesheet_128x128_21: 4747314221402772510
+      08_bone_serpent_spritesheet_128x128_22: -8660399908251720766
+      08_bone_serpent_spritesheet_128x128_23: 4244371379678715536
+      08_bone_serpent_spritesheet_128x128_24: -7220983880323269760
+      08_bone_serpent_spritesheet_128x128_25: 9045221461705241104
+      08_bone_serpent_spritesheet_128x128_26: -8970115517470779164
+      08_bone_serpent_spritesheet_128x128_27: -7313768571219818462
+      08_bone_serpent_spritesheet_128x128_28: -5446845037496890489
+      08_bone_serpent_spritesheet_128x128_29: 7820071732057538600
+      08_bone_serpent_spritesheet_128x128_3: -4344771594890807326
+      08_bone_serpent_spritesheet_128x128_30: -5842014038316727331
+      08_bone_serpent_spritesheet_128x128_31: 8883581937563916882
+      08_bone_serpent_spritesheet_128x128_32: 2857377889440176685
+      08_bone_serpent_spritesheet_128x128_33: -7003652393670762064
+      08_bone_serpent_spritesheet_128x128_34: 804923602012014779
+      08_bone_serpent_spritesheet_128x128_35: 953269576054539933
+      08_bone_serpent_spritesheet_128x128_36: 2246842953841176396
+      08_bone_serpent_spritesheet_128x128_37: -4600442896574015976
+      08_bone_serpent_spritesheet_128x128_38: 3350411324777078567
+      08_bone_serpent_spritesheet_128x128_39: 1319814493588633218
+      08_bone_serpent_spritesheet_128x128_4: -6043195147080878799
+      08_bone_serpent_spritesheet_128x128_40: 7403816223329680108
+      08_bone_serpent_spritesheet_128x128_41: 6538081511043156251
+      08_bone_serpent_spritesheet_128x128_42: 1314984550522367871
+      08_bone_serpent_spritesheet_128x128_43: -1068125579605024034
+      08_bone_serpent_spritesheet_128x128_44: 1212026228439322821
+      08_bone_serpent_spritesheet_128x128_45: 8855541289761743133
+      08_bone_serpent_spritesheet_128x128_46: -7573369817776233181
+      08_bone_serpent_spritesheet_128x128_47: 1966351592185295923
+      08_bone_serpent_spritesheet_128x128_48: 3119294203441124035
+      08_bone_serpent_spritesheet_128x128_49: -4213119272204392492
+      08_bone_serpent_spritesheet_128x128_5: -6916068670942406585
+      08_bone_serpent_spritesheet_128x128_50: -2561918988993990299
+      08_bone_serpent_spritesheet_128x128_51: -6070075875531469914
+      08_bone_serpent_spritesheet_128x128_52: -7434807598093692030
+      08_bone_serpent_spritesheet_128x128_53: 4146701721560294827
+      08_bone_serpent_spritesheet_128x128_54: -2159590700844763036
+      08_bone_serpent_spritesheet_128x128_55: 7132125492998793190
+      08_bone_serpent_spritesheet_128x128_56: 2623918277216677752
+      08_bone_serpent_spritesheet_128x128_57: 2320856840986823524
+      08_bone_serpent_spritesheet_128x128_58: -5319231855129554169
+      08_bone_serpent_spritesheet_128x128_59: -3434422776504844654
+      08_bone_serpent_spritesheet_128x128_6: 8270992371668570591
+      08_bone_serpent_spritesheet_128x128_7: -791144905273743555
+      08_bone_serpent_spritesheet_128x128_8: 150175128070532572
+      08_bone_serpent_spritesheet_128x128_9: -2089168833654805208
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

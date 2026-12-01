@@ -1,0 +1,2149 @@
+{
+  "pack_name": "2D Pixel Art Bone & Skeleton Monsters Pack (Full Split Frames)",
+  "native_resolution": "48x48",
+  "upscaled_resolution": "128x128",
+  "monsters": [
+    {
+      "id": "01_bone_reaper",
+      "name": "Grim Bone Reaper",
+      "role": "Undead Scythe Assassin",
+      "description": "Malaikat maut kerangka berjubah ungu gelap dengan sabit tulang raksasa dan tebasan arwah.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/01_bone_reaper_idle_right_frame_01.png",
+            "frames_128x128/idle_right/01_bone_reaper_idle_right_frame_02.png",
+            "frames_128x128/idle_right/01_bone_reaper_idle_right_frame_03.png",
+            "frames_128x128/idle_right/01_bone_reaper_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/01_bone_reaper_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/01_bone_reaper_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/01_bone_reaper_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/01_bone_reaper_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/01_bone_reaper_idle_left_frame_01.png",
+            "frames_128x128/idle_left/01_bone_reaper_idle_left_frame_02.png",
+            "frames_128x128/idle_left/01_bone_reaper_idle_left_frame_03.png",
+            "frames_128x128/idle_left/01_bone_reaper_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/01_bone_reaper_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/01_bone_reaper_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/01_bone_reaper_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/01_bone_reaper_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/01_bone_reaper_walk_right_frame_01.png",
+            "frames_128x128/walk_right/01_bone_reaper_walk_right_frame_02.png",
+            "frames_128x128/walk_right/01_bone_reaper_walk_right_frame_03.png",
+            "frames_128x128/walk_right/01_bone_reaper_walk_right_frame_04.png",
+            "frames_128x128/walk_right/01_bone_reaper_walk_right_frame_05.png",
+            "frames_128x128/walk_right/01_bone_reaper_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/01_bone_reaper_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/01_bone_reaper_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/01_bone_reaper_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/01_bone_reaper_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/01_bone_reaper_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/01_bone_reaper_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/01_bone_reaper_walk_left_frame_01.png",
+            "frames_128x128/walk_left/01_bone_reaper_walk_left_frame_02.png",
+            "frames_128x128/walk_left/01_bone_reaper_walk_left_frame_03.png",
+            "frames_128x128/walk_left/01_bone_reaper_walk_left_frame_04.png",
+            "frames_128x128/walk_left/01_bone_reaper_walk_left_frame_05.png",
+            "frames_128x128/walk_left/01_bone_reaper_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/01_bone_reaper_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/01_bone_reaper_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/01_bone_reaper_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/01_bone_reaper_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/01_bone_reaper_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/01_bone_reaper_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/01_bone_reaper_attack_right_frame_01.png",
+            "frames_128x128/attack_right/01_bone_reaper_attack_right_frame_02.png",
+            "frames_128x128/attack_right/01_bone_reaper_attack_right_frame_03.png",
+            "frames_128x128/attack_right/01_bone_reaper_attack_right_frame_04.png",
+            "frames_128x128/attack_right/01_bone_reaper_attack_right_frame_05.png",
+            "frames_128x128/attack_right/01_bone_reaper_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/01_bone_reaper_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/01_bone_reaper_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/01_bone_reaper_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/01_bone_reaper_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/01_bone_reaper_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/01_bone_reaper_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/01_bone_reaper_attack_left_frame_01.png",
+            "frames_128x128/attack_left/01_bone_reaper_attack_left_frame_02.png",
+            "frames_128x128/attack_left/01_bone_reaper_attack_left_frame_03.png",
+            "frames_128x128/attack_left/01_bone_reaper_attack_left_frame_04.png",
+            "frames_128x128/attack_left/01_bone_reaper_attack_left_frame_05.png",
+            "frames_128x128/attack_left/01_bone_reaper_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/01_bone_reaper_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/01_bone_reaper_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/01_bone_reaper_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/01_bone_reaper_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/01_bone_reaper_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/01_bone_reaper_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/01_bone_reaper_skill_right_frame_01.png",
+            "frames_128x128/skill_right/01_bone_reaper_skill_right_frame_02.png",
+            "frames_128x128/skill_right/01_bone_reaper_skill_right_frame_03.png",
+            "frames_128x128/skill_right/01_bone_reaper_skill_right_frame_04.png",
+            "frames_128x128/skill_right/01_bone_reaper_skill_right_frame_05.png",
+            "frames_128x128/skill_right/01_bone_reaper_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/01_bone_reaper_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/01_bone_reaper_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/01_bone_reaper_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/01_bone_reaper_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/01_bone_reaper_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/01_bone_reaper_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/01_bone_reaper_skill_left_frame_01.png",
+            "frames_128x128/skill_left/01_bone_reaper_skill_left_frame_02.png",
+            "frames_128x128/skill_left/01_bone_reaper_skill_left_frame_03.png",
+            "frames_128x128/skill_left/01_bone_reaper_skill_left_frame_04.png",
+            "frames_128x128/skill_left/01_bone_reaper_skill_left_frame_05.png",
+            "frames_128x128/skill_left/01_bone_reaper_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/01_bone_reaper_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/01_bone_reaper_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/01_bone_reaper_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/01_bone_reaper_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/01_bone_reaper_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/01_bone_reaper_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/01_bone_reaper_death_right_frame_01.png",
+            "frames_128x128/death_right/01_bone_reaper_death_right_frame_02.png",
+            "frames_128x128/death_right/01_bone_reaper_death_right_frame_03.png",
+            "frames_128x128/death_right/01_bone_reaper_death_right_frame_04.png",
+            "frames_128x128/death_right/01_bone_reaper_death_right_frame_05.png",
+            "frames_128x128/death_right/01_bone_reaper_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/01_bone_reaper_death_right_frame_01.png",
+            "frames_48x48_native/death_right/01_bone_reaper_death_right_frame_02.png",
+            "frames_48x48_native/death_right/01_bone_reaper_death_right_frame_03.png",
+            "frames_48x48_native/death_right/01_bone_reaper_death_right_frame_04.png",
+            "frames_48x48_native/death_right/01_bone_reaper_death_right_frame_05.png",
+            "frames_48x48_native/death_right/01_bone_reaper_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/01_bone_reaper_death_left_frame_01.png",
+            "frames_128x128/death_left/01_bone_reaper_death_left_frame_02.png",
+            "frames_128x128/death_left/01_bone_reaper_death_left_frame_03.png",
+            "frames_128x128/death_left/01_bone_reaper_death_left_frame_04.png",
+            "frames_128x128/death_left/01_bone_reaper_death_left_frame_05.png",
+            "frames_128x128/death_left/01_bone_reaper_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/01_bone_reaper_death_left_frame_01.png",
+            "frames_48x48_native/death_left/01_bone_reaper_death_left_frame_02.png",
+            "frames_48x48_native/death_left/01_bone_reaper_death_left_frame_03.png",
+            "frames_48x48_native/death_left/01_bone_reaper_death_left_frame_04.png",
+            "frames_48x48_native/death_left/01_bone_reaper_death_left_frame_05.png",
+            "frames_48x48_native/death_left/01_bone_reaper_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/01_bone_reaper_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "02_skull_archer",
+      "name": "Cursed Bone Archer",
+      "role": "Ranged Skeleton Marksman",
+      "description": "Pemanah tengkorak dengan busur tulang rusuk dan tembakan panah api kutukan hijau.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/02_skull_archer_idle_right_frame_01.png",
+            "frames_128x128/idle_right/02_skull_archer_idle_right_frame_02.png",
+            "frames_128x128/idle_right/02_skull_archer_idle_right_frame_03.png",
+            "frames_128x128/idle_right/02_skull_archer_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/02_skull_archer_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/02_skull_archer_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/02_skull_archer_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/02_skull_archer_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/02_skull_archer_idle_left_frame_01.png",
+            "frames_128x128/idle_left/02_skull_archer_idle_left_frame_02.png",
+            "frames_128x128/idle_left/02_skull_archer_idle_left_frame_03.png",
+            "frames_128x128/idle_left/02_skull_archer_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/02_skull_archer_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/02_skull_archer_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/02_skull_archer_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/02_skull_archer_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/02_skull_archer_walk_right_frame_01.png",
+            "frames_128x128/walk_right/02_skull_archer_walk_right_frame_02.png",
+            "frames_128x128/walk_right/02_skull_archer_walk_right_frame_03.png",
+            "frames_128x128/walk_right/02_skull_archer_walk_right_frame_04.png",
+            "frames_128x128/walk_right/02_skull_archer_walk_right_frame_05.png",
+            "frames_128x128/walk_right/02_skull_archer_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/02_skull_archer_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/02_skull_archer_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/02_skull_archer_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/02_skull_archer_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/02_skull_archer_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/02_skull_archer_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/02_skull_archer_walk_left_frame_01.png",
+            "frames_128x128/walk_left/02_skull_archer_walk_left_frame_02.png",
+            "frames_128x128/walk_left/02_skull_archer_walk_left_frame_03.png",
+            "frames_128x128/walk_left/02_skull_archer_walk_left_frame_04.png",
+            "frames_128x128/walk_left/02_skull_archer_walk_left_frame_05.png",
+            "frames_128x128/walk_left/02_skull_archer_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/02_skull_archer_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/02_skull_archer_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/02_skull_archer_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/02_skull_archer_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/02_skull_archer_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/02_skull_archer_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/02_skull_archer_attack_right_frame_01.png",
+            "frames_128x128/attack_right/02_skull_archer_attack_right_frame_02.png",
+            "frames_128x128/attack_right/02_skull_archer_attack_right_frame_03.png",
+            "frames_128x128/attack_right/02_skull_archer_attack_right_frame_04.png",
+            "frames_128x128/attack_right/02_skull_archer_attack_right_frame_05.png",
+            "frames_128x128/attack_right/02_skull_archer_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/02_skull_archer_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/02_skull_archer_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/02_skull_archer_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/02_skull_archer_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/02_skull_archer_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/02_skull_archer_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/02_skull_archer_attack_left_frame_01.png",
+            "frames_128x128/attack_left/02_skull_archer_attack_left_frame_02.png",
+            "frames_128x128/attack_left/02_skull_archer_attack_left_frame_03.png",
+            "frames_128x128/attack_left/02_skull_archer_attack_left_frame_04.png",
+            "frames_128x128/attack_left/02_skull_archer_attack_left_frame_05.png",
+            "frames_128x128/attack_left/02_skull_archer_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/02_skull_archer_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/02_skull_archer_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/02_skull_archer_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/02_skull_archer_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/02_skull_archer_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/02_skull_archer_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/02_skull_archer_skill_right_frame_01.png",
+            "frames_128x128/skill_right/02_skull_archer_skill_right_frame_02.png",
+            "frames_128x128/skill_right/02_skull_archer_skill_right_frame_03.png",
+            "frames_128x128/skill_right/02_skull_archer_skill_right_frame_04.png",
+            "frames_128x128/skill_right/02_skull_archer_skill_right_frame_05.png",
+            "frames_128x128/skill_right/02_skull_archer_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/02_skull_archer_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/02_skull_archer_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/02_skull_archer_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/02_skull_archer_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/02_skull_archer_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/02_skull_archer_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/02_skull_archer_skill_left_frame_01.png",
+            "frames_128x128/skill_left/02_skull_archer_skill_left_frame_02.png",
+            "frames_128x128/skill_left/02_skull_archer_skill_left_frame_03.png",
+            "frames_128x128/skill_left/02_skull_archer_skill_left_frame_04.png",
+            "frames_128x128/skill_left/02_skull_archer_skill_left_frame_05.png",
+            "frames_128x128/skill_left/02_skull_archer_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/02_skull_archer_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/02_skull_archer_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/02_skull_archer_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/02_skull_archer_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/02_skull_archer_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/02_skull_archer_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/02_skull_archer_death_right_frame_01.png",
+            "frames_128x128/death_right/02_skull_archer_death_right_frame_02.png",
+            "frames_128x128/death_right/02_skull_archer_death_right_frame_03.png",
+            "frames_128x128/death_right/02_skull_archer_death_right_frame_04.png",
+            "frames_128x128/death_right/02_skull_archer_death_right_frame_05.png",
+            "frames_128x128/death_right/02_skull_archer_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/02_skull_archer_death_right_frame_01.png",
+            "frames_48x48_native/death_right/02_skull_archer_death_right_frame_02.png",
+            "frames_48x48_native/death_right/02_skull_archer_death_right_frame_03.png",
+            "frames_48x48_native/death_right/02_skull_archer_death_right_frame_04.png",
+            "frames_48x48_native/death_right/02_skull_archer_death_right_frame_05.png",
+            "frames_48x48_native/death_right/02_skull_archer_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/02_skull_archer_death_left_frame_01.png",
+            "frames_128x128/death_left/02_skull_archer_death_left_frame_02.png",
+            "frames_128x128/death_left/02_skull_archer_death_left_frame_03.png",
+            "frames_128x128/death_left/02_skull_archer_death_left_frame_04.png",
+            "frames_128x128/death_left/02_skull_archer_death_left_frame_05.png",
+            "frames_128x128/death_left/02_skull_archer_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/02_skull_archer_death_left_frame_01.png",
+            "frames_48x48_native/death_left/02_skull_archer_death_left_frame_02.png",
+            "frames_48x48_native/death_left/02_skull_archer_death_left_frame_03.png",
+            "frames_48x48_native/death_left/02_skull_archer_death_left_frame_04.png",
+            "frames_48x48_native/death_left/02_skull_archer_death_left_frame_05.png",
+            "frames_48x48_native/death_left/02_skull_archer_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/02_skull_archer_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "03_bone_golem",
+      "name": "Colossus Bone Behemoth",
+      "role": "Heavy Multi-Skull Tank",
+      "description": "Golem raksasa gabungan banyak tengkorak dan tulang belulang dengan pukulan erupsi duri tulang.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/03_bone_golem_idle_right_frame_01.png",
+            "frames_128x128/idle_right/03_bone_golem_idle_right_frame_02.png",
+            "frames_128x128/idle_right/03_bone_golem_idle_right_frame_03.png",
+            "frames_128x128/idle_right/03_bone_golem_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/03_bone_golem_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/03_bone_golem_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/03_bone_golem_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/03_bone_golem_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/03_bone_golem_idle_left_frame_01.png",
+            "frames_128x128/idle_left/03_bone_golem_idle_left_frame_02.png",
+            "frames_128x128/idle_left/03_bone_golem_idle_left_frame_03.png",
+            "frames_128x128/idle_left/03_bone_golem_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/03_bone_golem_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/03_bone_golem_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/03_bone_golem_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/03_bone_golem_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/03_bone_golem_walk_right_frame_01.png",
+            "frames_128x128/walk_right/03_bone_golem_walk_right_frame_02.png",
+            "frames_128x128/walk_right/03_bone_golem_walk_right_frame_03.png",
+            "frames_128x128/walk_right/03_bone_golem_walk_right_frame_04.png",
+            "frames_128x128/walk_right/03_bone_golem_walk_right_frame_05.png",
+            "frames_128x128/walk_right/03_bone_golem_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/03_bone_golem_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/03_bone_golem_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/03_bone_golem_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/03_bone_golem_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/03_bone_golem_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/03_bone_golem_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/03_bone_golem_walk_left_frame_01.png",
+            "frames_128x128/walk_left/03_bone_golem_walk_left_frame_02.png",
+            "frames_128x128/walk_left/03_bone_golem_walk_left_frame_03.png",
+            "frames_128x128/walk_left/03_bone_golem_walk_left_frame_04.png",
+            "frames_128x128/walk_left/03_bone_golem_walk_left_frame_05.png",
+            "frames_128x128/walk_left/03_bone_golem_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/03_bone_golem_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/03_bone_golem_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/03_bone_golem_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/03_bone_golem_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/03_bone_golem_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/03_bone_golem_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/03_bone_golem_attack_right_frame_01.png",
+            "frames_128x128/attack_right/03_bone_golem_attack_right_frame_02.png",
+            "frames_128x128/attack_right/03_bone_golem_attack_right_frame_03.png",
+            "frames_128x128/attack_right/03_bone_golem_attack_right_frame_04.png",
+            "frames_128x128/attack_right/03_bone_golem_attack_right_frame_05.png",
+            "frames_128x128/attack_right/03_bone_golem_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/03_bone_golem_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/03_bone_golem_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/03_bone_golem_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/03_bone_golem_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/03_bone_golem_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/03_bone_golem_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/03_bone_golem_attack_left_frame_01.png",
+            "frames_128x128/attack_left/03_bone_golem_attack_left_frame_02.png",
+            "frames_128x128/attack_left/03_bone_golem_attack_left_frame_03.png",
+            "frames_128x128/attack_left/03_bone_golem_attack_left_frame_04.png",
+            "frames_128x128/attack_left/03_bone_golem_attack_left_frame_05.png",
+            "frames_128x128/attack_left/03_bone_golem_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/03_bone_golem_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/03_bone_golem_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/03_bone_golem_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/03_bone_golem_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/03_bone_golem_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/03_bone_golem_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/03_bone_golem_skill_right_frame_01.png",
+            "frames_128x128/skill_right/03_bone_golem_skill_right_frame_02.png",
+            "frames_128x128/skill_right/03_bone_golem_skill_right_frame_03.png",
+            "frames_128x128/skill_right/03_bone_golem_skill_right_frame_04.png",
+            "frames_128x128/skill_right/03_bone_golem_skill_right_frame_05.png",
+            "frames_128x128/skill_right/03_bone_golem_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/03_bone_golem_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/03_bone_golem_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/03_bone_golem_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/03_bone_golem_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/03_bone_golem_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/03_bone_golem_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/03_bone_golem_skill_left_frame_01.png",
+            "frames_128x128/skill_left/03_bone_golem_skill_left_frame_02.png",
+            "frames_128x128/skill_left/03_bone_golem_skill_left_frame_03.png",
+            "frames_128x128/skill_left/03_bone_golem_skill_left_frame_04.png",
+            "frames_128x128/skill_left/03_bone_golem_skill_left_frame_05.png",
+            "frames_128x128/skill_left/03_bone_golem_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/03_bone_golem_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/03_bone_golem_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/03_bone_golem_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/03_bone_golem_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/03_bone_golem_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/03_bone_golem_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/03_bone_golem_death_right_frame_01.png",
+            "frames_128x128/death_right/03_bone_golem_death_right_frame_02.png",
+            "frames_128x128/death_right/03_bone_golem_death_right_frame_03.png",
+            "frames_128x128/death_right/03_bone_golem_death_right_frame_04.png",
+            "frames_128x128/death_right/03_bone_golem_death_right_frame_05.png",
+            "frames_128x128/death_right/03_bone_golem_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/03_bone_golem_death_right_frame_01.png",
+            "frames_48x48_native/death_right/03_bone_golem_death_right_frame_02.png",
+            "frames_48x48_native/death_right/03_bone_golem_death_right_frame_03.png",
+            "frames_48x48_native/death_right/03_bone_golem_death_right_frame_04.png",
+            "frames_48x48_native/death_right/03_bone_golem_death_right_frame_05.png",
+            "frames_48x48_native/death_right/03_bone_golem_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/03_bone_golem_death_left_frame_01.png",
+            "frames_128x128/death_left/03_bone_golem_death_left_frame_02.png",
+            "frames_128x128/death_left/03_bone_golem_death_left_frame_03.png",
+            "frames_128x128/death_left/03_bone_golem_death_left_frame_04.png",
+            "frames_128x128/death_left/03_bone_golem_death_left_frame_05.png",
+            "frames_128x128/death_left/03_bone_golem_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/03_bone_golem_death_left_frame_01.png",
+            "frames_48x48_native/death_left/03_bone_golem_death_left_frame_02.png",
+            "frames_48x48_native/death_left/03_bone_golem_death_left_frame_03.png",
+            "frames_48x48_native/death_left/03_bone_golem_death_left_frame_04.png",
+            "frames_48x48_native/death_left/03_bone_golem_death_left_frame_05.png",
+            "frames_48x48_native/death_left/03_bone_golem_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/03_bone_golem_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "04_skeleton_hound",
+      "name": "Hellbone Wolf Hound",
+      "role": "Fast Quadruped Bone Beast",
+      "description": "Serigala kerangka tulang cepat dengan rahang bertaring tajam dan menerkam ke kanan/kiri.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/04_skeleton_hound_idle_right_frame_01.png",
+            "frames_128x128/idle_right/04_skeleton_hound_idle_right_frame_02.png",
+            "frames_128x128/idle_right/04_skeleton_hound_idle_right_frame_03.png",
+            "frames_128x128/idle_right/04_skeleton_hound_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/04_skeleton_hound_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/04_skeleton_hound_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/04_skeleton_hound_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/04_skeleton_hound_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/04_skeleton_hound_idle_left_frame_01.png",
+            "frames_128x128/idle_left/04_skeleton_hound_idle_left_frame_02.png",
+            "frames_128x128/idle_left/04_skeleton_hound_idle_left_frame_03.png",
+            "frames_128x128/idle_left/04_skeleton_hound_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/04_skeleton_hound_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/04_skeleton_hound_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/04_skeleton_hound_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/04_skeleton_hound_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/04_skeleton_hound_walk_right_frame_01.png",
+            "frames_128x128/walk_right/04_skeleton_hound_walk_right_frame_02.png",
+            "frames_128x128/walk_right/04_skeleton_hound_walk_right_frame_03.png",
+            "frames_128x128/walk_right/04_skeleton_hound_walk_right_frame_04.png",
+            "frames_128x128/walk_right/04_skeleton_hound_walk_right_frame_05.png",
+            "frames_128x128/walk_right/04_skeleton_hound_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/04_skeleton_hound_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/04_skeleton_hound_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/04_skeleton_hound_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/04_skeleton_hound_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/04_skeleton_hound_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/04_skeleton_hound_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/04_skeleton_hound_walk_left_frame_01.png",
+            "frames_128x128/walk_left/04_skeleton_hound_walk_left_frame_02.png",
+            "frames_128x128/walk_left/04_skeleton_hound_walk_left_frame_03.png",
+            "frames_128x128/walk_left/04_skeleton_hound_walk_left_frame_04.png",
+            "frames_128x128/walk_left/04_skeleton_hound_walk_left_frame_05.png",
+            "frames_128x128/walk_left/04_skeleton_hound_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/04_skeleton_hound_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/04_skeleton_hound_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/04_skeleton_hound_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/04_skeleton_hound_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/04_skeleton_hound_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/04_skeleton_hound_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/04_skeleton_hound_attack_right_frame_01.png",
+            "frames_128x128/attack_right/04_skeleton_hound_attack_right_frame_02.png",
+            "frames_128x128/attack_right/04_skeleton_hound_attack_right_frame_03.png",
+            "frames_128x128/attack_right/04_skeleton_hound_attack_right_frame_04.png",
+            "frames_128x128/attack_right/04_skeleton_hound_attack_right_frame_05.png",
+            "frames_128x128/attack_right/04_skeleton_hound_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/04_skeleton_hound_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/04_skeleton_hound_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/04_skeleton_hound_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/04_skeleton_hound_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/04_skeleton_hound_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/04_skeleton_hound_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/04_skeleton_hound_attack_left_frame_01.png",
+            "frames_128x128/attack_left/04_skeleton_hound_attack_left_frame_02.png",
+            "frames_128x128/attack_left/04_skeleton_hound_attack_left_frame_03.png",
+            "frames_128x128/attack_left/04_skeleton_hound_attack_left_frame_04.png",
+            "frames_128x128/attack_left/04_skeleton_hound_attack_left_frame_05.png",
+            "frames_128x128/attack_left/04_skeleton_hound_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/04_skeleton_hound_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/04_skeleton_hound_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/04_skeleton_hound_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/04_skeleton_hound_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/04_skeleton_hound_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/04_skeleton_hound_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/04_skeleton_hound_skill_right_frame_01.png",
+            "frames_128x128/skill_right/04_skeleton_hound_skill_right_frame_02.png",
+            "frames_128x128/skill_right/04_skeleton_hound_skill_right_frame_03.png",
+            "frames_128x128/skill_right/04_skeleton_hound_skill_right_frame_04.png",
+            "frames_128x128/skill_right/04_skeleton_hound_skill_right_frame_05.png",
+            "frames_128x128/skill_right/04_skeleton_hound_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/04_skeleton_hound_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/04_skeleton_hound_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/04_skeleton_hound_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/04_skeleton_hound_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/04_skeleton_hound_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/04_skeleton_hound_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/04_skeleton_hound_skill_left_frame_01.png",
+            "frames_128x128/skill_left/04_skeleton_hound_skill_left_frame_02.png",
+            "frames_128x128/skill_left/04_skeleton_hound_skill_left_frame_03.png",
+            "frames_128x128/skill_left/04_skeleton_hound_skill_left_frame_04.png",
+            "frames_128x128/skill_left/04_skeleton_hound_skill_left_frame_05.png",
+            "frames_128x128/skill_left/04_skeleton_hound_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/04_skeleton_hound_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/04_skeleton_hound_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/04_skeleton_hound_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/04_skeleton_hound_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/04_skeleton_hound_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/04_skeleton_hound_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/04_skeleton_hound_death_right_frame_01.png",
+            "frames_128x128/death_right/04_skeleton_hound_death_right_frame_02.png",
+            "frames_128x128/death_right/04_skeleton_hound_death_right_frame_03.png",
+            "frames_128x128/death_right/04_skeleton_hound_death_right_frame_04.png",
+            "frames_128x128/death_right/04_skeleton_hound_death_right_frame_05.png",
+            "frames_128x128/death_right/04_skeleton_hound_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/04_skeleton_hound_death_right_frame_01.png",
+            "frames_48x48_native/death_right/04_skeleton_hound_death_right_frame_02.png",
+            "frames_48x48_native/death_right/04_skeleton_hound_death_right_frame_03.png",
+            "frames_48x48_native/death_right/04_skeleton_hound_death_right_frame_04.png",
+            "frames_48x48_native/death_right/04_skeleton_hound_death_right_frame_05.png",
+            "frames_48x48_native/death_right/04_skeleton_hound_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/04_skeleton_hound_death_left_frame_01.png",
+            "frames_128x128/death_left/04_skeleton_hound_death_left_frame_02.png",
+            "frames_128x128/death_left/04_skeleton_hound_death_left_frame_03.png",
+            "frames_128x128/death_left/04_skeleton_hound_death_left_frame_04.png",
+            "frames_128x128/death_left/04_skeleton_hound_death_left_frame_05.png",
+            "frames_128x128/death_left/04_skeleton_hound_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/04_skeleton_hound_death_left_frame_01.png",
+            "frames_48x48_native/death_left/04_skeleton_hound_death_left_frame_02.png",
+            "frames_48x48_native/death_left/04_skeleton_hound_death_left_frame_03.png",
+            "frames_48x48_native/death_left/04_skeleton_hound_death_left_frame_04.png",
+            "frames_48x48_native/death_left/04_skeleton_hound_death_left_frame_05.png",
+            "frames_48x48_native/death_left/04_skeleton_hound_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/04_skeleton_hound_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "05_necromancer_lich",
+      "name": "Arch-Bone Lich",
+      "role": "Undead Necromancer Mage",
+      "description": "Penyihir tengkorak bermahkota dengan tongkat kepala tengkorak dan sihir bola arwah biru.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/05_necromancer_lich_idle_right_frame_01.png",
+            "frames_128x128/idle_right/05_necromancer_lich_idle_right_frame_02.png",
+            "frames_128x128/idle_right/05_necromancer_lich_idle_right_frame_03.png",
+            "frames_128x128/idle_right/05_necromancer_lich_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/05_necromancer_lich_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/05_necromancer_lich_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/05_necromancer_lich_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/05_necromancer_lich_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/05_necromancer_lich_idle_left_frame_01.png",
+            "frames_128x128/idle_left/05_necromancer_lich_idle_left_frame_02.png",
+            "frames_128x128/idle_left/05_necromancer_lich_idle_left_frame_03.png",
+            "frames_128x128/idle_left/05_necromancer_lich_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/05_necromancer_lich_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/05_necromancer_lich_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/05_necromancer_lich_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/05_necromancer_lich_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/05_necromancer_lich_walk_right_frame_01.png",
+            "frames_128x128/walk_right/05_necromancer_lich_walk_right_frame_02.png",
+            "frames_128x128/walk_right/05_necromancer_lich_walk_right_frame_03.png",
+            "frames_128x128/walk_right/05_necromancer_lich_walk_right_frame_04.png",
+            "frames_128x128/walk_right/05_necromancer_lich_walk_right_frame_05.png",
+            "frames_128x128/walk_right/05_necromancer_lich_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/05_necromancer_lich_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/05_necromancer_lich_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/05_necromancer_lich_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/05_necromancer_lich_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/05_necromancer_lich_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/05_necromancer_lich_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/05_necromancer_lich_walk_left_frame_01.png",
+            "frames_128x128/walk_left/05_necromancer_lich_walk_left_frame_02.png",
+            "frames_128x128/walk_left/05_necromancer_lich_walk_left_frame_03.png",
+            "frames_128x128/walk_left/05_necromancer_lich_walk_left_frame_04.png",
+            "frames_128x128/walk_left/05_necromancer_lich_walk_left_frame_05.png",
+            "frames_128x128/walk_left/05_necromancer_lich_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/05_necromancer_lich_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/05_necromancer_lich_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/05_necromancer_lich_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/05_necromancer_lich_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/05_necromancer_lich_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/05_necromancer_lich_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/05_necromancer_lich_attack_right_frame_01.png",
+            "frames_128x128/attack_right/05_necromancer_lich_attack_right_frame_02.png",
+            "frames_128x128/attack_right/05_necromancer_lich_attack_right_frame_03.png",
+            "frames_128x128/attack_right/05_necromancer_lich_attack_right_frame_04.png",
+            "frames_128x128/attack_right/05_necromancer_lich_attack_right_frame_05.png",
+            "frames_128x128/attack_right/05_necromancer_lich_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/05_necromancer_lich_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/05_necromancer_lich_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/05_necromancer_lich_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/05_necromancer_lich_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/05_necromancer_lich_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/05_necromancer_lich_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/05_necromancer_lich_attack_left_frame_01.png",
+            "frames_128x128/attack_left/05_necromancer_lich_attack_left_frame_02.png",
+            "frames_128x128/attack_left/05_necromancer_lich_attack_left_frame_03.png",
+            "frames_128x128/attack_left/05_necromancer_lich_attack_left_frame_04.png",
+            "frames_128x128/attack_left/05_necromancer_lich_attack_left_frame_05.png",
+            "frames_128x128/attack_left/05_necromancer_lich_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/05_necromancer_lich_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/05_necromancer_lich_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/05_necromancer_lich_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/05_necromancer_lich_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/05_necromancer_lich_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/05_necromancer_lich_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/05_necromancer_lich_skill_right_frame_01.png",
+            "frames_128x128/skill_right/05_necromancer_lich_skill_right_frame_02.png",
+            "frames_128x128/skill_right/05_necromancer_lich_skill_right_frame_03.png",
+            "frames_128x128/skill_right/05_necromancer_lich_skill_right_frame_04.png",
+            "frames_128x128/skill_right/05_necromancer_lich_skill_right_frame_05.png",
+            "frames_128x128/skill_right/05_necromancer_lich_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/05_necromancer_lich_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/05_necromancer_lich_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/05_necromancer_lich_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/05_necromancer_lich_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/05_necromancer_lich_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/05_necromancer_lich_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/05_necromancer_lich_skill_left_frame_01.png",
+            "frames_128x128/skill_left/05_necromancer_lich_skill_left_frame_02.png",
+            "frames_128x128/skill_left/05_necromancer_lich_skill_left_frame_03.png",
+            "frames_128x128/skill_left/05_necromancer_lich_skill_left_frame_04.png",
+            "frames_128x128/skill_left/05_necromancer_lich_skill_left_frame_05.png",
+            "frames_128x128/skill_left/05_necromancer_lich_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/05_necromancer_lich_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/05_necromancer_lich_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/05_necromancer_lich_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/05_necromancer_lich_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/05_necromancer_lich_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/05_necromancer_lich_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/05_necromancer_lich_death_right_frame_01.png",
+            "frames_128x128/death_right/05_necromancer_lich_death_right_frame_02.png",
+            "frames_128x128/death_right/05_necromancer_lich_death_right_frame_03.png",
+            "frames_128x128/death_right/05_necromancer_lich_death_right_frame_04.png",
+            "frames_128x128/death_right/05_necromancer_lich_death_right_frame_05.png",
+            "frames_128x128/death_right/05_necromancer_lich_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/05_necromancer_lich_death_right_frame_01.png",
+            "frames_48x48_native/death_right/05_necromancer_lich_death_right_frame_02.png",
+            "frames_48x48_native/death_right/05_necromancer_lich_death_right_frame_03.png",
+            "frames_48x48_native/death_right/05_necromancer_lich_death_right_frame_04.png",
+            "frames_48x48_native/death_right/05_necromancer_lich_death_right_frame_05.png",
+            "frames_48x48_native/death_right/05_necromancer_lich_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/05_necromancer_lich_death_left_frame_01.png",
+            "frames_128x128/death_left/05_necromancer_lich_death_left_frame_02.png",
+            "frames_128x128/death_left/05_necromancer_lich_death_left_frame_03.png",
+            "frames_128x128/death_left/05_necromancer_lich_death_left_frame_04.png",
+            "frames_128x128/death_left/05_necromancer_lich_death_left_frame_05.png",
+            "frames_128x128/death_left/05_necromancer_lich_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/05_necromancer_lich_death_left_frame_01.png",
+            "frames_48x48_native/death_left/05_necromancer_lich_death_left_frame_02.png",
+            "frames_48x48_native/death_left/05_necromancer_lich_death_left_frame_03.png",
+            "frames_48x48_native/death_left/05_necromancer_lich_death_left_frame_04.png",
+            "frames_48x48_native/death_left/05_necromancer_lich_death_left_frame_05.png",
+            "frames_48x48_native/death_left/05_necromancer_lich_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/05_necromancer_lich_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "06_bone_spider",
+      "name": "Arachno-Skull Weaver",
+      "role": "Multi-Legged Bone Crawler",
+      "description": "Laba-laba tulang dengan abdomen tengkorak raksasa, kaki tulang tajam, dan jaring racun tulang.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/06_bone_spider_idle_right_frame_01.png",
+            "frames_128x128/idle_right/06_bone_spider_idle_right_frame_02.png",
+            "frames_128x128/idle_right/06_bone_spider_idle_right_frame_03.png",
+            "frames_128x128/idle_right/06_bone_spider_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/06_bone_spider_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/06_bone_spider_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/06_bone_spider_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/06_bone_spider_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/06_bone_spider_idle_left_frame_01.png",
+            "frames_128x128/idle_left/06_bone_spider_idle_left_frame_02.png",
+            "frames_128x128/idle_left/06_bone_spider_idle_left_frame_03.png",
+            "frames_128x128/idle_left/06_bone_spider_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/06_bone_spider_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/06_bone_spider_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/06_bone_spider_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/06_bone_spider_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/06_bone_spider_walk_right_frame_01.png",
+            "frames_128x128/walk_right/06_bone_spider_walk_right_frame_02.png",
+            "frames_128x128/walk_right/06_bone_spider_walk_right_frame_03.png",
+            "frames_128x128/walk_right/06_bone_spider_walk_right_frame_04.png",
+            "frames_128x128/walk_right/06_bone_spider_walk_right_frame_05.png",
+            "frames_128x128/walk_right/06_bone_spider_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/06_bone_spider_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/06_bone_spider_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/06_bone_spider_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/06_bone_spider_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/06_bone_spider_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/06_bone_spider_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/06_bone_spider_walk_left_frame_01.png",
+            "frames_128x128/walk_left/06_bone_spider_walk_left_frame_02.png",
+            "frames_128x128/walk_left/06_bone_spider_walk_left_frame_03.png",
+            "frames_128x128/walk_left/06_bone_spider_walk_left_frame_04.png",
+            "frames_128x128/walk_left/06_bone_spider_walk_left_frame_05.png",
+            "frames_128x128/walk_left/06_bone_spider_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/06_bone_spider_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/06_bone_spider_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/06_bone_spider_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/06_bone_spider_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/06_bone_spider_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/06_bone_spider_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/06_bone_spider_attack_right_frame_01.png",
+            "frames_128x128/attack_right/06_bone_spider_attack_right_frame_02.png",
+            "frames_128x128/attack_right/06_bone_spider_attack_right_frame_03.png",
+            "frames_128x128/attack_right/06_bone_spider_attack_right_frame_04.png",
+            "frames_128x128/attack_right/06_bone_spider_attack_right_frame_05.png",
+            "frames_128x128/attack_right/06_bone_spider_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/06_bone_spider_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/06_bone_spider_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/06_bone_spider_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/06_bone_spider_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/06_bone_spider_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/06_bone_spider_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/06_bone_spider_attack_left_frame_01.png",
+            "frames_128x128/attack_left/06_bone_spider_attack_left_frame_02.png",
+            "frames_128x128/attack_left/06_bone_spider_attack_left_frame_03.png",
+            "frames_128x128/attack_left/06_bone_spider_attack_left_frame_04.png",
+            "frames_128x128/attack_left/06_bone_spider_attack_left_frame_05.png",
+            "frames_128x128/attack_left/06_bone_spider_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/06_bone_spider_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/06_bone_spider_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/06_bone_spider_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/06_bone_spider_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/06_bone_spider_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/06_bone_spider_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/06_bone_spider_skill_right_frame_01.png",
+            "frames_128x128/skill_right/06_bone_spider_skill_right_frame_02.png",
+            "frames_128x128/skill_right/06_bone_spider_skill_right_frame_03.png",
+            "frames_128x128/skill_right/06_bone_spider_skill_right_frame_04.png",
+            "frames_128x128/skill_right/06_bone_spider_skill_right_frame_05.png",
+            "frames_128x128/skill_right/06_bone_spider_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/06_bone_spider_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/06_bone_spider_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/06_bone_spider_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/06_bone_spider_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/06_bone_spider_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/06_bone_spider_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/06_bone_spider_skill_left_frame_01.png",
+            "frames_128x128/skill_left/06_bone_spider_skill_left_frame_02.png",
+            "frames_128x128/skill_left/06_bone_spider_skill_left_frame_03.png",
+            "frames_128x128/skill_left/06_bone_spider_skill_left_frame_04.png",
+            "frames_128x128/skill_left/06_bone_spider_skill_left_frame_05.png",
+            "frames_128x128/skill_left/06_bone_spider_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/06_bone_spider_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/06_bone_spider_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/06_bone_spider_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/06_bone_spider_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/06_bone_spider_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/06_bone_spider_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/06_bone_spider_death_right_frame_01.png",
+            "frames_128x128/death_right/06_bone_spider_death_right_frame_02.png",
+            "frames_128x128/death_right/06_bone_spider_death_right_frame_03.png",
+            "frames_128x128/death_right/06_bone_spider_death_right_frame_04.png",
+            "frames_128x128/death_right/06_bone_spider_death_right_frame_05.png",
+            "frames_128x128/death_right/06_bone_spider_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/06_bone_spider_death_right_frame_01.png",
+            "frames_48x48_native/death_right/06_bone_spider_death_right_frame_02.png",
+            "frames_48x48_native/death_right/06_bone_spider_death_right_frame_03.png",
+            "frames_48x48_native/death_right/06_bone_spider_death_right_frame_04.png",
+            "frames_48x48_native/death_right/06_bone_spider_death_right_frame_05.png",
+            "frames_48x48_native/death_right/06_bone_spider_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/06_bone_spider_death_left_frame_01.png",
+            "frames_128x128/death_left/06_bone_spider_death_left_frame_02.png",
+            "frames_128x128/death_left/06_bone_spider_death_left_frame_03.png",
+            "frames_128x128/death_left/06_bone_spider_death_left_frame_04.png",
+            "frames_128x128/death_left/06_bone_spider_death_left_frame_05.png",
+            "frames_128x128/death_left/06_bone_spider_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/06_bone_spider_death_left_frame_01.png",
+            "frames_48x48_native/death_left/06_bone_spider_death_left_frame_02.png",
+            "frames_48x48_native/death_left/06_bone_spider_death_left_frame_03.png",
+            "frames_48x48_native/death_left/06_bone_spider_death_left_frame_04.png",
+            "frames_48x48_native/death_left/06_bone_spider_death_left_frame_05.png",
+            "frames_48x48_native/death_left/06_bone_spider_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/06_bone_spider_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "07_skeletal_minotaur",
+      "name": "Bull-Skull Minotaur",
+      "role": "Horned Bone Greataxe Bruiser",
+      "description": "Minotaur tengkorak bertanduk banteng panjang dengan kapak tulang raksasa dua tangan.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/07_skeletal_minotaur_idle_right_frame_01.png",
+            "frames_128x128/idle_right/07_skeletal_minotaur_idle_right_frame_02.png",
+            "frames_128x128/idle_right/07_skeletal_minotaur_idle_right_frame_03.png",
+            "frames_128x128/idle_right/07_skeletal_minotaur_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/07_skeletal_minotaur_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/07_skeletal_minotaur_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/07_skeletal_minotaur_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/07_skeletal_minotaur_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/07_skeletal_minotaur_idle_left_frame_01.png",
+            "frames_128x128/idle_left/07_skeletal_minotaur_idle_left_frame_02.png",
+            "frames_128x128/idle_left/07_skeletal_minotaur_idle_left_frame_03.png",
+            "frames_128x128/idle_left/07_skeletal_minotaur_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/07_skeletal_minotaur_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/07_skeletal_minotaur_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/07_skeletal_minotaur_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/07_skeletal_minotaur_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/07_skeletal_minotaur_walk_right_frame_01.png",
+            "frames_128x128/walk_right/07_skeletal_minotaur_walk_right_frame_02.png",
+            "frames_128x128/walk_right/07_skeletal_minotaur_walk_right_frame_03.png",
+            "frames_128x128/walk_right/07_skeletal_minotaur_walk_right_frame_04.png",
+            "frames_128x128/walk_right/07_skeletal_minotaur_walk_right_frame_05.png",
+            "frames_128x128/walk_right/07_skeletal_minotaur_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/07_skeletal_minotaur_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/07_skeletal_minotaur_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/07_skeletal_minotaur_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/07_skeletal_minotaur_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/07_skeletal_minotaur_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/07_skeletal_minotaur_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/07_skeletal_minotaur_walk_left_frame_01.png",
+            "frames_128x128/walk_left/07_skeletal_minotaur_walk_left_frame_02.png",
+            "frames_128x128/walk_left/07_skeletal_minotaur_walk_left_frame_03.png",
+            "frames_128x128/walk_left/07_skeletal_minotaur_walk_left_frame_04.png",
+            "frames_128x128/walk_left/07_skeletal_minotaur_walk_left_frame_05.png",
+            "frames_128x128/walk_left/07_skeletal_minotaur_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/07_skeletal_minotaur_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/07_skeletal_minotaur_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/07_skeletal_minotaur_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/07_skeletal_minotaur_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/07_skeletal_minotaur_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/07_skeletal_minotaur_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/07_skeletal_minotaur_attack_right_frame_01.png",
+            "frames_128x128/attack_right/07_skeletal_minotaur_attack_right_frame_02.png",
+            "frames_128x128/attack_right/07_skeletal_minotaur_attack_right_frame_03.png",
+            "frames_128x128/attack_right/07_skeletal_minotaur_attack_right_frame_04.png",
+            "frames_128x128/attack_right/07_skeletal_minotaur_attack_right_frame_05.png",
+            "frames_128x128/attack_right/07_skeletal_minotaur_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/07_skeletal_minotaur_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/07_skeletal_minotaur_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/07_skeletal_minotaur_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/07_skeletal_minotaur_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/07_skeletal_minotaur_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/07_skeletal_minotaur_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/07_skeletal_minotaur_attack_left_frame_01.png",
+            "frames_128x128/attack_left/07_skeletal_minotaur_attack_left_frame_02.png",
+            "frames_128x128/attack_left/07_skeletal_minotaur_attack_left_frame_03.png",
+            "frames_128x128/attack_left/07_skeletal_minotaur_attack_left_frame_04.png",
+            "frames_128x128/attack_left/07_skeletal_minotaur_attack_left_frame_05.png",
+            "frames_128x128/attack_left/07_skeletal_minotaur_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/07_skeletal_minotaur_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/07_skeletal_minotaur_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/07_skeletal_minotaur_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/07_skeletal_minotaur_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/07_skeletal_minotaur_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/07_skeletal_minotaur_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/07_skeletal_minotaur_skill_right_frame_01.png",
+            "frames_128x128/skill_right/07_skeletal_minotaur_skill_right_frame_02.png",
+            "frames_128x128/skill_right/07_skeletal_minotaur_skill_right_frame_03.png",
+            "frames_128x128/skill_right/07_skeletal_minotaur_skill_right_frame_04.png",
+            "frames_128x128/skill_right/07_skeletal_minotaur_skill_right_frame_05.png",
+            "frames_128x128/skill_right/07_skeletal_minotaur_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/07_skeletal_minotaur_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/07_skeletal_minotaur_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/07_skeletal_minotaur_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/07_skeletal_minotaur_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/07_skeletal_minotaur_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/07_skeletal_minotaur_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/07_skeletal_minotaur_skill_left_frame_01.png",
+            "frames_128x128/skill_left/07_skeletal_minotaur_skill_left_frame_02.png",
+            "frames_128x128/skill_left/07_skeletal_minotaur_skill_left_frame_03.png",
+            "frames_128x128/skill_left/07_skeletal_minotaur_skill_left_frame_04.png",
+            "frames_128x128/skill_left/07_skeletal_minotaur_skill_left_frame_05.png",
+            "frames_128x128/skill_left/07_skeletal_minotaur_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/07_skeletal_minotaur_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/07_skeletal_minotaur_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/07_skeletal_minotaur_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/07_skeletal_minotaur_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/07_skeletal_minotaur_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/07_skeletal_minotaur_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/07_skeletal_minotaur_death_right_frame_01.png",
+            "frames_128x128/death_right/07_skeletal_minotaur_death_right_frame_02.png",
+            "frames_128x128/death_right/07_skeletal_minotaur_death_right_frame_03.png",
+            "frames_128x128/death_right/07_skeletal_minotaur_death_right_frame_04.png",
+            "frames_128x128/death_right/07_skeletal_minotaur_death_right_frame_05.png",
+            "frames_128x128/death_right/07_skeletal_minotaur_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/07_skeletal_minotaur_death_right_frame_01.png",
+            "frames_48x48_native/death_right/07_skeletal_minotaur_death_right_frame_02.png",
+            "frames_48x48_native/death_right/07_skeletal_minotaur_death_right_frame_03.png",
+            "frames_48x48_native/death_right/07_skeletal_minotaur_death_right_frame_04.png",
+            "frames_48x48_native/death_right/07_skeletal_minotaur_death_right_frame_05.png",
+            "frames_48x48_native/death_right/07_skeletal_minotaur_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/07_skeletal_minotaur_death_left_frame_01.png",
+            "frames_128x128/death_left/07_skeletal_minotaur_death_left_frame_02.png",
+            "frames_128x128/death_left/07_skeletal_minotaur_death_left_frame_03.png",
+            "frames_128x128/death_left/07_skeletal_minotaur_death_left_frame_04.png",
+            "frames_128x128/death_left/07_skeletal_minotaur_death_left_frame_05.png",
+            "frames_128x128/death_left/07_skeletal_minotaur_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/07_skeletal_minotaur_death_left_frame_01.png",
+            "frames_48x48_native/death_left/07_skeletal_minotaur_death_left_frame_02.png",
+            "frames_48x48_native/death_left/07_skeletal_minotaur_death_left_frame_03.png",
+            "frames_48x48_native/death_left/07_skeletal_minotaur_death_left_frame_04.png",
+            "frames_48x48_native/death_left/07_skeletal_minotaur_death_left_frame_05.png",
+            "frames_48x48_native/death_left/07_skeletal_minotaur_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/07_skeletal_minotaur_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "08_bone_serpent",
+      "name": "Spine Naga Serpent",
+      "role": "Slithering Vertebra Pit Fiend",
+      "description": "Ular naga kerangka dengan tudung tulang rusuk melebar, ekor tulang belakang panjang, dan semburan bisa.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_01.png",
+            "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_02.png",
+            "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_03.png",
+            "frames_128x128/idle_right/08_bone_serpent_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/08_bone_serpent_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_01.png",
+            "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_02.png",
+            "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_03.png",
+            "frames_128x128/idle_left/08_bone_serpent_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/08_bone_serpent_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_01.png",
+            "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_02.png",
+            "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_03.png",
+            "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_04.png",
+            "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_05.png",
+            "frames_128x128/walk_right/08_bone_serpent_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/08_bone_serpent_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_01.png",
+            "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_02.png",
+            "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_03.png",
+            "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_04.png",
+            "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_05.png",
+            "frames_128x128/walk_left/08_bone_serpent_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/08_bone_serpent_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_01.png",
+            "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_02.png",
+            "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_03.png",
+            "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_04.png",
+            "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_05.png",
+            "frames_128x128/attack_right/08_bone_serpent_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/08_bone_serpent_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_01.png",
+            "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_02.png",
+            "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_03.png",
+            "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_04.png",
+            "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_05.png",
+            "frames_128x128/attack_left/08_bone_serpent_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/08_bone_serpent_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_01.png",
+            "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_02.png",
+            "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_03.png",
+            "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_04.png",
+            "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_05.png",
+            "frames_128x128/skill_right/08_bone_serpent_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/08_bone_serpent_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_01.png",
+            "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_02.png",
+            "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_03.png",
+            "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_04.png",
+            "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_05.png",
+            "frames_128x128/skill_left/08_bone_serpent_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/08_bone_serpent_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/08_bone_serpent_death_right_frame_01.png",
+            "frames_128x128/death_right/08_bone_serpent_death_right_frame_02.png",
+            "frames_128x128/death_right/08_bone_serpent_death_right_frame_03.png",
+            "frames_128x128/death_right/08_bone_serpent_death_right_frame_04.png",
+            "frames_128x128/death_right/08_bone_serpent_death_right_frame_05.png",
+            "frames_128x128/death_right/08_bone_serpent_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_01.png",
+            "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_02.png",
+            "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_03.png",
+            "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_04.png",
+            "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_05.png",
+            "frames_48x48_native/death_right/08_bone_serpent_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/08_bone_serpent_death_left_frame_01.png",
+            "frames_128x128/death_left/08_bone_serpent_death_left_frame_02.png",
+            "frames_128x128/death_left/08_bone_serpent_death_left_frame_03.png",
+            "frames_128x128/death_left/08_bone_serpent_death_left_frame_04.png",
+            "frames_128x128/death_left/08_bone_serpent_death_left_frame_05.png",
+            "frames_128x128/death_left/08_bone_serpent_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_01.png",
+            "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_02.png",
+            "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_03.png",
+            "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_04.png",
+            "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_05.png",
+            "frames_48x48_native/death_left/08_bone_serpent_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/08_bone_serpent_death_left.gif"
+        }
+      }
+    },
+    {
+      "id": "09_cursed_bone_knight",
+      "name": "Dread Skull Paladin",
+      "role": "Shielded Skeletal Champion",
+      "description": "Ksatria tengkorak berlapis baja tulang dengan pedang tulang besar dan perisai wajah tengkorak.",
+      "native_frame_size": [
+        48,
+        48
+      ],
+      "upscaled_frame_size": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle_right": {
+          "row_index_in_spritesheet": 0,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_right/09_cursed_bone_knight_idle_right_frame_01.png",
+            "frames_128x128/idle_right/09_cursed_bone_knight_idle_right_frame_02.png",
+            "frames_128x128/idle_right/09_cursed_bone_knight_idle_right_frame_03.png",
+            "frames_128x128/idle_right/09_cursed_bone_knight_idle_right_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_right/09_cursed_bone_knight_idle_right_frame_01.png",
+            "frames_48x48_native/idle_right/09_cursed_bone_knight_idle_right_frame_02.png",
+            "frames_48x48_native/idle_right/09_cursed_bone_knight_idle_right_frame_03.png",
+            "frames_48x48_native/idle_right/09_cursed_bone_knight_idle_right_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_idle_right.gif"
+        },
+        "idle_left": {
+          "row_index_in_spritesheet": 1,
+          "frame_count": 4,
+          "fps": 6,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/idle_left/09_cursed_bone_knight_idle_left_frame_01.png",
+            "frames_128x128/idle_left/09_cursed_bone_knight_idle_left_frame_02.png",
+            "frames_128x128/idle_left/09_cursed_bone_knight_idle_left_frame_03.png",
+            "frames_128x128/idle_left/09_cursed_bone_knight_idle_left_frame_04.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/idle_left/09_cursed_bone_knight_idle_left_frame_01.png",
+            "frames_48x48_native/idle_left/09_cursed_bone_knight_idle_left_frame_02.png",
+            "frames_48x48_native/idle_left/09_cursed_bone_knight_idle_left_frame_03.png",
+            "frames_48x48_native/idle_left/09_cursed_bone_knight_idle_left_frame_04.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_idle_left.gif"
+        },
+        "walk_right": {
+          "row_index_in_spritesheet": 2,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_right/09_cursed_bone_knight_walk_right_frame_01.png",
+            "frames_128x128/walk_right/09_cursed_bone_knight_walk_right_frame_02.png",
+            "frames_128x128/walk_right/09_cursed_bone_knight_walk_right_frame_03.png",
+            "frames_128x128/walk_right/09_cursed_bone_knight_walk_right_frame_04.png",
+            "frames_128x128/walk_right/09_cursed_bone_knight_walk_right_frame_05.png",
+            "frames_128x128/walk_right/09_cursed_bone_knight_walk_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_right/09_cursed_bone_knight_walk_right_frame_01.png",
+            "frames_48x48_native/walk_right/09_cursed_bone_knight_walk_right_frame_02.png",
+            "frames_48x48_native/walk_right/09_cursed_bone_knight_walk_right_frame_03.png",
+            "frames_48x48_native/walk_right/09_cursed_bone_knight_walk_right_frame_04.png",
+            "frames_48x48_native/walk_right/09_cursed_bone_knight_walk_right_frame_05.png",
+            "frames_48x48_native/walk_right/09_cursed_bone_knight_walk_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_walk_right.gif"
+        },
+        "walk_left": {
+          "row_index_in_spritesheet": 3,
+          "frame_count": 6,
+          "fps": 10,
+          "loop": true,
+          "frames_128x128": [
+            "frames_128x128/walk_left/09_cursed_bone_knight_walk_left_frame_01.png",
+            "frames_128x128/walk_left/09_cursed_bone_knight_walk_left_frame_02.png",
+            "frames_128x128/walk_left/09_cursed_bone_knight_walk_left_frame_03.png",
+            "frames_128x128/walk_left/09_cursed_bone_knight_walk_left_frame_04.png",
+            "frames_128x128/walk_left/09_cursed_bone_knight_walk_left_frame_05.png",
+            "frames_128x128/walk_left/09_cursed_bone_knight_walk_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/walk_left/09_cursed_bone_knight_walk_left_frame_01.png",
+            "frames_48x48_native/walk_left/09_cursed_bone_knight_walk_left_frame_02.png",
+            "frames_48x48_native/walk_left/09_cursed_bone_knight_walk_left_frame_03.png",
+            "frames_48x48_native/walk_left/09_cursed_bone_knight_walk_left_frame_04.png",
+            "frames_48x48_native/walk_left/09_cursed_bone_knight_walk_left_frame_05.png",
+            "frames_48x48_native/walk_left/09_cursed_bone_knight_walk_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_walk_left.gif"
+        },
+        "attack_right": {
+          "row_index_in_spritesheet": 4,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_right/09_cursed_bone_knight_attack_right_frame_01.png",
+            "frames_128x128/attack_right/09_cursed_bone_knight_attack_right_frame_02.png",
+            "frames_128x128/attack_right/09_cursed_bone_knight_attack_right_frame_03.png",
+            "frames_128x128/attack_right/09_cursed_bone_knight_attack_right_frame_04.png",
+            "frames_128x128/attack_right/09_cursed_bone_knight_attack_right_frame_05.png",
+            "frames_128x128/attack_right/09_cursed_bone_knight_attack_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_right/09_cursed_bone_knight_attack_right_frame_01.png",
+            "frames_48x48_native/attack_right/09_cursed_bone_knight_attack_right_frame_02.png",
+            "frames_48x48_native/attack_right/09_cursed_bone_knight_attack_right_frame_03.png",
+            "frames_48x48_native/attack_right/09_cursed_bone_knight_attack_right_frame_04.png",
+            "frames_48x48_native/attack_right/09_cursed_bone_knight_attack_right_frame_05.png",
+            "frames_48x48_native/attack_right/09_cursed_bone_knight_attack_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_attack_right.gif"
+        },
+        "attack_left": {
+          "row_index_in_spritesheet": 5,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/attack_left/09_cursed_bone_knight_attack_left_frame_01.png",
+            "frames_128x128/attack_left/09_cursed_bone_knight_attack_left_frame_02.png",
+            "frames_128x128/attack_left/09_cursed_bone_knight_attack_left_frame_03.png",
+            "frames_128x128/attack_left/09_cursed_bone_knight_attack_left_frame_04.png",
+            "frames_128x128/attack_left/09_cursed_bone_knight_attack_left_frame_05.png",
+            "frames_128x128/attack_left/09_cursed_bone_knight_attack_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/attack_left/09_cursed_bone_knight_attack_left_frame_01.png",
+            "frames_48x48_native/attack_left/09_cursed_bone_knight_attack_left_frame_02.png",
+            "frames_48x48_native/attack_left/09_cursed_bone_knight_attack_left_frame_03.png",
+            "frames_48x48_native/attack_left/09_cursed_bone_knight_attack_left_frame_04.png",
+            "frames_48x48_native/attack_left/09_cursed_bone_knight_attack_left_frame_05.png",
+            "frames_48x48_native/attack_left/09_cursed_bone_knight_attack_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_attack_left.gif"
+        },
+        "skill_right": {
+          "row_index_in_spritesheet": 6,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_right/09_cursed_bone_knight_skill_right_frame_01.png",
+            "frames_128x128/skill_right/09_cursed_bone_knight_skill_right_frame_02.png",
+            "frames_128x128/skill_right/09_cursed_bone_knight_skill_right_frame_03.png",
+            "frames_128x128/skill_right/09_cursed_bone_knight_skill_right_frame_04.png",
+            "frames_128x128/skill_right/09_cursed_bone_knight_skill_right_frame_05.png",
+            "frames_128x128/skill_right/09_cursed_bone_knight_skill_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_right/09_cursed_bone_knight_skill_right_frame_01.png",
+            "frames_48x48_native/skill_right/09_cursed_bone_knight_skill_right_frame_02.png",
+            "frames_48x48_native/skill_right/09_cursed_bone_knight_skill_right_frame_03.png",
+            "frames_48x48_native/skill_right/09_cursed_bone_knight_skill_right_frame_04.png",
+            "frames_48x48_native/skill_right/09_cursed_bone_knight_skill_right_frame_05.png",
+            "frames_48x48_native/skill_right/09_cursed_bone_knight_skill_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_skill_right.gif"
+        },
+        "skill_left": {
+          "row_index_in_spritesheet": 7,
+          "frame_count": 6,
+          "fps": 12,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/skill_left/09_cursed_bone_knight_skill_left_frame_01.png",
+            "frames_128x128/skill_left/09_cursed_bone_knight_skill_left_frame_02.png",
+            "frames_128x128/skill_left/09_cursed_bone_knight_skill_left_frame_03.png",
+            "frames_128x128/skill_left/09_cursed_bone_knight_skill_left_frame_04.png",
+            "frames_128x128/skill_left/09_cursed_bone_knight_skill_left_frame_05.png",
+            "frames_128x128/skill_left/09_cursed_bone_knight_skill_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/skill_left/09_cursed_bone_knight_skill_left_frame_01.png",
+            "frames_48x48_native/skill_left/09_cursed_bone_knight_skill_left_frame_02.png",
+            "frames_48x48_native/skill_left/09_cursed_bone_knight_skill_left_frame_03.png",
+            "frames_48x48_native/skill_left/09_cursed_bone_knight_skill_left_frame_04.png",
+            "frames_48x48_native/skill_left/09_cursed_bone_knight_skill_left_frame_05.png",
+            "frames_48x48_native/skill_left/09_cursed_bone_knight_skill_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_skill_left.gif"
+        },
+        "death_right": {
+          "row_index_in_spritesheet": 8,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_right/09_cursed_bone_knight_death_right_frame_01.png",
+            "frames_128x128/death_right/09_cursed_bone_knight_death_right_frame_02.png",
+            "frames_128x128/death_right/09_cursed_bone_knight_death_right_frame_03.png",
+            "frames_128x128/death_right/09_cursed_bone_knight_death_right_frame_04.png",
+            "frames_128x128/death_right/09_cursed_bone_knight_death_right_frame_05.png",
+            "frames_128x128/death_right/09_cursed_bone_knight_death_right_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_right/09_cursed_bone_knight_death_right_frame_01.png",
+            "frames_48x48_native/death_right/09_cursed_bone_knight_death_right_frame_02.png",
+            "frames_48x48_native/death_right/09_cursed_bone_knight_death_right_frame_03.png",
+            "frames_48x48_native/death_right/09_cursed_bone_knight_death_right_frame_04.png",
+            "frames_48x48_native/death_right/09_cursed_bone_knight_death_right_frame_05.png",
+            "frames_48x48_native/death_right/09_cursed_bone_knight_death_right_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_death_right.gif"
+        },
+        "death_left": {
+          "row_index_in_spritesheet": 9,
+          "frame_count": 6,
+          "fps": 8,
+          "loop": false,
+          "frames_128x128": [
+            "frames_128x128/death_left/09_cursed_bone_knight_death_left_frame_01.png",
+            "frames_128x128/death_left/09_cursed_bone_knight_death_left_frame_02.png",
+            "frames_128x128/death_left/09_cursed_bone_knight_death_left_frame_03.png",
+            "frames_128x128/death_left/09_cursed_bone_knight_death_left_frame_04.png",
+            "frames_128x128/death_left/09_cursed_bone_knight_death_left_frame_05.png",
+            "frames_128x128/death_left/09_cursed_bone_knight_death_left_frame_06.png"
+          ],
+          "frames_48x48": [
+            "frames_48x48_native/death_left/09_cursed_bone_knight_death_left_frame_01.png",
+            "frames_48x48_native/death_left/09_cursed_bone_knight_death_left_frame_02.png",
+            "frames_48x48_native/death_left/09_cursed_bone_knight_death_left_frame_03.png",
+            "frames_48x48_native/death_left/09_cursed_bone_knight_death_left_frame_04.png",
+            "frames_48x48_native/death_left/09_cursed_bone_knight_death_left_frame_05.png",
+            "frames_48x48_native/death_left/09_cursed_bone_knight_death_left_frame_06.png"
+          ],
+          "gif_preview": "animations_gif/09_cursed_bone_knight_death_left.gif"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,2472 @@
+fileFormatVersion: 2
+guid: 1042ec1c43132d548a2395976df4fe53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8306421134628607205
+    second: sheet_01_buildings_and_shop_0
+  - first:
+      213: 3510617918768258814
+    second: sheet_01_buildings_and_shop_1
+  - first:
+      213: 4035244505036114546
+    second: sheet_01_buildings_and_shop_2
+  - first:
+      213: 7246657468376181674
+    second: sheet_01_buildings_and_shop_3
+  - first:
+      213: 3600426852595392661
+    second: sheet_01_buildings_and_shop_4
+  - first:
+      213: -7033223794543670808
+    second: sheet_01_buildings_and_shop_5
+  - first:
+      213: 2111147878717467634
+    second: sheet_01_buildings_and_shop_6
+  - first:
+      213: 2157940884818870674
+    second: sheet_01_buildings_and_shop_7
+  - first:
+      213: -1657493388455970508
+    second: sheet_01_buildings_and_shop_8
+  - first:
+      213: 6974240552260327295
+    second: sheet_01_buildings_and_shop_9
+  - first:
+      213: 5584738378214943467
+    second: sheet_01_buildings_and_shop_10
+  - first:
+      213: -8150747647687319767
+    second: sheet_01_buildings_and_shop_11
+  - first:
+      213: -7386643505843177365
+    second: sheet_01_buildings_and_shop_12
+  - first:
+      213: -4078239518098079983
+    second: sheet_01_buildings_and_shop_13
+  - first:
+      213: 1384735990688484091
+    second: sheet_01_buildings_and_shop_14
+  - first:
+      213: -7840890523430079512
+    second: sheet_01_buildings_and_shop_15
+  - first:
+      213: -8113777129496392361
+    second: sheet_01_buildings_and_shop_16
+  - first:
+      213: 5061400535907299973
+    second: sheet_01_buildings_and_shop_17
+  - first:
+      213: -5456843134272806788
+    second: sheet_01_buildings_and_shop_18
+  - first:
+      213: -3294976018792580893
+    second: sheet_01_buildings_and_shop_19
+  - first:
+      213: 8811174392884512638
+    second: sheet_01_buildings_and_shop_20
+  - first:
+      213: -1226249658547270214
+    second: sheet_01_buildings_and_shop_21
+  - first:
+      213: -7213740782043713612
+    second: sheet_01_buildings_and_shop_22
+  - first:
+      213: -4232586703859650495
+    second: sheet_01_buildings_and_shop_23
+  - first:
+      213: 8885697756815356142
+    second: sheet_01_buildings_and_shop_24
+  - first:
+      213: 8725993240939576820
+    second: sheet_01_buildings_and_shop_25
+  - first:
+      213: -6345714475457102830
+    second: sheet_01_buildings_and_shop_26
+  - first:
+      213: 2258414906613464401
+    second: sheet_01_buildings_and_shop_27
+  - first:
+      213: 4693683797871929634
+    second: sheet_01_buildings_and_shop_28
+  - first:
+      213: 8407647564729963453
+    second: sheet_01_buildings_and_shop_29
+  - first:
+      213: -226799961985866146
+    second: sheet_01_buildings_and_shop_30
+  - first:
+      213: 5533295104771885585
+    second: sheet_01_buildings_and_shop_31
+  - first:
+      213: 4925490456368715341
+    second: sheet_01_buildings_and_shop_32
+  - first:
+      213: 7157997487005394284
+    second: sheet_01_buildings_and_shop_33
+  - first:
+      213: -8589080896130624688
+    second: sheet_01_buildings_and_shop_34
+  - first:
+      213: -5854704096872034965
+    second: sheet_01_buildings_and_shop_35
+  - first:
+      213: -1064189058427928413
+    second: sheet_01_buildings_and_shop_36
+  - first:
+      213: 5573022253015155837
+    second: sheet_01_buildings_and_shop_37
+  - first:
+      213: -2060862556181871433
+    second: sheet_01_buildings_and_shop_38
+  - first:
+      213: 1297102961321247492
+    second: sheet_01_buildings_and_shop_39
+  - first:
+      213: -2038128393699918303
+    second: sheet_01_buildings_and_shop_40
+  - first:
+      213: -4588903080304855159
+    second: sheet_01_buildings_and_shop_41
+  - first:
+      213: 2353126199067116119
+    second: sheet_01_buildings_and_shop_42
+  - first:
+      213: -6028011460950084100
+    second: sheet_01_buildings_and_shop_43
+  - first:
+      213: 7696574281248082201
+    second: sheet_01_buildings_and_shop_44
+  - first:
+      213: -8535208751858371535
+    second: sheet_01_buildings_and_shop_45
+  - first:
+      213: -3011061605806420378
+    second: sheet_01_buildings_and_shop_46
+  - first:
+      213: 8436069360327085626
+    second: sheet_01_buildings_and_shop_47
+  - first:
+      213: -2212359341486298211
+    second: sheet_01_buildings_and_shop_48
+  - first:
+      213: -1960362430323114509
+    second: sheet_01_buildings_and_shop_49
+  - first:
+      213: 772677840565901662
+    second: sheet_01_buildings_and_shop_50
+  - first:
+      213: 5318989018845862
+    second: sheet_01_buildings_and_shop_51
+  - first:
+      213: 5867189733502218207
+    second: sheet_01_buildings_and_shop_52
+  - first:
+      213: 5362266960333782163
+    second: sheet_01_buildings_and_shop_53
+  - first:
+      213: -1726133293176044684
+    second: sheet_01_buildings_and_shop_54
+  - first:
+      213: -3423114210401652449
+    second: sheet_01_buildings_and_shop_55
+  - first:
+      213: -1797726473228536448
+    second: sheet_01_buildings_and_shop_56
+  - first:
+      213: -6088541513155800554
+    second: sheet_01_buildings_and_shop_57
+  - first:
+      213: -3978394561679578796
+    second: sheet_01_buildings_and_shop_58
+  - first:
+      213: -893540947988818072
+    second: sheet_01_buildings_and_shop_59
+  - first:
+      213: -3102702980835634566
+    second: sheet_01_buildings_and_shop_60
+  - first:
+      213: 3435537091025059564
+    second: sheet_01_buildings_and_shop_61
+  - first:
+      213: 32080652394423074
+    second: sheet_01_buildings_and_shop_62
+  - first:
+      213: 5784267534673409560
+    second: sheet_01_buildings_and_shop_63
+  - first:
+      213: -318722858597079376
+    second: sheet_01_buildings_and_shop_64
+  - first:
+      213: -8476643592572993246
+    second: sheet_01_buildings_and_shop_65
+  - first:
+      213: -3788950906955455359
+    second: sheet_01_buildings_and_shop_66
+  - first:
+      213: 44691374588183669
+    second: sheet_01_buildings_and_shop_67
+  - first:
+      213: -4333600224852031499
+    second: sheet_01_buildings_and_shop_68
+  - first:
+      213: 6235752482513176944
+    second: sheet_01_buildings_and_shop_69
+  - first:
+      213: -8298669212097280452
+    second: sheet_01_buildings_and_shop_70
+  - first:
+      213: 124179933942759289
+    second: sheet_01_buildings_and_shop_71
+  - first:
+      213: -5158210472228046431
+    second: sheet_01_buildings_and_shop_72
+  - first:
+      213: 508224841368778307
+    second: sheet_01_buildings_and_shop_73
+  - first:
+      213: 7485520662038883882
+    second: sheet_01_buildings_and_shop_74
+  - first:
+      213: 135762428485411030
+    second: sheet_01_buildings_and_shop_75
+  - first:
+      213: 7093119315311758204
+    second: sheet_01_buildings_and_shop_76
+  - first:
+      213: -6281868810748867853
+    second: sheet_01_buildings_and_shop_77
+  - first:
+      213: 5042804837158502672
+    second: sheet_01_buildings_and_shop_78
+  - first:
+      213: 2947092382157374800
+    second: sheet_01_buildings_and_shop_79
+  - first:
+      213: -8268529968712261649
+    second: sheet_01_buildings_and_shop_80
+  - first:
+      213: -1407285294345355288
+    second: sheet_01_buildings_and_shop_81
+  - first:
+      213: 7641560335126362397
+    second: sheet_01_buildings_and_shop_82
+  - first:
+      213: 601175736682281830
+    second: sheet_01_buildings_and_shop_83
+  - first:
+      213: 8305855937628579416
+    second: sheet_01_buildings_and_shop_84
+  - first:
+      213: 4041909054701336372
+    second: sheet_01_buildings_and_shop_85
+  - first:
+      213: -1972313466284426417
+    second: sheet_01_buildings_and_shop_86
+  - first:
+      213: 819383025157409351
+    second: sheet_01_buildings_and_shop_87
+  - first:
+      213: 6227895314546518145
+    second: sheet_01_buildings_and_shop_88
+  - first:
+      213: 5664116821924348414
+    second: sheet_01_buildings_and_shop_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_0
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 823
+        width: 728
+        height: 699
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4d55c3306564370800000000000000
+      internalID: 8306421134628607205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_1
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 870
+        width: 519
+        height: 586
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe9d46a56838b030800000000000000
+      internalID: 3510617918768258814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_2
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 830
+        width: 964
+        height: 552
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a46886f71100830800000000000000
+      internalID: 4035244505036114546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_3
+      rect:
+        serializedVersion: 2
+        x: 2402
+        y: 884
+        width: 294
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab6e73b29c419460800000000000000
+      internalID: 7246657468376181674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 523
+        width: 271
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590e9b4852947f130800000000000000
+      internalID: 3600426852595392661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_5
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 629
+        width: 135
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e94664f838f46e90800000000000000
+      internalID: -7033223794543670808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 651
+        width: 134
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fb26437fcd4c4d10800000000000000
+      internalID: 2111147878717467634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_7
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 655
+        width: 129
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291cbed2dcb82fd10800000000000000
+      internalID: 2157940884818870674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_8
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 624
+        width: 93
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439f5838b866ff8e0800000000000000
+      internalID: -1657493388455970508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_9
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 624
+        width: 130
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77d997c4da79c060800000000000000
+      internalID: 6974240552260327295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_10
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 624
+        width: 132
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea2efc37f9f08d40800000000000000
+      internalID: 5584738378214943467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_11
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 624
+        width: 131
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f1fbde23ab2ee80800000000000000
+      internalID: -8150747647687319767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_12
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 621
+        width: 107
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6875c71ede5d7990800000000000000
+      internalID: -7386643505843177365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_13
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 676
+        width: 237
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11fbdc604ce2767c0800000000000000
+      internalID: -4078239518098079983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_14
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 676
+        width: 237
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa8fa00c02973310800000000000000
+      internalID: 1384735990688484091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_15
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 624
+        width: 137
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3393c9c9f8f2390800000000000000
+      internalID: -7840890523430079512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_16
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 635
+        width: 134
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75dcda970b2166f80800000000000000
+      internalID: -8113777129496392361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_17
+      rect:
+        serializedVersion: 2
+        x: 2225
+        y: 647
+        width: 100
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582f9b098f4bd3640800000000000000
+      internalID: 5061400535907299973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_18
+      rect:
+        serializedVersion: 2
+        x: 2362
+        y: 647
+        width: 100
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70e3aab4166544b0800000000000000
+      internalID: -5456843134272806788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_19
+      rect:
+        serializedVersion: 2
+        x: 2491
+        y: 641
+        width: 119
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e8ff68b4c4e542d0800000000000000
+      internalID: -3294976018792580893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_20
+      rect:
+        serializedVersion: 2
+        x: 2671
+        y: 641
+        width: 21
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7746ed3d64974a70800000000000000
+      internalID: 8811174392884512638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_21
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 436
+        width: 135
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd8858be6c7bfee0800000000000000
+      internalID: -1226249658547270214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_22
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 436
+        width: 134
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf29809af4a3eb90800000000000000
+      internalID: -7213740782043713612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_23
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 509
+        width: 128
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140776b61d4d245c0800000000000000
+      internalID: -4232586703859650495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_24
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 446
+        width: 93
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0f6780807505b70800000000000000
+      internalID: 8885697756815356142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_25
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 446
+        width: 130
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fdb9aece94f81970800000000000000
+      internalID: 8725993240939576820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_26
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 446
+        width: 132
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c335c3e4e7fe7a0800000000000000
+      internalID: -6345714475457102830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_27
+      rect:
+        serializedVersion: 2
+        x: 1102
+        y: 446
+        width: 131
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d74285460875f10800000000000000
+      internalID: 2258414906613464401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_28
+      rect:
+        serializedVersion: 2
+        x: 1251
+        y: 440
+        width: 107
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229a924cb80532140800000000000000
+      internalID: 4693683797871929634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_29
+      rect:
+        serializedVersion: 2
+        x: 1399
+        y: 440
+        width: 236
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3586c1ae6fda470800000000000000
+      internalID: 8407647564729963453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_30
+      rect:
+        serializedVersion: 2
+        x: 1651
+        y: 509
+        width: 130
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56a2ced2ae3adcf0800000000000000
+      internalID: -226799961985866146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_31
+      rect:
+        serializedVersion: 2
+        x: 1802
+        y: 460
+        width: 107
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a0655c4963acc40800000000000000
+      internalID: 5533295104771885585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_32
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 418
+        width: 97
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d461f64497bda5440800000000000000
+      internalID: 4925490456368715341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_33
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 421
+        width: 105
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65681c2ac0565360800000000000000
+      internalID: 7157997487005394284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_34
+      rect:
+        serializedVersion: 2
+        x: 2217
+        y: 518
+        width: 114
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0535a0f8e647dc880800000000000000
+      internalID: -8589080896130624688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_35
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 519
+        width: 95
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d0be8b4a9efbea0800000000000000
+      internalID: -5854704096872034965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_36
+      rect:
+        serializedVersion: 2
+        x: 2507
+        y: 519
+        width: 81
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0cb8e80bd3b31f0800000000000000
+      internalID: -1064189058427928413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_37
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 520
+        width: 34
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74c054463a575d40800000000000000
+      internalID: 5573022253015155837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_38
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 438
+        width: 255
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b440ef8c685663e0800000000000000
+      internalID: -2060862556181871433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_39
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 436
+        width: 129
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40309ae554c300210800000000000000
+      internalID: 1297102961321247492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_40
+      rect:
+        serializedVersion: 2
+        x: 2227
+        y: 400
+        width: 93
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ef0ee360d17b3e0800000000000000
+      internalID: -2038128393699918303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_41
+      rect:
+        serializedVersion: 2
+        x: 2367
+        y: 400
+        width: 87
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987bbb526f0f050c0800000000000000
+      internalID: -4588903080304855159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_42
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 399
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7528f078fcbf7a020800000000000000
+      internalID: 2353126199067116119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_43
+      rect:
+        serializedVersion: 2
+        x: 2650
+        y: 425
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf536189383385ca0800000000000000
+      internalID: -6028011460950084100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_44
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 258
+        width: 100
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9190335d789bfca60800000000000000
+      internalID: 7696574281248082201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_45
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 259
+        width: 99
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1343da59cd8dc8980800000000000000
+      internalID: -8535208751858371535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_46
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 265
+        width: 115
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e471d3c6f8636d0800000000000000
+      internalID: -3011061605806420378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_47
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 265
+        width: 117
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e4ad21360f21570800000000000000
+      internalID: 8436069360327085626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_48
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 261
+        width: 94
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9b213786ee1c41e0800000000000000
+      internalID: -2212359341486298211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_49
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 261
+        width: 119
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdb19d81c46bc4e0800000000000000
+      internalID: -1960362430323114509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_50
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 261
+        width: 118
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e591fb4f66a19ba00800000000000000
+      internalID: 772677840565901662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_51
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 261
+        width: 124
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a25803a795e21000800000000000000
+      internalID: 5318989018845862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_52
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 261
+        width: 122
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfe7371af17c6150800000000000000
+      internalID: 5867189733502218207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_53
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 259
+        width: 110
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c3281d3699a6a40800000000000000
+      internalID: 5362266960333782163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_54
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 279
+        width: 105
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47344415aea8b08e0800000000000000
+      internalID: -1726133293176044684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_55
+      rect:
+        serializedVersion: 2
+        x: 1541
+        y: 279
+        width: 94
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11fa6713c7ae70d0800000000000000
+      internalID: -3423114210401652449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_56
+      rect:
+        serializedVersion: 2
+        x: 1674
+        y: 278
+        width: 229
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085b5ef1c413d07e0800000000000000
+      internalID: -1797726473228536448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_57
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 279
+        width: 112
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612112490c7218ba0800000000000000
+      internalID: -6088541513155800554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_58
+      rect:
+        serializedVersion: 2
+        x: 2087
+        y: 274
+        width: 96
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4592ebe7937e9c8c0800000000000000
+      internalID: -3978394561679578796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_59
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 273
+        width: 127
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8675cd2fd318993f0800000000000000
+      internalID: -893540947988818072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_60
+      rect:
+        serializedVersion: 2
+        x: 2345
+        y: 273
+        width: 129
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a721fb7e31cf0f4d0800000000000000
+      internalID: -3102702980835634566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_61
+      rect:
+        serializedVersion: 2
+        x: 2482
+        y: 273
+        width: 133
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee3a3338ca7daf20800000000000000
+      internalID: 3435537091025059564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_62
+      rect:
+        serializedVersion: 2
+        x: 2659
+        y: 274
+        width: 46
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223e122fe29f17000800000000000000
+      internalID: 32080652394423074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_63
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 133
+        width: 111
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816780a2da8d54050800000000000000
+      internalID: 5784267534673409560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_64
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 133
+        width: 112
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6268faf3ba39bf0800000000000000
+      internalID: -318722858597079376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_65
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 16
+        width: 114
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22188115099ec5a80800000000000000
+      internalID: -8476643592572993246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_66
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 17
+        width: 113
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 184a68f8931fa6bc0800000000000000
+      internalID: -3788950906955455359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_67
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 17
+        width: 94
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5744ad28196ce9000800000000000000
+      internalID: 44691374588183669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_68
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 17
+        width: 114
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7442f4e85fbd3c0800000000000000
+      internalID: -4333600224852031499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_69
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 17
+        width: 114
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 079457b28d7d98650800000000000000
+      internalID: 6235752482513176944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_70
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 16
+        width: 124
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c368870e15435dc80800000000000000
+      internalID: -8298669212097280452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_71
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 17
+        width: 98
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fb3e2fdfc29b100800000000000000
+      internalID: 124179933942759289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_72
+      rect:
+        serializedVersion: 2
+        x: 1256
+        y: 18
+        width: 98
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9b526a7ea5a68b0800000000000000
+      internalID: -5158210472228046431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_73
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 129
+        width: 136
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 346b0dfecc39d0700800000000000000
+      internalID: 508224841368778307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_74
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 129
+        width: 135
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2eaca3d169e1e760800000000000000
+      internalID: 7485520662038883882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_75
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 129
+        width: 138
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d0a7bb953352e100800000000000000
+      internalID: 135762428485411030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_76
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 129
+        width: 134
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b8e92bf62df6260800000000000000
+      internalID: 7093119315311758204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_77
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 129
+        width: 136
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa45b1799152d8a0800000000000000
+      internalID: -6281868810748867853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_78
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 129
+        width: 135
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011447e0844abf540800000000000000
+      internalID: 5042804837158502672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_79
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 0
+        width: 118
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05500ce38ec26e820800000000000000
+      internalID: 2947092382157374800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_80
+      rect:
+        serializedVersion: 2
+        x: 2351
+        y: 0
+        width: 118
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefdb305dc7404d80800000000000000
+      internalID: -8268529968712261649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_81
+      rect:
+        serializedVersion: 2
+        x: 2492
+        y: 136
+        width: 112
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eff9ec1b71587ce0800000000000000
+      internalID: -1407285294345355288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_82
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 12
+        width: 102
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19fbe853a64c0a60800000000000000
+      internalID: 7641560335126362397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_83
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 0
+        width: 136
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bf788b52ec75800800000000000000
+      internalID: 601175736682281830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_84
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 0
+        width: 135
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856abed08f3544370800000000000000
+      internalID: 8305855937628579416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_85
+      rect:
+        serializedVersion: 2
+        x: 1652
+        y: 0
+        width: 138
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43778ebcedeb71830800000000000000
+      internalID: 4041909054701336372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_86
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 0
+        width: 134
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bb5682a5fe0a4e0800000000000000
+      internalID: -1972313466284426417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_87
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 0
+        width: 136
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a0e7525880f5b00800000000000000
+      internalID: 819383025157409351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_88
+      rect:
+        serializedVersion: 2
+        x: 2069
+        y: 0
+        width: 135
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1886dd1bacded6650800000000000000
+      internalID: 6227895314546518145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_01_buildings_and_shop_89
+      rect:
+        serializedVersion: 2
+        x: 2488
+        y: 0
+        width: 120
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef18d116d3cfa9e40800000000000000
+      internalID: 5664116821924348414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sheet_01_buildings_and_shop_0: 8306421134628607205
+      sheet_01_buildings_and_shop_1: 3510617918768258814
+      sheet_01_buildings_and_shop_10: 5584738378214943467
+      sheet_01_buildings_and_shop_11: -8150747647687319767
+      sheet_01_buildings_and_shop_12: -7386643505843177365
+      sheet_01_buildings_and_shop_13: -4078239518098079983
+      sheet_01_buildings_and_shop_14: 1384735990688484091
+      sheet_01_buildings_and_shop_15: -7840890523430079512
+      sheet_01_buildings_and_shop_16: -8113777129496392361
+      sheet_01_buildings_and_shop_17: 5061400535907299973
+      sheet_01_buildings_and_shop_18: -5456843134272806788
+      sheet_01_buildings_and_shop_19: -3294976018792580893
+      sheet_01_buildings_and_shop_2: 4035244505036114546
+      sheet_01_buildings_and_shop_20: 8811174392884512638
+      sheet_01_buildings_and_shop_21: -1226249658547270214
+      sheet_01_buildings_and_shop_22: -7213740782043713612
+      sheet_01_buildings_and_shop_23: -4232586703859650495
+      sheet_01_buildings_and_shop_24: 8885697756815356142
+      sheet_01_buildings_and_shop_25: 8725993240939576820
+      sheet_01_buildings_and_shop_26: -6345714475457102830
+      sheet_01_buildings_and_shop_27: 2258414906613464401
+      sheet_01_buildings_and_shop_28: 4693683797871929634
+      sheet_01_buildings_and_shop_29: 8407647564729963453
+      sheet_01_buildings_and_shop_3: 7246657468376181674
+      sheet_01_buildings_and_shop_30: -226799961985866146
+      sheet_01_buildings_and_shop_31: 5533295104771885585
+      sheet_01_buildings_and_shop_32: 4925490456368715341
+      sheet_01_buildings_and_shop_33: 7157997487005394284
+      sheet_01_buildings_and_shop_34: -8589080896130624688
+      sheet_01_buildings_and_shop_35: -5854704096872034965
+      sheet_01_buildings_and_shop_36: -1064189058427928413
+      sheet_01_buildings_and_shop_37: 5573022253015155837
+      sheet_01_buildings_and_shop_38: -2060862556181871433
+      sheet_01_buildings_and_shop_39: 1297102961321247492
+      sheet_01_buildings_and_shop_4: 3600426852595392661
+      sheet_01_buildings_and_shop_40: -2038128393699918303
+      sheet_01_buildings_and_shop_41: -4588903080304855159
+      sheet_01_buildings_and_shop_42: 2353126199067116119
+      sheet_01_buildings_and_shop_43: -6028011460950084100
+      sheet_01_buildings_and_shop_44: 7696574281248082201
+      sheet_01_buildings_and_shop_45: -8535208751858371535
+      sheet_01_buildings_and_shop_46: -3011061605806420378
+      sheet_01_buildings_and_shop_47: 8436069360327085626
+      sheet_01_buildings_and_shop_48: -2212359341486298211
+      sheet_01_buildings_and_shop_49: -1960362430323114509
+      sheet_01_buildings_and_shop_5: -7033223794543670808
+      sheet_01_buildings_and_shop_50: 772677840565901662
+      sheet_01_buildings_and_shop_51: 5318989018845862
+      sheet_01_buildings_and_shop_52: 5867189733502218207
+      sheet_01_buildings_and_shop_53: 5362266960333782163
+      sheet_01_buildings_and_shop_54: -1726133293176044684
+      sheet_01_buildings_and_shop_55: -3423114210401652449
+      sheet_01_buildings_and_shop_56: -1797726473228536448
+      sheet_01_buildings_and_shop_57: -6088541513155800554
+      sheet_01_buildings_and_shop_58: -3978394561679578796
+      sheet_01_buildings_and_shop_59: -893540947988818072
+      sheet_01_buildings_and_shop_6: 2111147878717467634
+      sheet_01_buildings_and_shop_60: -3102702980835634566
+      sheet_01_buildings_and_shop_61: 3435537091025059564
+      sheet_01_buildings_and_shop_62: 32080652394423074
+      sheet_01_buildings_and_shop_63: 5784267534673409560
+      sheet_01_buildings_and_shop_64: -318722858597079376
+      sheet_01_buildings_and_shop_65: -8476643592572993246
+      sheet_01_buildings_and_shop_66: -3788950906955455359
+      sheet_01_buildings_and_shop_67: 44691374588183669
+      sheet_01_buildings_and_shop_68: -4333600224852031499
+      sheet_01_buildings_and_shop_69: 6235752482513176944
+      sheet_01_buildings_and_shop_7: 2157940884818870674
+      sheet_01_buildings_and_shop_70: -8298669212097280452
+      sheet_01_buildings_and_shop_71: 124179933942759289
+      sheet_01_buildings_and_shop_72: -5158210472228046431
+      sheet_01_buildings_and_shop_73: 508224841368778307
+      sheet_01_buildings_and_shop_74: 7485520662038883882
+      sheet_01_buildings_and_shop_75: 135762428485411030
+      sheet_01_buildings_and_shop_76: 7093119315311758204
+      sheet_01_buildings_and_shop_77: -6281868810748867853
+      sheet_01_buildings_and_shop_78: 5042804837158502672
+      sheet_01_buildings_and_shop_79: 2947092382157374800
+      sheet_01_buildings_and_shop_8: -1657493388455970508
+      sheet_01_buildings_and_shop_80: -8268529968712261649
+      sheet_01_buildings_and_shop_81: -1407285294345355288
+      sheet_01_buildings_and_shop_82: 7641560335126362397
+      sheet_01_buildings_and_shop_83: 601175736682281830
+      sheet_01_buildings_and_shop_84: 8305855937628579416
+      sheet_01_buildings_and_shop_85: 4041909054701336372
+      sheet_01_buildings_and_shop_86: -1972313466284426417
+      sheet_01_buildings_and_shop_87: 819383025157409351
+      sheet_01_buildings_and_shop_88: 6227895314546518145
+      sheet_01_buildings_and_shop_89: 5664116821924348414
+      sheet_01_buildings_and_shop_9: 6974240552260327295
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2212 @@
+fileFormatVersion: 2
+guid: 339843ecbc8aa1c42bc93964c7465eb3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2999904235677039954
+    second: 07_goblin_berserker_spritesheet_128x128_0
+  - first:
+      213: -1890354140601873622
+    second: 07_goblin_berserker_spritesheet_128x128_1
+  - first:
+      213: -556037263110341682
+    second: 07_goblin_berserker_spritesheet_128x128_2
+  - first:
+      213: -9021102522433676411
+    second: 07_goblin_berserker_spritesheet_128x128_3
+  - first:
+      213: 6630143172453315938
+    second: 07_goblin_berserker_spritesheet_128x128_4
+  - first:
+      213: 7717684434845213308
+    second: 07_goblin_berserker_spritesheet_128x128_5
+  - first:
+      213: -3437494374371427335
+    second: 07_goblin_berserker_spritesheet_128x128_6
+  - first:
+      213: -4417301644162933853
+    second: 07_goblin_berserker_spritesheet_128x128_7
+  - first:
+      213: 2266311505003181299
+    second: 07_goblin_berserker_spritesheet_128x128_8
+  - first:
+      213: 5712235403084730248
+    second: 07_goblin_berserker_spritesheet_128x128_9
+  - first:
+      213: -5342195598681721382
+    second: 07_goblin_berserker_spritesheet_128x128_10
+  - first:
+      213: -2509954781200914859
+    second: 07_goblin_berserker_spritesheet_128x128_11
+  - first:
+      213: -3072577731595467202
+    second: 07_goblin_berserker_spritesheet_128x128_12
+  - first:
+      213: 5771996704762765362
+    second: 07_goblin_berserker_spritesheet_128x128_13
+  - first:
+      213: 8199662325557290654
+    second: 07_goblin_berserker_spritesheet_128x128_14
+  - first:
+      213: 4427734376305487121
+    second: 07_goblin_berserker_spritesheet_128x128_15
+  - first:
+      213: 5303460907453874949
+    second: 07_goblin_berserker_spritesheet_128x128_16
+  - first:
+      213: 913422947776332115
+    second: 07_goblin_berserker_spritesheet_128x128_17
+  - first:
+      213: -8868351698331650965
+    second: 07_goblin_berserker_spritesheet_128x128_18
+  - first:
+      213: -4852227671202157249
+    second: 07_goblin_berserker_spritesheet_128x128_19
+  - first:
+      213: -3084650738225715773
+    second: 07_goblin_berserker_spritesheet_128x128_20
+  - first:
+      213: -4984331618009990035
+    second: 07_goblin_berserker_spritesheet_128x128_21
+  - first:
+      213: -8653012555012932518
+    second: 07_goblin_berserker_spritesheet_128x128_22
+  - first:
+      213: 662691098312865328
+    second: 07_goblin_berserker_spritesheet_128x128_23
+  - first:
+      213: 2552707783814335337
+    second: 07_goblin_berserker_spritesheet_128x128_24
+  - first:
+      213: 7820579211181280184
+    second: 07_goblin_berserker_spritesheet_128x128_25
+  - first:
+      213: 4861257624486032602
+    second: 07_goblin_berserker_spritesheet_128x128_26
+  - first:
+      213: -3109726601783007685
+    second: 07_goblin_berserker_spritesheet_128x128_27
+  - first:
+      213: 1576702796647957223
+    second: 07_goblin_berserker_spritesheet_128x128_28
+  - first:
+      213: -1481914145596598470
+    second: 07_goblin_berserker_spritesheet_128x128_29
+  - first:
+      213: 3873827476813449558
+    second: 07_goblin_berserker_spritesheet_128x128_30
+  - first:
+      213: 4930753754163331100
+    second: 07_goblin_berserker_spritesheet_128x128_31
+  - first:
+      213: 5082644867592935256
+    second: 07_goblin_berserker_spritesheet_128x128_32
+  - first:
+      213: 3282553649518370253
+    second: 07_goblin_berserker_spritesheet_128x128_33
+  - first:
+      213: -3237941676270646909
+    second: 07_goblin_berserker_spritesheet_128x128_34
+  - first:
+      213: 7121826371879607241
+    second: 07_goblin_berserker_spritesheet_128x128_35
+  - first:
+      213: -6291553455988091628
+    second: 07_goblin_berserker_spritesheet_128x128_36
+  - first:
+      213: 1647971142175016158
+    second: 07_goblin_berserker_spritesheet_128x128_37
+  - first:
+      213: 5823309919424264827
+    second: 07_goblin_berserker_spritesheet_128x128_38
+  - first:
+      213: 4042781334763234870
+    second: 07_goblin_berserker_spritesheet_128x128_39
+  - first:
+      213: 4941023244281359307
+    second: 07_goblin_berserker_spritesheet_128x128_40
+  - first:
+      213: -7325383217040934909
+    second: 07_goblin_berserker_spritesheet_128x128_41
+  - first:
+      213: -5537632304009952967
+    second: 07_goblin_berserker_spritesheet_128x128_42
+  - first:
+      213: -1040641238507948262
+    second: 07_goblin_berserker_spritesheet_128x128_43
+  - first:
+      213: 5212341097010692178
+    second: 07_goblin_berserker_spritesheet_128x128_44
+  - first:
+      213: -5199471649551716883
+    second: 07_goblin_berserker_spritesheet_128x128_45
+  - first:
+      213: 3714220420652174802
+    second: 07_goblin_berserker_spritesheet_128x128_46
+  - first:
+      213: 1176390842651641651
+    second: 07_goblin_berserker_spritesheet_128x128_47
+  - first:
+      213: -8422752346856409244
+    second: 07_goblin_berserker_spritesheet_128x128_48
+  - first:
+      213: 3023327779132016988
+    second: 07_goblin_berserker_spritesheet_128x128_49
+  - first:
+      213: -6755793103527322044
+    second: 07_goblin_berserker_spritesheet_128x128_50
+  - first:
+      213: 8896950433379915821
+    second: 07_goblin_berserker_spritesheet_128x128_51
+  - first:
+      213: -7073586243365181159
+    second: 07_goblin_berserker_spritesheet_128x128_52
+  - first:
+      213: 3227152669905787972
+    second: 07_goblin_berserker_spritesheet_128x128_53
+  - first:
+      213: -6227752060750710915
+    second: 07_goblin_berserker_spritesheet_128x128_54
+  - first:
+      213: -3812885745889693287
+    second: 07_goblin_berserker_spritesheet_128x128_55
+  - first:
+      213: 6709816010296874446
+    second: 07_goblin_berserker_spritesheet_128x128_56
+  - first:
+      213: -7888142247925447717
+    second: 07_goblin_berserker_spritesheet_128x128_57
+  - first:
+      213: 2226095839152253589
+    second: 07_goblin_berserker_spritesheet_128x128_58
+  - first:
+      213: -6382631947452087188
+    second: 07_goblin_berserker_spritesheet_128x128_59
+  - first:
+      213: -205996117604770543
+    second: 07_goblin_berserker_spritesheet_128x128_60
+  - first:
+      213: -7879629709222090084
+    second: 07_goblin_berserker_spritesheet_128x128_61
+  - first:
+      213: -6780689578661872252
+    second: 07_goblin_berserker_spritesheet_128x128_62
+  - first:
+      213: 7113863583385967592
+    second: 07_goblin_berserker_spritesheet_128x128_63
+  - first:
+      213: -5940926740429974225
+    second: 07_goblin_berserker_spritesheet_128x128_64
+  - first:
+      213: 601544182116965241
+    second: 07_goblin_berserker_spritesheet_128x128_65
+  - first:
+      213: 6997103553170739619
+    second: 07_goblin_berserker_spritesheet_128x128_66
+  - first:
+      213: -8702083421036815954
+    second: 07_goblin_berserker_spritesheet_128x128_67
+  - first:
+      213: -6872284671611260019
+    second: 07_goblin_berserker_spritesheet_128x128_68
+  - first:
+      213: 414987764117928507
+    second: 07_goblin_berserker_spritesheet_128x128_69
+  - first:
+      213: 3655005676671200488
+    second: 07_goblin_berserker_spritesheet_128x128_70
+  - first:
+      213: 1707722707731142532
+    second: 07_goblin_berserker_spritesheet_128x128_71
+  - first:
+      213: 3037410331469778762
+    second: 07_goblin_berserker_spritesheet_128x128_72
+  - first:
+      213: 7594722697272606597
+    second: 07_goblin_berserker_spritesheet_128x128_73
+  - first:
+      213: 2721105695149998021
+    second: 07_goblin_berserker_spritesheet_128x128_74
+  - first:
+      213: 5463743903714281890
+    second: 07_goblin_berserker_spritesheet_128x128_75
+  - first:
+      213: 6579640008772402508
+    second: 07_goblin_berserker_spritesheet_128x128_76
+  - first:
+      213: -911531964643278174
+    second: 07_goblin_berserker_spritesheet_128x128_77
+  - first:
+      213: -8806878334186813514
+    second: 07_goblin_berserker_spritesheet_128x128_78
+  - first:
+      213: 3623598110673872545
+    second: 07_goblin_berserker_spritesheet_128x128_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 779
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d38b7120dc1a920800000000000000
+      internalID: 2999904235677039954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 779
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b8cb5bcec14c5e0800000000000000
+      internalID: -1890354140601873622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 779
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb7d622e0f8848f0800000000000000
+      internalID: -556037263110341682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 779
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bd5fb3d0b9ec280800000000000000
+      internalID: -9021102522433676411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 651
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265bf0c5610030c50800000000000000
+      internalID: 6630143172453315938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 683
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72a28b7a19ba1b60800000000000000
+      internalID: 7717684434845213308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 651
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fbff2244119b40d0800000000000000
+      internalID: -3437494374371427335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 651
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab5be9fe8792b2c0800000000000000
+      internalID: -4417301644162933853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 683
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4781e6e4e837f10800000000000000
+      internalID: 2266311505003181299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 651
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f864a95dfe54f40800000000000000
+      internalID: 5712235403084730248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 651
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5bbeb3865bcd5b0800000000000000
+      internalID: -5342195598681721382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 651
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556e930cc69da2dd0800000000000000
+      internalID: -2509954781200914859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 523
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e360a7315d20c55d0800000000000000
+      internalID: -3072577731595467202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 555
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2302c10fb604a1050800000000000000
+      internalID: 5771996704762765362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 523
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96eef0017d0bc170800000000000000
+      internalID: 8199662325557290654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 523
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11d6973c4f8727d30800000000000000
+      internalID: 4427734376305487121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 555
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50385fca89da99940800000000000000
+      internalID: 5303460907453874949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 523
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35106ebd4512dac00800000000000000
+      internalID: 913422947776332115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 523
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64b5bded194de480800000000000000
+      internalID: -8868351698331650965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 523
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3daca824ac69acb0800000000000000
+      internalID: -4852227671202157249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 395
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5e8eb2f7e1135d0800000000000000
+      internalID: -3084650738225715773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 395
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c34c13dc814dab0800000000000000
+      internalID: -4984331618009990035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 395
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c75754de25ae780800000000000000
+      internalID: -8653012555012932518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 395
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03670c6fa0a523900800000000000000
+      internalID: 662691098312865328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 395
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96bc0ad543a0d6320800000000000000
+      internalID: 2552707783814335337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbc34c7b57488c60800000000000000
+      internalID: 7820579211181280184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4362dad08a67340800000000000000
+      internalID: 4861257624486032602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 347
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b362428b12808d4d0800000000000000
+      internalID: -3109726601783007685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 267
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2019ef6d291e510800000000000000
+      internalID: 1576702796647957223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 299
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a379614afee2f6be0800000000000000
+      internalID: -1481914145596598470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 299
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6590d94d09992c530800000000000000
+      internalID: 3873827476813449558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 299
+        width: 70
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1044d74a6e8d6440800000000000000
+      internalID: 4930753754163331100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857d65cf39e298640800000000000000
+      internalID: 5082644867592935256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd54bb0729fd8d20800000000000000
+      internalID: 3282553649518370253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 267
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389847663358013d0800000000000000
+      internalID: -3237941676270646909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cb94e72a5fc5d260800000000000000
+      internalID: 7121826371879607241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415d2724779efa8a0800000000000000
+      internalID: -6291553455988091628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4cf61c505ced610800000000000000
+      internalID: 1647971142175016158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7aba4cb48d80d050800000000000000
+      internalID: 5823309919424264827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63664235438da1830800000000000000
+      internalID: 4042781334763234870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 299
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcba656467a029440800000000000000
+      internalID: 4941023244281359307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308baa096c2075a90800000000000000
+      internalID: -7325383217040934909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93142c652c06623b0800000000000000
+      internalID: -5537632304009952967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 267
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a177c10ae46ee81f0800000000000000
+      internalID: -1040641238507948262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2500e7f8c94f55840800000000000000
+      internalID: 5212341097010692178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded61cc2514c7d7b0800000000000000
+      internalID: -5199471649551716883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd89763bcf8b8330800000000000000
+      internalID: 3714220420652174802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33706451d31635010800000000000000
+      internalID: 1176390842651641651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467398ebd5f5c1b80800000000000000
+      internalID: -8422752346856409244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c590cbac89405f920800000000000000
+      internalID: 3023327779132016988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e583057f99e32a0800000000000000
+      internalID: -6755793103527322044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d281ed5f741587b70800000000000000
+      internalID: 8896950433379915821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 919e0240ac295dd90800000000000000
+      internalID: -7073586243365181159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c10bd414629cc20800000000000000
+      internalID: 3227152669905787972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d773fbd2f749299a0800000000000000
+      internalID: -6227752060750710915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991381b9d98e51bc0800000000000000
+      internalID: -3812885745889693287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec559f97c1e0e1d50800000000000000
+      internalID: 6709816010296874446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd307ae2b60b78290800000000000000
+      internalID: -7888142247925447717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a25a01f5ea4ee10800000000000000
+      internalID: 2226095839152253589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c640f087f065c67a0800000000000000
+      internalID: -6382631947452087188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dde095f97242df0800000000000000
+      internalID: -205996117604770543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ae33c078ee5a290800000000000000
+      internalID: -7879629709222090084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d7aabf0c626e1a0800000000000000
+      internalID: -6780689578661872252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebde4cfc3589b260800000000000000
+      internalID: 7113863583385967592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f255d002b969d8da0800000000000000
+      internalID: -5940926740429974225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bd8cb1f3d195800800000000000000
+      internalID: 601544182116965241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a19d5ffb94ba1160800000000000000
+      internalID: 6997103553170739619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9d843fb3dfb3780800000000000000
+      internalID: -8702083421036815954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83bf39808db0a0a0800000000000000
+      internalID: -6872284671611260019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 139
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3af16a3c2552c500800000000000000
+      internalID: 414987764117928507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 139
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ece5024c4039b230800000000000000
+      internalID: 3655005676671200488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 11
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487de2931cc03b710800000000000000
+      internalID: 1707722707731142532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 11
+        width: 62
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f8b548a9c072a20800000000000000
+      internalID: 3037410331469778762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 11
+        width: 62
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fb78afd00e56960800000000000000
+      internalID: 7594722697272606597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 11
+        width: 62
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf35b3763f43c520800000000000000
+      internalID: 2721105695149998021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9889cd12e13db40800000000000000
+      internalID: 5463743903714281890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4db3d04ab39f4b50800000000000000
+      internalID: 6579640008772402508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 11
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a20606f1869953f0800000000000000
+      internalID: -911531964643278174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b706bed0dea7c580800000000000000
+      internalID: -8806878334186813514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_goblin_berserker_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a62e73784b994230800000000000000
+      internalID: 3623598110673872545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      07_goblin_berserker_spritesheet_128x128_0: 2999904235677039954
+      07_goblin_berserker_spritesheet_128x128_1: -1890354140601873622
+      07_goblin_berserker_spritesheet_128x128_10: -5342195598681721382
+      07_goblin_berserker_spritesheet_128x128_11: -2509954781200914859
+      07_goblin_berserker_spritesheet_128x128_12: -3072577731595467202
+      07_goblin_berserker_spritesheet_128x128_13: 5771996704762765362
+      07_goblin_berserker_spritesheet_128x128_14: 8199662325557290654
+      07_goblin_berserker_spritesheet_128x128_15: 4427734376305487121
+      07_goblin_berserker_spritesheet_128x128_16: 5303460907453874949
+      07_goblin_berserker_spritesheet_128x128_17: 913422947776332115
+      07_goblin_berserker_spritesheet_128x128_18: -8868351698331650965
+      07_goblin_berserker_spritesheet_128x128_19: -4852227671202157249
+      07_goblin_berserker_spritesheet_128x128_2: -556037263110341682
+      07_goblin_berserker_spritesheet_128x128_20: -3084650738225715773
+      07_goblin_berserker_spritesheet_128x128_21: -4984331618009990035
+      07_goblin_berserker_spritesheet_128x128_22: -8653012555012932518
+      07_goblin_berserker_spritesheet_128x128_23: 662691098312865328
+      07_goblin_berserker_spritesheet_128x128_24: 2552707783814335337
+      07_goblin_berserker_spritesheet_128x128_25: 7820579211181280184
+      07_goblin_berserker_spritesheet_128x128_26: 4861257624486032602
+      07_goblin_berserker_spritesheet_128x128_27: -3109726601783007685
+      07_goblin_berserker_spritesheet_128x128_28: 1576702796647957223
+      07_goblin_berserker_spritesheet_128x128_29: -1481914145596598470
+      07_goblin_berserker_spritesheet_128x128_3: -9021102522433676411
+      07_goblin_berserker_spritesheet_128x128_30: 3873827476813449558
+      07_goblin_berserker_spritesheet_128x128_31: 4930753754163331100
+      07_goblin_berserker_spritesheet_128x128_32: 5082644867592935256
+      07_goblin_berserker_spritesheet_128x128_33: 3282553649518370253
+      07_goblin_berserker_spritesheet_128x128_34: -3237941676270646909
+      07_goblin_berserker_spritesheet_128x128_35: 7121826371879607241
+      07_goblin_berserker_spritesheet_128x128_36: -6291553455988091628
+      07_goblin_berserker_spritesheet_128x128_37: 1647971142175016158
+      07_goblin_berserker_spritesheet_128x128_38: 5823309919424264827
+      07_goblin_berserker_spritesheet_128x128_39: 4042781334763234870
+      07_goblin_berserker_spritesheet_128x128_4: 6630143172453315938
+      07_goblin_berserker_spritesheet_128x128_40: 4941023244281359307
+      07_goblin_berserker_spritesheet_128x128_41: -7325383217040934909
+      07_goblin_berserker_spritesheet_128x128_42: -5537632304009952967
+      07_goblin_berserker_spritesheet_128x128_43: -1040641238507948262
+      07_goblin_berserker_spritesheet_128x128_44: 5212341097010692178
+      07_goblin_berserker_spritesheet_128x128_45: -5199471649551716883
+      07_goblin_berserker_spritesheet_128x128_46: 3714220420652174802
+      07_goblin_berserker_spritesheet_128x128_47: 1176390842651641651
+      07_goblin_berserker_spritesheet_128x128_48: -8422752346856409244
+      07_goblin_berserker_spritesheet_128x128_49: 3023327779132016988
+      07_goblin_berserker_spritesheet_128x128_5: 7717684434845213308
+      07_goblin_berserker_spritesheet_128x128_50: -6755793103527322044
+      07_goblin_berserker_spritesheet_128x128_51: 8896950433379915821
+      07_goblin_berserker_spritesheet_128x128_52: -7073586243365181159
+      07_goblin_berserker_spritesheet_128x128_53: 3227152669905787972
+      07_goblin_berserker_spritesheet_128x128_54: -6227752060750710915
+      07_goblin_berserker_spritesheet_128x128_55: -3812885745889693287
+      07_goblin_berserker_spritesheet_128x128_56: 6709816010296874446
+      07_goblin_berserker_spritesheet_128x128_57: -7888142247925447717
+      07_goblin_berserker_spritesheet_128x128_58: 2226095839152253589
+      07_goblin_berserker_spritesheet_128x128_59: -6382631947452087188
+      07_goblin_berserker_spritesheet_128x128_6: -3437494374371427335
+      07_goblin_berserker_spritesheet_128x128_60: -205996117604770543
+      07_goblin_berserker_spritesheet_128x128_61: -7879629709222090084
+      07_goblin_berserker_spritesheet_128x128_62: -6780689578661872252
+      07_goblin_berserker_spritesheet_128x128_63: 7113863583385967592
+      07_goblin_berserker_spritesheet_128x128_64: -5940926740429974225
+      07_goblin_berserker_spritesheet_128x128_65: 601544182116965241
+      07_goblin_berserker_spritesheet_128x128_66: 6997103553170739619
+      07_goblin_berserker_spritesheet_128x128_67: -8702083421036815954
+      07_goblin_berserker_spritesheet_128x128_68: -6872284671611260019
+      07_goblin_berserker_spritesheet_128x128_69: 414987764117928507
+      07_goblin_berserker_spritesheet_128x128_7: -4417301644162933853
+      07_goblin_berserker_spritesheet_128x128_70: 3655005676671200488
+      07_goblin_berserker_spritesheet_128x128_71: 1707722707731142532
+      07_goblin_berserker_spritesheet_128x128_72: 3037410331469778762
+      07_goblin_berserker_spritesheet_128x128_73: 7594722697272606597
+      07_goblin_berserker_spritesheet_128x128_74: 2721105695149998021
+      07_goblin_berserker_spritesheet_128x128_75: 5463743903714281890
+      07_goblin_berserker_spritesheet_128x128_76: 6579640008772402508
+      07_goblin_berserker_spritesheet_128x128_77: -911531964643278174
+      07_goblin_berserker_spritesheet_128x128_78: -8806878334186813514
+      07_goblin_berserker_spritesheet_128x128_79: 3623598110673872545
+      07_goblin_berserker_spritesheet_128x128_8: 2266311505003181299
+      07_goblin_berserker_spritesheet_128x128_9: 5712235403084730248
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

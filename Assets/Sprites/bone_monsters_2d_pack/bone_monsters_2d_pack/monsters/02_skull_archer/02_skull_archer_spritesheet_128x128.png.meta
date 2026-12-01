@@ -1,0 +1,2732 @@
+fileFormatVersion: 2
+guid: f0bfadad456bae74283fc658254b5908
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3826079170460380788
+    second: 02_skull_archer_spritesheet_128x128_0
+  - first:
+      213: -7223687222073579429
+    second: 02_skull_archer_spritesheet_128x128_1
+  - first:
+      213: 6518588882963241470
+    second: 02_skull_archer_spritesheet_128x128_2
+  - first:
+      213: 6916347981064957563
+    second: 02_skull_archer_spritesheet_128x128_3
+  - first:
+      213: 4109573955870166666
+    second: 02_skull_archer_spritesheet_128x128_4
+  - first:
+      213: -1028869521690303278
+    second: 02_skull_archer_spritesheet_128x128_5
+  - first:
+      213: -547744120783345661
+    second: 02_skull_archer_spritesheet_128x128_6
+  - first:
+      213: -1037908011609277747
+    second: 02_skull_archer_spritesheet_128x128_7
+  - first:
+      213: 3812630307676192070
+    second: 02_skull_archer_spritesheet_128x128_8
+  - first:
+      213: 8790952393289832223
+    second: 02_skull_archer_spritesheet_128x128_9
+  - first:
+      213: -8799203739583385205
+    second: 02_skull_archer_spritesheet_128x128_10
+  - first:
+      213: -1052229906362118893
+    second: 02_skull_archer_spritesheet_128x128_11
+  - first:
+      213: 1066929784758016417
+    second: 02_skull_archer_spritesheet_128x128_12
+  - first:
+      213: 2431255933604495277
+    second: 02_skull_archer_spritesheet_128x128_13
+  - first:
+      213: 7660442732360425735
+    second: 02_skull_archer_spritesheet_128x128_14
+  - first:
+      213: -8751735674127148340
+    second: 02_skull_archer_spritesheet_128x128_15
+  - first:
+      213: -7206853688865532549
+    second: 02_skull_archer_spritesheet_128x128_16
+  - first:
+      213: 3831232961033457442
+    second: 02_skull_archer_spritesheet_128x128_17
+  - first:
+      213: 3843290913862121820
+    second: 02_skull_archer_spritesheet_128x128_18
+  - first:
+      213: 7742857392364356012
+    second: 02_skull_archer_spritesheet_128x128_19
+  - first:
+      213: 212538301616638680
+    second: 02_skull_archer_spritesheet_128x128_20
+  - first:
+      213: 1872925703062448507
+    second: 02_skull_archer_spritesheet_128x128_21
+  - first:
+      213: -4720050781855116894
+    second: 02_skull_archer_spritesheet_128x128_22
+  - first:
+      213: -3209263587146519653
+    second: 02_skull_archer_spritesheet_128x128_23
+  - first:
+      213: 2184355073502252491
+    second: 02_skull_archer_spritesheet_128x128_24
+  - first:
+      213: 4661868778230352684
+    second: 02_skull_archer_spritesheet_128x128_25
+  - first:
+      213: -348063690264140404
+    second: 02_skull_archer_spritesheet_128x128_26
+  - first:
+      213: 2893640057018561120
+    second: 02_skull_archer_spritesheet_128x128_27
+  - first:
+      213: -5182813730164860448
+    second: 02_skull_archer_spritesheet_128x128_28
+  - first:
+      213: -6784250346553511866
+    second: 02_skull_archer_spritesheet_128x128_29
+  - first:
+      213: -2359893337223357692
+    second: 02_skull_archer_spritesheet_128x128_30
+  - first:
+      213: 923432607701814066
+    second: 02_skull_archer_spritesheet_128x128_31
+  - first:
+      213: -895029696429578125
+    second: 02_skull_archer_spritesheet_128x128_32
+  - first:
+      213: -7924918873601494833
+    second: 02_skull_archer_spritesheet_128x128_33
+  - first:
+      213: 7026682499275054723
+    second: 02_skull_archer_spritesheet_128x128_34
+  - first:
+      213: -7621831104338030559
+    second: 02_skull_archer_spritesheet_128x128_35
+  - first:
+      213: -4789643856563236309
+    second: 02_skull_archer_spritesheet_128x128_36
+  - first:
+      213: 2465031263070012512
+    second: 02_skull_archer_spritesheet_128x128_37
+  - first:
+      213: -3309784430814933655
+    second: 02_skull_archer_spritesheet_128x128_38
+  - first:
+      213: 5129311875137344334
+    second: 02_skull_archer_spritesheet_128x128_39
+  - first:
+      213: -4404785617128695328
+    second: 02_skull_archer_spritesheet_128x128_40
+  - first:
+      213: -6571618024832637337
+    second: 02_skull_archer_spritesheet_128x128_41
+  - first:
+      213: -8083003779326109167
+    second: 02_skull_archer_spritesheet_128x128_42
+  - first:
+      213: 6471311429467803293
+    second: 02_skull_archer_spritesheet_128x128_43
+  - first:
+      213: -4654031789665033396
+    second: 02_skull_archer_spritesheet_128x128_44
+  - first:
+      213: -5165538557715603572
+    second: 02_skull_archer_spritesheet_128x128_45
+  - first:
+      213: -6804396679180147595
+    second: 02_skull_archer_spritesheet_128x128_46
+  - first:
+      213: -4661381511828777783
+    second: 02_skull_archer_spritesheet_128x128_47
+  - first:
+      213: -1195189678240655319
+    second: 02_skull_archer_spritesheet_128x128_48
+  - first:
+      213: 1299070821044985001
+    second: 02_skull_archer_spritesheet_128x128_49
+  - first:
+      213: 2262913426826563326
+    second: 02_skull_archer_spritesheet_128x128_50
+  - first:
+      213: -1903621719787827974
+    second: 02_skull_archer_spritesheet_128x128_51
+  - first:
+      213: -7939688350106083009
+    second: 02_skull_archer_spritesheet_128x128_52
+  - first:
+      213: 5142838343870427496
+    second: 02_skull_archer_spritesheet_128x128_53
+  - first:
+      213: -5668825114827987737
+    second: 02_skull_archer_spritesheet_128x128_54
+  - first:
+      213: -1262280601477915576
+    second: 02_skull_archer_spritesheet_128x128_55
+  - first:
+      213: -1788289592492047048
+    second: 02_skull_archer_spritesheet_128x128_56
+  - first:
+      213: -4878865581963981517
+    second: 02_skull_archer_spritesheet_128x128_57
+  - first:
+      213: -8709809365495683446
+    second: 02_skull_archer_spritesheet_128x128_58
+  - first:
+      213: -7370921275207226496
+    second: 02_skull_archer_spritesheet_128x128_59
+  - first:
+      213: -7404194170316778682
+    second: 02_skull_archer_spritesheet_128x128_60
+  - first:
+      213: -8499482644933203563
+    second: 02_skull_archer_spritesheet_128x128_61
+  - first:
+      213: -3881600105539483015
+    second: 02_skull_archer_spritesheet_128x128_62
+  - first:
+      213: 2871892310294045228
+    second: 02_skull_archer_spritesheet_128x128_63
+  - first:
+      213: 8462552124667574515
+    second: 02_skull_archer_spritesheet_128x128_64
+  - first:
+      213: -324650744245841637
+    second: 02_skull_archer_spritesheet_128x128_65
+  - first:
+      213: 357074482272340416
+    second: 02_skull_archer_spritesheet_128x128_66
+  - first:
+      213: 1235460189524372979
+    second: 02_skull_archer_spritesheet_128x128_67
+  - first:
+      213: 5068445881658676078
+    second: 02_skull_archer_spritesheet_128x128_68
+  - first:
+      213: -5043489689035804580
+    second: 02_skull_archer_spritesheet_128x128_69
+  - first:
+      213: -2757740358214164388
+    second: 02_skull_archer_spritesheet_128x128_70
+  - first:
+      213: 6707657291527583999
+    second: 02_skull_archer_spritesheet_128x128_71
+  - first:
+      213: 8046849734556223793
+    second: 02_skull_archer_spritesheet_128x128_72
+  - first:
+      213: 6820819469504076214
+    second: 02_skull_archer_spritesheet_128x128_73
+  - first:
+      213: 7369860693843204337
+    second: 02_skull_archer_spritesheet_128x128_74
+  - first:
+      213: 4675212615190293670
+    second: 02_skull_archer_spritesheet_128x128_75
+  - first:
+      213: -1111769062277683292
+    second: 02_skull_archer_spritesheet_128x128_76
+  - first:
+      213: 6240198343257950824
+    second: 02_skull_archer_spritesheet_128x128_77
+  - first:
+      213: 1960335334923576105
+    second: 02_skull_archer_spritesheet_128x128_78
+  - first:
+      213: -6925770095085926590
+    second: 02_skull_archer_spritesheet_128x128_79
+  - first:
+      213: 1787837595373210389
+    second: 02_skull_archer_spritesheet_128x128_80
+  - first:
+      213: -3088374631413050168
+    second: 02_skull_archer_spritesheet_128x128_81
+  - first:
+      213: -3960573162089176903
+    second: 02_skull_archer_spritesheet_128x128_82
+  - first:
+      213: 5189397315123615552
+    second: 02_skull_archer_spritesheet_128x128_83
+  - first:
+      213: -45375261800119325
+    second: 02_skull_archer_spritesheet_128x128_84
+  - first:
+      213: 2488222034078025646
+    second: 02_skull_archer_spritesheet_128x128_85
+  - first:
+      213: 3009191161704937871
+    second: 02_skull_archer_spritesheet_128x128_86
+  - first:
+      213: -976387354063652599
+    second: 02_skull_archer_spritesheet_128x128_87
+  - first:
+      213: -2878901787446206018
+    second: 02_skull_archer_spritesheet_128x128_88
+  - first:
+      213: -244570148631503578
+    second: 02_skull_archer_spritesheet_128x128_89
+  - first:
+      213: 1318639882849181729
+    second: 02_skull_archer_spritesheet_128x128_90
+  - first:
+      213: 4635508016663421069
+    second: 02_skull_archer_spritesheet_128x128_91
+  - first:
+      213: -6575866477886896025
+    second: 02_skull_archer_spritesheet_128x128_92
+  - first:
+      213: 3197791990437677048
+    second: 02_skull_archer_spritesheet_128x128_93
+  - first:
+      213: -1870395790205706954
+    second: 02_skull_archer_spritesheet_128x128_94
+  - first:
+      213: -6372294855507631294
+    second: 02_skull_archer_spritesheet_128x128_95
+  - first:
+      213: -5475212561199960309
+    second: 02_skull_archer_spritesheet_128x128_96
+  - first:
+      213: -8713651915786461361
+    second: 02_skull_archer_spritesheet_128x128_97
+  - first:
+      213: 93290263194003692
+    second: 02_skull_archer_spritesheet_128x128_98
+  - first:
+      213: 6978916263916476964
+    second: 02_skull_archer_spritesheet_128x128_99
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1164
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c811032144907eac0800000000000000
+      internalID: -3826079170460380788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 1188
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58a6c78ebe40cb90800000000000000
+      internalID: -7223687222073579429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1164
+        width: 47
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef995d55d0ea67a50800000000000000
+      internalID: 6518588882963241470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1186
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eed5a28ddcbff50800000000000000
+      internalID: 6916347981064957563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1164
+        width: 47
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e86d94db3280930800000000000000
+      internalID: 4109573955870166666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1186
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d46c670f98b8b1f0800000000000000
+      internalID: -1028869521690303278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1164
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30866eccf950668f0800000000000000
+      internalID: -547744120783345661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1188
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca3f7a992c9891f0800000000000000
+      internalID: -1037908011609277747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1060
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d7dec801f29e430800000000000000
+      internalID: 3812630307676192070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1036
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f17196f00acbff970800000000000000
+      internalID: 8790952393289832223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1058
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81f7dba1d2f2e580800000000000000
+      internalID: -8799203739583385205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1036
+        width: 47
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d4e31a97ab561f0800000000000000
+      internalID: -1052229906362118893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1058
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a919c48cfe7ece00800000000000000
+      internalID: 1066929784758016417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1036
+        width: 47
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf7e88e36e8db120800000000000000
+      internalID: 2431255933604495277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 1060
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701e09c041c5f4a60800000000000000
+      internalID: 7660442732360425735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1036
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca9987e5c69b8680800000000000000
+      internalID: -8751735674127148340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 908
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75d4f6e0cc1cfb90800000000000000
+      internalID: -7206853688865532549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 932
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fca2e44164b2530800000000000000
+      internalID: 3831232961033457442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 938
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59fc3939bc165530800000000000000
+      internalID: 3843290913862121820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 938
+        width: 12
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1826266c7247b60800000000000000
+      internalID: 7742857392364356012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 908
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da4601957613f200800000000000000
+      internalID: 212538301616638680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 935
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b796cb5f008fdf910800000000000000
+      internalID: 1872925703062448507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 908
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a198b162d20f7eb0800000000000000
+      internalID: -4720050781855116894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 932
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b298955c76673d0800000000000000
+      internalID: -3209263587146519653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 938
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd8c6bbd53605e10800000000000000
+      internalID: 2184355073502252491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 938
+        width: 12
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b87e344f842b040800000000000000
+      internalID: 4661868778230352684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 908
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c852896faed6b2bf0800000000000000
+      internalID: -348063690264140404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 935
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062be6afc46482820800000000000000
+      internalID: 2893640057018561120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 908
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e991844f52f218b0800000000000000
+      internalID: -5182813730164860448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 908
+        width: 48
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6407b5a114089d1a0800000000000000
+      internalID: -6784250346553511866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 804
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b9df65389ff3fd0800000000000000
+      internalID: -2359893337223357692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 780
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b441c6011b0dc00800000000000000
+      internalID: 923432607701814066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 810
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378a3e0bb373493f0800000000000000
+      internalID: -895029696429578125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 810
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0b131c548050290800000000000000
+      internalID: -7924918873601494833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 807
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e5ebe018ac38160800000000000000
+      internalID: 7026682499275054723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 780
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12098e72ef0d93690800000000000000
+      internalID: -7621831104338030559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 804
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b229ae00a44c78db0800000000000000
+      internalID: -4789643856563236309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 780
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064458b9fdc853220800000000000000
+      internalID: 2465031263070012512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 810
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d482e98984112d0800000000000000
+      internalID: -3309784430814933655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 810
+        width: 31
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4311c369f9fe2740800000000000000
+      internalID: 5129311875137344334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 807
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e95b4b91de0fd2c0800000000000000
+      internalID: -4404785617128695328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 780
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766eb4e693cecc4a0800000000000000
+      internalID: -6571618024832637337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 780
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a902763e663df80800000000000000
+      internalID: -8083003779326109167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 780
+        width: 47
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e8a586577bec950800000000000000
+      internalID: 6471311429467803293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 652
+        width: 48
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43e3a3debe896fb0800000000000000
+      internalID: -4654031789665033396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 676
+        width: 12
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f17c9cc025058b0800000000000000
+      internalID: -5165538557715603572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 652
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574ae92854de191a0800000000000000
+      internalID: -6804396679180147595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 652
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c45fd846327f4fb0800000000000000
+      internalID: -4661381511828777783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 674
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928904de155d96fe0800000000000000
+      internalID: -1195189678240655319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 652
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac167a670a370210800000000000000
+      internalID: 1299070821044985001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 674
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe8573b5cb776f10800000000000000
+      internalID: 2262913426826563326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 652
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc0455b12af495e0800000000000000
+      internalID: -1903621719787827974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 676
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31ae98038f80d190800000000000000
+      internalID: -7939688350106083009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 674
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861b7afc9380f5740800000000000000
+      internalID: 5142838343870427496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 652
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e46dd0c7994451b0800000000000000
+      internalID: -5668825114827987737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 676
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cda061b7a7b7ee0800000000000000
+      internalID: -1262280601477915576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 548
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 835cbf32718be27e0800000000000000
+      internalID: -1788289592492047048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 524
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d48204a99ca4cb0800000000000000
+      internalID: -4878865581963981517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 524
+        width: 58
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a866244578a802780800000000000000
+      internalID: -8709809365495683446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 546
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b67eb272a35b990800000000000000
+      internalID: -7370921275207226496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 524
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643104691a40f3990800000000000000
+      internalID: -7404194170316778682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 546
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 599a82e0195cb0a80800000000000000
+      internalID: -8499482644933203563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 524
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a43350549c12ac0800000000000000
+      internalID: -3881600105539483015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 546
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22a04c17d20bd720800000000000000
+      internalID: 2871892310294045228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 548
+        width: 12
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8b9042256017570800000000000000
+      internalID: 8462552124667574515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 524
+        width: 48
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1119214edb9e7bf0800000000000000
+      internalID: -324650744245841637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 548
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9033a895594f400800000000000000
+      internalID: 357074482272340416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 524
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdacb22f7c352110800000000000000
+      internalID: 1235460189524372979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 396
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e639e83fcacb65640800000000000000
+      internalID: 5068445881658676078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 418
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50fca079dce10ab0800000000000000
+      internalID: -5043489689035804580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 396
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c50e2ed51c98ab9d0800000000000000
+      internalID: -2757740358214164388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 396
+        width: 90
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff87f8894c2661d50800000000000000
+      internalID: 6707657291527583999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 396
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1398b2513372caf60800000000000000
+      internalID: 8046849734556223793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 396
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b9dbd45b2b68ae50800000000000000
+      internalID: 6820819469504076214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 423
+        width: 13
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f853acf041074660800000000000000
+      internalID: 7369860693843204337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 428
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aca7d96a11b1e040800000000000000
+      internalID: 4675212615190293670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 396
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a76ba2ade33290f0800000000000000
+      internalID: -1111769062277683292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 420
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a0fd9c453a99650800000000000000
+      internalID: 6240198343257950824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 290
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92324cec992843b10800000000000000
+      internalID: 1960335334923576105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 268
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2474166fac8b2ef90800000000000000
+      internalID: -6925770095085926590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_80
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 268
+        width: 79
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b0f4412dcafc810800000000000000
+      internalID: 1787837595373210389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_81
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 268
+        width: 90
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c41c49b2a3e325d0800000000000000
+      internalID: -3088374631413050168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_82
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 268
+        width: 87
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0aabe61b73909c0800000000000000
+      internalID: -3960573162089176903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_83
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 300
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0471f4e0d51740840800000000000000
+      internalID: 5189397315123615552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_84
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 295
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e340d6907bce5ff0800000000000000
+      internalID: -45375261800119325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_85
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 268
+        width: 66
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7458fb1c0f78220800000000000000
+      internalID: 2488222034078025646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_86
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 292
+        width: 32
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f89faae0b6bc2c920800000000000000
+      internalID: 3009191161704937871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_87
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 268
+        width: 71
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9093ad5efdc2372f0800000000000000
+      internalID: -976387354063652599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_88
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 140
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb12800d3161c08d0800000000000000
+      internalID: -2878901787446206018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_89
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 140
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d9720eebc1b9cf0800000000000000
+      internalID: -244570148631503578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_90
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 140
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12063ebacffbc4210800000000000000
+      internalID: 1318639882849181729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_91
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80e2be2bf1a45040800000000000000
+      internalID: 4635508016663421069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_92
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 768072f5744ddb4a0800000000000000
+      internalID: -6575866477886896025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_93
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 140
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f780a76fd6d06c20800000000000000
+      internalID: 3197791990437677048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_94
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 12
+        width: 53
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d176740f40b06e0800000000000000
+      internalID: -1870395790205706954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_95
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 12
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2432b6d379f0197a0800000000000000
+      internalID: -6372294855507631294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_96
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 12
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f6beb3f232404b0800000000000000
+      internalID: -5475212561199960309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_97
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f552fdfb3e21780800000000000000
+      internalID: -8713651915786461361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_98
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce86ea6000f6b4100800000000000000
+      internalID: 93290263194003692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_skull_archer_spritesheet_128x128_99
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 12
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42a10fbbd571ad060800000000000000
+      internalID: 6978916263916476964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      02_skull_archer_spritesheet_128x128_0: -3826079170460380788
+      02_skull_archer_spritesheet_128x128_1: -7223687222073579429
+      02_skull_archer_spritesheet_128x128_10: -8799203739583385205
+      02_skull_archer_spritesheet_128x128_11: -1052229906362118893
+      02_skull_archer_spritesheet_128x128_12: 1066929784758016417
+      02_skull_archer_spritesheet_128x128_13: 2431255933604495277
+      02_skull_archer_spritesheet_128x128_14: 7660442732360425735
+      02_skull_archer_spritesheet_128x128_15: -8751735674127148340
+      02_skull_archer_spritesheet_128x128_16: -7206853688865532549
+      02_skull_archer_spritesheet_128x128_17: 3831232961033457442
+      02_skull_archer_spritesheet_128x128_18: 3843290913862121820
+      02_skull_archer_spritesheet_128x128_19: 7742857392364356012
+      02_skull_archer_spritesheet_128x128_2: 6518588882963241470
+      02_skull_archer_spritesheet_128x128_20: 212538301616638680
+      02_skull_archer_spritesheet_128x128_21: 1872925703062448507
+      02_skull_archer_spritesheet_128x128_22: -4720050781855116894
+      02_skull_archer_spritesheet_128x128_23: -3209263587146519653
+      02_skull_archer_spritesheet_128x128_24: 2184355073502252491
+      02_skull_archer_spritesheet_128x128_25: 4661868778230352684
+      02_skull_archer_spritesheet_128x128_26: -348063690264140404
+      02_skull_archer_spritesheet_128x128_27: 2893640057018561120
+      02_skull_archer_spritesheet_128x128_28: -5182813730164860448
+      02_skull_archer_spritesheet_128x128_29: -6784250346553511866
+      02_skull_archer_spritesheet_128x128_3: 6916347981064957563
+      02_skull_archer_spritesheet_128x128_30: -2359893337223357692
+      02_skull_archer_spritesheet_128x128_31: 923432607701814066
+      02_skull_archer_spritesheet_128x128_32: -895029696429578125
+      02_skull_archer_spritesheet_128x128_33: -7924918873601494833
+      02_skull_archer_spritesheet_128x128_34: 7026682499275054723
+      02_skull_archer_spritesheet_128x128_35: -7621831104338030559
+      02_skull_archer_spritesheet_128x128_36: -4789643856563236309
+      02_skull_archer_spritesheet_128x128_37: 2465031263070012512
+      02_skull_archer_spritesheet_128x128_38: -3309784430814933655
+      02_skull_archer_spritesheet_128x128_39: 5129311875137344334
+      02_skull_archer_spritesheet_128x128_4: 4109573955870166666
+      02_skull_archer_spritesheet_128x128_40: -4404785617128695328
+      02_skull_archer_spritesheet_128x128_41: -6571618024832637337
+      02_skull_archer_spritesheet_128x128_42: -8083003779326109167
+      02_skull_archer_spritesheet_128x128_43: 6471311429467803293
+      02_skull_archer_spritesheet_128x128_44: -4654031789665033396
+      02_skull_archer_spritesheet_128x128_45: -5165538557715603572
+      02_skull_archer_spritesheet_128x128_46: -6804396679180147595
+      02_skull_archer_spritesheet_128x128_47: -4661381511828777783
+      02_skull_archer_spritesheet_128x128_48: -1195189678240655319
+      02_skull_archer_spritesheet_128x128_49: 1299070821044985001
+      02_skull_archer_spritesheet_128x128_5: -1028869521690303278
+      02_skull_archer_spritesheet_128x128_50: 2262913426826563326
+      02_skull_archer_spritesheet_128x128_51: -1903621719787827974
+      02_skull_archer_spritesheet_128x128_52: -7939688350106083009
+      02_skull_archer_spritesheet_128x128_53: 5142838343870427496
+      02_skull_archer_spritesheet_128x128_54: -5668825114827987737
+      02_skull_archer_spritesheet_128x128_55: -1262280601477915576
+      02_skull_archer_spritesheet_128x128_56: -1788289592492047048
+      02_skull_archer_spritesheet_128x128_57: -4878865581963981517
+      02_skull_archer_spritesheet_128x128_58: -8709809365495683446
+      02_skull_archer_spritesheet_128x128_59: -7370921275207226496
+      02_skull_archer_spritesheet_128x128_6: -547744120783345661
+      02_skull_archer_spritesheet_128x128_60: -7404194170316778682
+      02_skull_archer_spritesheet_128x128_61: -8499482644933203563
+      02_skull_archer_spritesheet_128x128_62: -3881600105539483015
+      02_skull_archer_spritesheet_128x128_63: 2871892310294045228
+      02_skull_archer_spritesheet_128x128_64: 8462552124667574515
+      02_skull_archer_spritesheet_128x128_65: -324650744245841637
+      02_skull_archer_spritesheet_128x128_66: 357074482272340416
+      02_skull_archer_spritesheet_128x128_67: 1235460189524372979
+      02_skull_archer_spritesheet_128x128_68: 5068445881658676078
+      02_skull_archer_spritesheet_128x128_69: -5043489689035804580
+      02_skull_archer_spritesheet_128x128_7: -1037908011609277747
+      02_skull_archer_spritesheet_128x128_70: -2757740358214164388
+      02_skull_archer_spritesheet_128x128_71: 6707657291527583999
+      02_skull_archer_spritesheet_128x128_72: 8046849734556223793
+      02_skull_archer_spritesheet_128x128_73: 6820819469504076214
+      02_skull_archer_spritesheet_128x128_74: 7369860693843204337
+      02_skull_archer_spritesheet_128x128_75: 4675212615190293670
+      02_skull_archer_spritesheet_128x128_76: -1111769062277683292
+      02_skull_archer_spritesheet_128x128_77: 6240198343257950824
+      02_skull_archer_spritesheet_128x128_78: 1960335334923576105
+      02_skull_archer_spritesheet_128x128_79: -6925770095085926590
+      02_skull_archer_spritesheet_128x128_8: 3812630307676192070
+      02_skull_archer_spritesheet_128x128_80: 1787837595373210389
+      02_skull_archer_spritesheet_128x128_81: -3088374631413050168
+      02_skull_archer_spritesheet_128x128_82: -3960573162089176903
+      02_skull_archer_spritesheet_128x128_83: 5189397315123615552
+      02_skull_archer_spritesheet_128x128_84: -45375261800119325
+      02_skull_archer_spritesheet_128x128_85: 2488222034078025646
+      02_skull_archer_spritesheet_128x128_86: 3009191161704937871
+      02_skull_archer_spritesheet_128x128_87: -976387354063652599
+      02_skull_archer_spritesheet_128x128_88: -2878901787446206018
+      02_skull_archer_spritesheet_128x128_89: -244570148631503578
+      02_skull_archer_spritesheet_128x128_9: 8790952393289832223
+      02_skull_archer_spritesheet_128x128_90: 1318639882849181729
+      02_skull_archer_spritesheet_128x128_91: 4635508016663421069
+      02_skull_archer_spritesheet_128x128_92: -6575866477886896025
+      02_skull_archer_spritesheet_128x128_93: 3197791990437677048
+      02_skull_archer_spritesheet_128x128_94: -1870395790205706954
+      02_skull_archer_spritesheet_128x128_95: -6372294855507631294
+      02_skull_archer_spritesheet_128x128_96: -5475212561199960309
+      02_skull_archer_spritesheet_128x128_97: -8713651915786461361
+      02_skull_archer_spritesheet_128x128_98: 93290263194003692
+      02_skull_archer_spritesheet_128x128_99: 6978916263916476964
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

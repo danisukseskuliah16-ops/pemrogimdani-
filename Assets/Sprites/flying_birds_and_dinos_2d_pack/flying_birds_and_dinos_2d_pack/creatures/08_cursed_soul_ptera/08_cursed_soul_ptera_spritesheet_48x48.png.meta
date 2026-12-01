@@ -1,0 +1,2420 @@
+fileFormatVersion: 2
+guid: f4e560bceea855b44a3e7fac269d2857
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 876217158108180807
+    second: 08_cursed_soul_ptera_spritesheet_48x48_0
+  - first:
+      213: -6139461048297630340
+    second: 08_cursed_soul_ptera_spritesheet_48x48_1
+  - first:
+      213: -3519549260111697212
+    second: 08_cursed_soul_ptera_spritesheet_48x48_2
+  - first:
+      213: -385087205242550816
+    second: 08_cursed_soul_ptera_spritesheet_48x48_3
+  - first:
+      213: -6580584634759879151
+    second: 08_cursed_soul_ptera_spritesheet_48x48_4
+  - first:
+      213: 7549329617412721481
+    second: 08_cursed_soul_ptera_spritesheet_48x48_5
+  - first:
+      213: -2579820892254504644
+    second: 08_cursed_soul_ptera_spritesheet_48x48_6
+  - first:
+      213: 8900688888631445363
+    second: 08_cursed_soul_ptera_spritesheet_48x48_7
+  - first:
+      213: 1611021983684593401
+    second: 08_cursed_soul_ptera_spritesheet_48x48_8
+  - first:
+      213: 8662049576057722402
+    second: 08_cursed_soul_ptera_spritesheet_48x48_9
+  - first:
+      213: -3147498321574694243
+    second: 08_cursed_soul_ptera_spritesheet_48x48_10
+  - first:
+      213: 9067354227883658551
+    second: 08_cursed_soul_ptera_spritesheet_48x48_11
+  - first:
+      213: -2260609710049070281
+    second: 08_cursed_soul_ptera_spritesheet_48x48_12
+  - first:
+      213: -2021397817837322981
+    second: 08_cursed_soul_ptera_spritesheet_48x48_13
+  - first:
+      213: 6896342094871585048
+    second: 08_cursed_soul_ptera_spritesheet_48x48_14
+  - first:
+      213: 4042131844127262407
+    second: 08_cursed_soul_ptera_spritesheet_48x48_15
+  - first:
+      213: -2284444966597514052
+    second: 08_cursed_soul_ptera_spritesheet_48x48_16
+  - first:
+      213: -4330054271747167687
+    second: 08_cursed_soul_ptera_spritesheet_48x48_17
+  - first:
+      213: 3498163290085730003
+    second: 08_cursed_soul_ptera_spritesheet_48x48_18
+  - first:
+      213: -7877312967450678268
+    second: 08_cursed_soul_ptera_spritesheet_48x48_19
+  - first:
+      213: -8614842980923056567
+    second: 08_cursed_soul_ptera_spritesheet_48x48_20
+  - first:
+      213: -180285911895056044
+    second: 08_cursed_soul_ptera_spritesheet_48x48_21
+  - first:
+      213: 5725777445324630346
+    second: 08_cursed_soul_ptera_spritesheet_48x48_22
+  - first:
+      213: 1450433742293437478
+    second: 08_cursed_soul_ptera_spritesheet_48x48_23
+  - first:
+      213: -8954040159618209829
+    second: 08_cursed_soul_ptera_spritesheet_48x48_24
+  - first:
+      213: 3955108472675338608
+    second: 08_cursed_soul_ptera_spritesheet_48x48_25
+  - first:
+      213: -437809512562071300
+    second: 08_cursed_soul_ptera_spritesheet_48x48_26
+  - first:
+      213: -8390716095318781665
+    second: 08_cursed_soul_ptera_spritesheet_48x48_27
+  - first:
+      213: -2135519629890605444
+    second: 08_cursed_soul_ptera_spritesheet_48x48_28
+  - first:
+      213: -5626235667498426479
+    second: 08_cursed_soul_ptera_spritesheet_48x48_29
+  - first:
+      213: -3096621795015599578
+    second: 08_cursed_soul_ptera_spritesheet_48x48_30
+  - first:
+      213: -8856893125624275675
+    second: 08_cursed_soul_ptera_spritesheet_48x48_31
+  - first:
+      213: 8236222649214409821
+    second: 08_cursed_soul_ptera_spritesheet_48x48_32
+  - first:
+      213: 5708470489302580189
+    second: 08_cursed_soul_ptera_spritesheet_48x48_33
+  - first:
+      213: 666019526346214256
+    second: 08_cursed_soul_ptera_spritesheet_48x48_34
+  - first:
+      213: 4526535341412679826
+    second: 08_cursed_soul_ptera_spritesheet_48x48_35
+  - first:
+      213: -3198692469364745513
+    second: 08_cursed_soul_ptera_spritesheet_48x48_36
+  - first:
+      213: -8869040142879585960
+    second: 08_cursed_soul_ptera_spritesheet_48x48_37
+  - first:
+      213: 3069072621242649833
+    second: 08_cursed_soul_ptera_spritesheet_48x48_38
+  - first:
+      213: 694828203196689435
+    second: 08_cursed_soul_ptera_spritesheet_48x48_39
+  - first:
+      213: 7272847929930812816
+    second: 08_cursed_soul_ptera_spritesheet_48x48_40
+  - first:
+      213: 1313379743045706415
+    second: 08_cursed_soul_ptera_spritesheet_48x48_41
+  - first:
+      213: 3598188601140431388
+    second: 08_cursed_soul_ptera_spritesheet_48x48_42
+  - first:
+      213: 6165931791035883370
+    second: 08_cursed_soul_ptera_spritesheet_48x48_43
+  - first:
+      213: -8065669622191689828
+    second: 08_cursed_soul_ptera_spritesheet_48x48_44
+  - first:
+      213: -5848578348136071989
+    second: 08_cursed_soul_ptera_spritesheet_48x48_45
+  - first:
+      213: 8866818677081655723
+    second: 08_cursed_soul_ptera_spritesheet_48x48_46
+  - first:
+      213: -1600504694108069207
+    second: 08_cursed_soul_ptera_spritesheet_48x48_47
+  - first:
+      213: 7697112059953424905
+    second: 08_cursed_soul_ptera_spritesheet_48x48_48
+  - first:
+      213: -8165932027867201687
+    second: 08_cursed_soul_ptera_spritesheet_48x48_49
+  - first:
+      213: -871077412380719075
+    second: 08_cursed_soul_ptera_spritesheet_48x48_50
+  - first:
+      213: -897115014238266647
+    second: 08_cursed_soul_ptera_spritesheet_48x48_51
+  - first:
+      213: -7992651859235727758
+    second: 08_cursed_soul_ptera_spritesheet_48x48_52
+  - first:
+      213: 2229331965039063043
+    second: 08_cursed_soul_ptera_spritesheet_48x48_53
+  - first:
+      213: -5351345151124300916
+    second: 08_cursed_soul_ptera_spritesheet_48x48_54
+  - first:
+      213: -6370496099213029430
+    second: 08_cursed_soul_ptera_spritesheet_48x48_55
+  - first:
+      213: 3155464233195534840
+    second: 08_cursed_soul_ptera_spritesheet_48x48_56
+  - first:
+      213: 6135251037734366210
+    second: 08_cursed_soul_ptera_spritesheet_48x48_57
+  - first:
+      213: 8104855615951813046
+    second: 08_cursed_soul_ptera_spritesheet_48x48_58
+  - first:
+      213: 7345397506058071396
+    second: 08_cursed_soul_ptera_spritesheet_48x48_59
+  - first:
+      213: 6637956465211496450
+    second: 08_cursed_soul_ptera_spritesheet_48x48_60
+  - first:
+      213: 2484305425481464094
+    second: 08_cursed_soul_ptera_spritesheet_48x48_61
+  - first:
+      213: 8363437409553542573
+    second: 08_cursed_soul_ptera_spritesheet_48x48_62
+  - first:
+      213: -6889556930541235426
+    second: 08_cursed_soul_ptera_spritesheet_48x48_63
+  - first:
+      213: -3900710910875409369
+    second: 08_cursed_soul_ptera_spritesheet_48x48_64
+  - first:
+      213: -2050969143644649709
+    second: 08_cursed_soul_ptera_spritesheet_48x48_65
+  - first:
+      213: -3568764890171038869
+    second: 08_cursed_soul_ptera_spritesheet_48x48_66
+  - first:
+      213: 2104914232525153127
+    second: 08_cursed_soul_ptera_spritesheet_48x48_67
+  - first:
+      213: -1356391871837100714
+    second: 08_cursed_soul_ptera_spritesheet_48x48_68
+  - first:
+      213: 307106767589318337
+    second: 08_cursed_soul_ptera_spritesheet_48x48_69
+  - first:
+      213: -7071978316869530205
+    second: 08_cursed_soul_ptera_spritesheet_48x48_70
+  - first:
+      213: -7158860552769008199
+    second: 08_cursed_soul_ptera_spritesheet_48x48_71
+  - first:
+      213: 7997166643760633852
+    second: 08_cursed_soul_ptera_spritesheet_48x48_72
+  - first:
+      213: 789108636121021647
+    second: 08_cursed_soul_ptera_spritesheet_48x48_73
+  - first:
+      213: -850764646762413751
+    second: 08_cursed_soul_ptera_spritesheet_48x48_74
+  - first:
+      213: 6839522511682183565
+    second: 08_cursed_soul_ptera_spritesheet_48x48_75
+  - first:
+      213: 3775631619947988657
+    second: 08_cursed_soul_ptera_spritesheet_48x48_76
+  - first:
+      213: 3063810222630552925
+    second: 08_cursed_soul_ptera_spritesheet_48x48_77
+  - first:
+      213: 6141664038220496214
+    second: 08_cursed_soul_ptera_spritesheet_48x48_78
+  - first:
+      213: -3224520012399731844
+    second: 08_cursed_soul_ptera_spritesheet_48x48_79
+  - first:
+      213: -2958916365310868200
+    second: 08_cursed_soul_ptera_spritesheet_48x48_80
+  - first:
+      213: -5226804781606086034
+    second: 08_cursed_soul_ptera_spritesheet_48x48_81
+  - first:
+      213: 3022213425747214209
+    second: 08_cursed_soul_ptera_spritesheet_48x48_82
+  - first:
+      213: 5885900618851460247
+    second: 08_cursed_soul_ptera_spritesheet_48x48_83
+  - first:
+      213: 4071998605619805874
+    second: 08_cursed_soul_ptera_spritesheet_48x48_84
+  - first:
+      213: 1852219805105978637
+    second: 08_cursed_soul_ptera_spritesheet_48x48_85
+  - first:
+      213: 3685699015361815040
+    second: 08_cursed_soul_ptera_spritesheet_48x48_86
+  - first:
+      213: 1950165495779078360
+    second: 08_cursed_soul_ptera_spritesheet_48x48_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 353
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741f327ecd2f82c00800000000000000
+      internalID: 876217158108180807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 351
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c755fdf64b04ccaa0800000000000000
+      internalID: -6139461048297630340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 356
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4caad85689c082fc0800000000000000
+      internalID: -3519549260111697212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 352
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e548f32a35e7aaf0800000000000000
+      internalID: -385087205242550816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 355
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1166ebed3211da4a0800000000000000
+      internalID: -6580584634759879151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 352
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b883af94b94c860800000000000000
+      internalID: 7549329617412721481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 358
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39f9052192a23cd0800000000000000
+      internalID: -2579820892254504644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 349
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377c427e269958b70800000000000000
+      internalID: 8900688888631445363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 355
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f68dd665ff7b5610800000000000000
+      internalID: 1611021983684593401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 346
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2265eb72238c53870800000000000000
+      internalID: 8662049576057722402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 356
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92f663e3f6d154d0800000000000000
+      internalID: -3147498321574694243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 349
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d44ad11a6b5dd70800000000000000
+      internalID: 9067354227883658551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 353
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733f9b82273b0a0e0800000000000000
+      internalID: -2260609710049070281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 351
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d7e0ef46d82f3e0800000000000000
+      internalID: -2021397817837322981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 354
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811e46ec89ab4bf50800000000000000
+      internalID: 6896342094871585048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 350
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c600800f79881830800000000000000
+      internalID: 4042131844127262407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 303
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbca60908650c40e0800000000000000
+      internalID: -2284444966597514052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 305
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ae85ad49e88e3c0800000000000000
+      internalID: -4330054271747167687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 304
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d62fdf6af8fb8030800000000000000
+      internalID: 3498163290085730003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 308
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c268687992ea290800000000000000
+      internalID: -7877312967450678268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 304
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e5056c3fde17880800000000000000
+      internalID: -8614842980923056567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 307
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451ec771bee7f7df0800000000000000
+      internalID: -180285911895056044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 301
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49a483004c067f40800000000000000
+      internalID: 5725777445324630346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 310
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c04abcdc9f02410800000000000000
+      internalID: 1450433742293437478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 298
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7ef555aebdcb380800000000000000
+      internalID: -8954040159618209829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 307
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07983f9633e53e630800000000000000
+      internalID: 3955108472675338608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 301
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf8637461969ce9f0800000000000000
+      internalID: -437809512562071300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 308
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f111f5fca203e8b80800000000000000
+      internalID: -8390716095318781665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 303
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e2f79063c1d52e0800000000000000
+      internalID: -2135519629890605444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 305
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f9f1038789be1b0800000000000000
+      internalID: -5626235667498426479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 302
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62adc5052e69605d0800000000000000
+      internalID: -3096621795015599578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 306
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dd099c0aef51580800000000000000
+      internalID: -8856893125624275675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 258
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c9371bcd0fc4270800000000000000
+      internalID: 8236222649214409821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 256
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb3ead4aaf883f40800000000000000
+      internalID: 5708470489302580189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 261
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b07510b3d2e3900800000000000000
+      internalID: 666019526346214256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 257
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290872019eb71de30800000000000000
+      internalID: 4526535341412679826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 258
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da1cc18526fb93d0800000000000000
+      internalID: -3198692469364745513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 256
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8598bf0faf6dae480800000000000000
+      internalID: -8869040142879585960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 259
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ec8b03d949879a20800000000000000
+      internalID: 3069072621242649833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 255
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c2677c19684a900800000000000000
+      internalID: 694828203196689435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 208
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d06f8b8a85ee460800000000000000
+      internalID: 7272847929930812816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 210
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2ee6feaef0a3210800000000000000
+      internalID: 1313379743045706415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 209
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ac5ddf7755fe130800000000000000
+      internalID: 3598188601140431388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 213
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f5bf1ab4ac19550800000000000000
+      internalID: 6165931791035883370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 208
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fea9d563cf01090800000000000000
+      internalID: -8065669622191689828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 210
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bccfe4ebafca5dea0800000000000000
+      internalID: -5848578348136071989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 207
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9404fbb944d0b70800000000000000
+      internalID: 8866818677081655723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 211
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2e756e57dd9c9e0800000000000000
+      internalID: -1600504694108069207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 165
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a26e133a2a1da60800000000000000
+      internalID: 7697112059953424905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 163
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f7dfae518ccae80800000000000000
+      internalID: -8165932027867201687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 168
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d184e2765bf49e3f0800000000000000
+      internalID: -871077412380719075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 164
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea98adc5aecc83f0800000000000000
+      internalID: -897115014238266647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 162
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27693ec1b75641190800000000000000
+      internalID: -7992651859235727758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 160
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300b3965c9d20fe10800000000000000
+      internalID: 2229331965039063043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 161
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b1abc00f33cb5b0800000000000000
+      internalID: -5351345151124300916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 156
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf4563dc837797a0800000000000000
+      internalID: -6370496099213029430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_56
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 152
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f9f11170067acb20800000000000000
+      internalID: 3155464233195534840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_57
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 163
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ce008105ac42550800000000000000
+      internalID: 6135251037734366210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_58
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 159
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b933a8cd3b3a7070800000000000000
+      internalID: 8104855615951813046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_59
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 158
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46da1aa3d1810f560800000000000000
+      internalID: 7345397506058071396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_60
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 115
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20850775c32ce1c50800000000000000
+      internalID: 6637956465211496450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_61
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19f56f3f960a7220800000000000000
+      internalID: 2484305425481464094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_62
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 116
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dade6a93306e01470800000000000000
+      internalID: 8363437409553542573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_63
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 120
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13524f59706360a0800000000000000
+      internalID: -6889556930541235426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_64
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 724e7c9e714edd9c0800000000000000
+      internalID: -3900710910875409369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_65
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 114
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31706cb2e6e7983e0800000000000000
+      internalID: -2050969143644649709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_66
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 108
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6328729d33397ec0800000000000000
+      internalID: -3568764890171038869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_67
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 113
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76363589758263d10800000000000000
+      internalID: 2104914232525153127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_68
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 104
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6552cee67c02d2de0800000000000000
+      internalID: -1356391871837100714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_69
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 111
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce974e5aff034400800000000000000
+      internalID: 307106767589318337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_70
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad0ab390394bdd90800000000000000
+      internalID: -7071978316869530205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_71
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 110
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd85aba14e96ac90800000000000000
+      internalID: -7158860552769008199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_72
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf794f211b4abfe60800000000000000
+      internalID: 7997166643760633852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_73
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 60
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccbf29af1a73fa00800000000000000
+      internalID: 789108636121021647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_74
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 65
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9410442bf0a7134f0800000000000000
+      internalID: -850764646762413751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_75
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 56
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81aa1eac7ddaee50800000000000000
+      internalID: 6839522511682183565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_76
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 60
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b68bb544fcb56430800000000000000
+      internalID: 3775631619947988657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_77
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 52
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55ca1b2a27d48a20800000000000000
+      internalID: 3063810222630552925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_78
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 59
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d7cef17e29b3550800000000000000
+      internalID: 6141664038220496214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_79
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 6
+        width: 125
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b96c902243043d0800000000000000
+      internalID: -3224520012399731844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_80
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 12
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8154e852e31dfe6d0800000000000000
+      internalID: -2958916365310868200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_81
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a5e027eb8a677b0800000000000000
+      internalID: -5226804781606086034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_82
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 8
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f341d291f01f920800000000000000
+      internalID: 3022213425747214209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_83
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794a4e19d6beea150800000000000000
+      internalID: 5885900618851460247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_84
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 4
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bebadd4825a28830800000000000000
+      internalID: 4071998605619805874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_85
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 12
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0df849691864b910800000000000000
+      internalID: 1852219805105978637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_86
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 0
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002e5af0abb362330800000000000000
+      internalID: 3685699015361815040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_cursed_soul_ptera_spritesheet_48x48_87
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 9
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0b22d9f21601b10800000000000000
+      internalID: 1950165495779078360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      08_cursed_soul_ptera_spritesheet_48x48_0: 876217158108180807
+      08_cursed_soul_ptera_spritesheet_48x48_1: -6139461048297630340
+      08_cursed_soul_ptera_spritesheet_48x48_10: -3147498321574694243
+      08_cursed_soul_ptera_spritesheet_48x48_11: 9067354227883658551
+      08_cursed_soul_ptera_spritesheet_48x48_12: -2260609710049070281
+      08_cursed_soul_ptera_spritesheet_48x48_13: -2021397817837322981
+      08_cursed_soul_ptera_spritesheet_48x48_14: 6896342094871585048
+      08_cursed_soul_ptera_spritesheet_48x48_15: 4042131844127262407
+      08_cursed_soul_ptera_spritesheet_48x48_16: -2284444966597514052
+      08_cursed_soul_ptera_spritesheet_48x48_17: -4330054271747167687
+      08_cursed_soul_ptera_spritesheet_48x48_18: 3498163290085730003
+      08_cursed_soul_ptera_spritesheet_48x48_19: -7877312967450678268
+      08_cursed_soul_ptera_spritesheet_48x48_2: -3519549260111697212
+      08_cursed_soul_ptera_spritesheet_48x48_20: -8614842980923056567
+      08_cursed_soul_ptera_spritesheet_48x48_21: -180285911895056044
+      08_cursed_soul_ptera_spritesheet_48x48_22: 5725777445324630346
+      08_cursed_soul_ptera_spritesheet_48x48_23: 1450433742293437478
+      08_cursed_soul_ptera_spritesheet_48x48_24: -8954040159618209829
+      08_cursed_soul_ptera_spritesheet_48x48_25: 3955108472675338608
+      08_cursed_soul_ptera_spritesheet_48x48_26: -437809512562071300
+      08_cursed_soul_ptera_spritesheet_48x48_27: -8390716095318781665
+      08_cursed_soul_ptera_spritesheet_48x48_28: -2135519629890605444
+      08_cursed_soul_ptera_spritesheet_48x48_29: -5626235667498426479
+      08_cursed_soul_ptera_spritesheet_48x48_3: -385087205242550816
+      08_cursed_soul_ptera_spritesheet_48x48_30: -3096621795015599578
+      08_cursed_soul_ptera_spritesheet_48x48_31: -8856893125624275675
+      08_cursed_soul_ptera_spritesheet_48x48_32: 8236222649214409821
+      08_cursed_soul_ptera_spritesheet_48x48_33: 5708470489302580189
+      08_cursed_soul_ptera_spritesheet_48x48_34: 666019526346214256
+      08_cursed_soul_ptera_spritesheet_48x48_35: 4526535341412679826
+      08_cursed_soul_ptera_spritesheet_48x48_36: -3198692469364745513
+      08_cursed_soul_ptera_spritesheet_48x48_37: -8869040142879585960
+      08_cursed_soul_ptera_spritesheet_48x48_38: 3069072621242649833
+      08_cursed_soul_ptera_spritesheet_48x48_39: 694828203196689435
+      08_cursed_soul_ptera_spritesheet_48x48_4: -6580584634759879151
+      08_cursed_soul_ptera_spritesheet_48x48_40: 7272847929930812816
+      08_cursed_soul_ptera_spritesheet_48x48_41: 1313379743045706415
+      08_cursed_soul_ptera_spritesheet_48x48_42: 3598188601140431388
+      08_cursed_soul_ptera_spritesheet_48x48_43: 6165931791035883370
+      08_cursed_soul_ptera_spritesheet_48x48_44: -8065669622191689828
+      08_cursed_soul_ptera_spritesheet_48x48_45: -5848578348136071989
+      08_cursed_soul_ptera_spritesheet_48x48_46: 8866818677081655723
+      08_cursed_soul_ptera_spritesheet_48x48_47: -1600504694108069207
+      08_cursed_soul_ptera_spritesheet_48x48_48: 7697112059953424905
+      08_cursed_soul_ptera_spritesheet_48x48_49: -8165932027867201687
+      08_cursed_soul_ptera_spritesheet_48x48_5: 7549329617412721481
+      08_cursed_soul_ptera_spritesheet_48x48_50: -871077412380719075
+      08_cursed_soul_ptera_spritesheet_48x48_51: -897115014238266647
+      08_cursed_soul_ptera_spritesheet_48x48_52: -7992651859235727758
+      08_cursed_soul_ptera_spritesheet_48x48_53: 2229331965039063043
+      08_cursed_soul_ptera_spritesheet_48x48_54: -5351345151124300916
+      08_cursed_soul_ptera_spritesheet_48x48_55: -6370496099213029430
+      08_cursed_soul_ptera_spritesheet_48x48_56: 3155464233195534840
+      08_cursed_soul_ptera_spritesheet_48x48_57: 6135251037734366210
+      08_cursed_soul_ptera_spritesheet_48x48_58: 8104855615951813046
+      08_cursed_soul_ptera_spritesheet_48x48_59: 7345397506058071396
+      08_cursed_soul_ptera_spritesheet_48x48_6: -2579820892254504644
+      08_cursed_soul_ptera_spritesheet_48x48_60: 6637956465211496450
+      08_cursed_soul_ptera_spritesheet_48x48_61: 2484305425481464094
+      08_cursed_soul_ptera_spritesheet_48x48_62: 8363437409553542573
+      08_cursed_soul_ptera_spritesheet_48x48_63: -6889556930541235426
+      08_cursed_soul_ptera_spritesheet_48x48_64: -3900710910875409369
+      08_cursed_soul_ptera_spritesheet_48x48_65: -2050969143644649709
+      08_cursed_soul_ptera_spritesheet_48x48_66: -3568764890171038869
+      08_cursed_soul_ptera_spritesheet_48x48_67: 2104914232525153127
+      08_cursed_soul_ptera_spritesheet_48x48_68: -1356391871837100714
+      08_cursed_soul_ptera_spritesheet_48x48_69: 307106767589318337
+      08_cursed_soul_ptera_spritesheet_48x48_7: 8900688888631445363
+      08_cursed_soul_ptera_spritesheet_48x48_70: -7071978316869530205
+      08_cursed_soul_ptera_spritesheet_48x48_71: -7158860552769008199
+      08_cursed_soul_ptera_spritesheet_48x48_72: 7997166643760633852
+      08_cursed_soul_ptera_spritesheet_48x48_73: 789108636121021647
+      08_cursed_soul_ptera_spritesheet_48x48_74: -850764646762413751
+      08_cursed_soul_ptera_spritesheet_48x48_75: 6839522511682183565
+      08_cursed_soul_ptera_spritesheet_48x48_76: 3775631619947988657
+      08_cursed_soul_ptera_spritesheet_48x48_77: 3063810222630552925
+      08_cursed_soul_ptera_spritesheet_48x48_78: 6141664038220496214
+      08_cursed_soul_ptera_spritesheet_48x48_79: -3224520012399731844
+      08_cursed_soul_ptera_spritesheet_48x48_8: 1611021983684593401
+      08_cursed_soul_ptera_spritesheet_48x48_80: -2958916365310868200
+      08_cursed_soul_ptera_spritesheet_48x48_81: -5226804781606086034
+      08_cursed_soul_ptera_spritesheet_48x48_82: 3022213425747214209
+      08_cursed_soul_ptera_spritesheet_48x48_83: 5885900618851460247
+      08_cursed_soul_ptera_spritesheet_48x48_84: 4071998605619805874
+      08_cursed_soul_ptera_spritesheet_48x48_85: 1852219805105978637
+      08_cursed_soul_ptera_spritesheet_48x48_86: 3685699015361815040
+      08_cursed_soul_ptera_spritesheet_48x48_87: 1950165495779078360
+      08_cursed_soul_ptera_spritesheet_48x48_9: 8662049576057722402
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

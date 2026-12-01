@@ -1,0 +1,1276 @@
+fileFormatVersion: 2
+guid: e89246f9e06cfe942aa6fde84d070975
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6195162787248908649
+    second: 03_thunder_phoenix_spritesheet_48x48_0
+  - first:
+      213: -5709356891933601878
+    second: 03_thunder_phoenix_spritesheet_48x48_1
+  - first:
+      213: -4427225945760359215
+    second: 03_thunder_phoenix_spritesheet_48x48_2
+  - first:
+      213: -6474687102339530796
+    second: 03_thunder_phoenix_spritesheet_48x48_3
+  - first:
+      213: 2642952248970711277
+    second: 03_thunder_phoenix_spritesheet_48x48_4
+  - first:
+      213: -3056721277138866952
+    second: 03_thunder_phoenix_spritesheet_48x48_5
+  - first:
+      213: -8971659924588192804
+    second: 03_thunder_phoenix_spritesheet_48x48_6
+  - first:
+      213: 3924535810606406687
+    second: 03_thunder_phoenix_spritesheet_48x48_7
+  - first:
+      213: 1223205062159420727
+    second: 03_thunder_phoenix_spritesheet_48x48_8
+  - first:
+      213: 8054464106212225887
+    second: 03_thunder_phoenix_spritesheet_48x48_9
+  - first:
+      213: 6419311956199059105
+    second: 03_thunder_phoenix_spritesheet_48x48_10
+  - first:
+      213: -2366155805818880815
+    second: 03_thunder_phoenix_spritesheet_48x48_11
+  - first:
+      213: -6944327083206773416
+    second: 03_thunder_phoenix_spritesheet_48x48_12
+  - first:
+      213: 5737869575360723835
+    second: 03_thunder_phoenix_spritesheet_48x48_13
+  - first:
+      213: -4218219623582851514
+    second: 03_thunder_phoenix_spritesheet_48x48_14
+  - first:
+      213: 2184388684465621927
+    second: 03_thunder_phoenix_spritesheet_48x48_15
+  - first:
+      213: -1496598022951858824
+    second: 03_thunder_phoenix_spritesheet_48x48_16
+  - first:
+      213: 1561370374651573889
+    second: 03_thunder_phoenix_spritesheet_48x48_17
+  - first:
+      213: 3672938149937296672
+    second: 03_thunder_phoenix_spritesheet_48x48_18
+  - first:
+      213: 1923649643294917130
+    second: 03_thunder_phoenix_spritesheet_48x48_19
+  - first:
+      213: -5309169925011399419
+    second: 03_thunder_phoenix_spritesheet_48x48_20
+  - first:
+      213: 1712633569497090479
+    second: 03_thunder_phoenix_spritesheet_48x48_21
+  - first:
+      213: -7387837228710652143
+    second: 03_thunder_phoenix_spritesheet_48x48_22
+  - first:
+      213: -8867815035188108267
+    second: 03_thunder_phoenix_spritesheet_48x48_23
+  - first:
+      213: -1895236172340336472
+    second: 03_thunder_phoenix_spritesheet_48x48_24
+  - first:
+      213: 7411894275280843656
+    second: 03_thunder_phoenix_spritesheet_48x48_25
+  - first:
+      213: -6461909621306870598
+    second: 03_thunder_phoenix_spritesheet_48x48_26
+  - first:
+      213: 2043249611297488545
+    second: 03_thunder_phoenix_spritesheet_48x48_27
+  - first:
+      213: -6644464777850934240
+    second: 03_thunder_phoenix_spritesheet_48x48_28
+  - first:
+      213: 6913822059286417107
+    second: 03_thunder_phoenix_spritesheet_48x48_29
+  - first:
+      213: -4188106961430975673
+    second: 03_thunder_phoenix_spritesheet_48x48_30
+  - first:
+      213: -1781119545460233818
+    second: 03_thunder_phoenix_spritesheet_48x48_31
+  - first:
+      213: -6875722524564191934
+    second: 03_thunder_phoenix_spritesheet_48x48_32
+  - first:
+      213: -7993645744895985505
+    second: 03_thunder_phoenix_spritesheet_48x48_33
+  - first:
+      213: 1230906112642992706
+    second: 03_thunder_phoenix_spritesheet_48x48_34
+  - first:
+      213: -7088770319275633521
+    second: 03_thunder_phoenix_spritesheet_48x48_35
+  - first:
+      213: 2611666192430433799
+    second: 03_thunder_phoenix_spritesheet_48x48_36
+  - first:
+      213: -5309815972606700764
+    second: 03_thunder_phoenix_spritesheet_48x48_37
+  - first:
+      213: -4625159657311776785
+    second: 03_thunder_phoenix_spritesheet_48x48_38
+  - first:
+      213: -4791084529253622835
+    second: 03_thunder_phoenix_spritesheet_48x48_39
+  - first:
+      213: -5731728853008064064
+    second: 03_thunder_phoenix_spritesheet_48x48_40
+  - first:
+      213: 723261793733654109
+    second: 03_thunder_phoenix_spritesheet_48x48_41
+  - first:
+      213: -7534568624693732580
+    second: 03_thunder_phoenix_spritesheet_48x48_42
+  - first:
+      213: 1876513442012187499
+    second: 03_thunder_phoenix_spritesheet_48x48_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 351
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969a0bb4bb3a9f550800000000000000
+      internalID: 6195162787248908649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 352
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf8e50082a44c0b0800000000000000
+      internalID: -5709356891933601878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 353
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc9f8275755f82c0800000000000000
+      internalID: -4427225945760359215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 350
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfbf31826a4526a0800000000000000
+      internalID: -6474687102339530796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 347
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de018364117ada420800000000000000
+      internalID: 2642952248970711277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 351
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc62c291385495d0800000000000000
+      internalID: -3056721277138866952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 351
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb105d15d24e7380800000000000000
+      internalID: -8971659924588192804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 350
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c9e73d680c67630800000000000000
+      internalID: 3924535810606406687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 303
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dc871f582b9f010800000000000000
+      internalID: 1223205062159420727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 304
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53f9e22e6437cf60800000000000000
+      internalID: 8054464106212225887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 305
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aea9a3963af51950800000000000000
+      internalID: 6419311956199059105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 302
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dcffeeb4d9b92fd0800000000000000
+      internalID: -2366155805818880815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 299
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855f5597f4bc0af90800000000000000
+      internalID: -6944327083206773416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 303
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bb5ee6af101af40800000000000000
+      internalID: 5737869575360723835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 303
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e13c7f99fd575c0800000000000000
+      internalID: -4218219623582851514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 302
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abc4f46fe1805e10800000000000000
+      internalID: 2184388684465621927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 256
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d076607040b3be0800000000000000
+      internalID: -1496598022951858824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 257
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186fcef451a1ba510800000000000000
+      internalID: 1561370374651573889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 256
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0253efc89c5e8f230800000000000000
+      internalID: 3672938149937296672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 255
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0286ec982d22ba10800000000000000
+      internalID: 1923649643294917130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 208
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d1287151a0256b0800000000000000
+      internalID: -5309169925011399419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 209
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa98844582f74c710800000000000000
+      internalID: 1712633569497090479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 208
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1179b44de21297990800000000000000
+      internalID: -7387837228710652143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 207
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514aebd85313fe480800000000000000
+      internalID: -8867815035188108267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 163
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8ee2e1eb4c2b5e0800000000000000
+      internalID: -1895236172340336472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 164
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 883bddec2965cd660800000000000000
+      internalID: 7411894275280843656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 159
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab43353af6fa256a0800000000000000
+      internalID: -6461909621306870598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 156
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae77d422b41b5c10800000000000000
+      internalID: 2043249611297488545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 154
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ca9990d7e1ac3a0800000000000000
+      internalID: -6644464777850934240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 159
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dec60c2884d2ff50800000000000000
+      internalID: 6913822059286417107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 115
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74be09a78ead0e5c0800000000000000
+      internalID: -4188106961430975673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 116
+        width: 33
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9665ec5313847e0800000000000000
+      internalID: -1781119545460233818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 111
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24503350bc68490a0800000000000000
+      internalID: -6875722524564191934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 108
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9879231c8dd01190800000000000000
+      internalID: -7993645744895985505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 106
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a41fb769e051110800000000000000
+      internalID: 1230906112642992706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 111
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f845e39d3f0af9d90800000000000000
+      internalID: -7088770319275633521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 61
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70686b790908e3420800000000000000
+      internalID: 2611666192430433799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 57
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423151a618ebf46b0800000000000000
+      internalID: -5309815972606700764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 53
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefc67cfbc120dfb0800000000000000
+      internalID: -4625159657311776785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 6
+        width: 131
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbd7f04106a28db0800000000000000
+      internalID: -4791084529253622835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 13
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1e897e9fec470b0800000000000000
+      internalID: -5731728853008064064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 9
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d563b17f4ca890a00800000000000000
+      internalID: 723261793733654109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 5
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b935571c5df6790800000000000000
+      internalID: -7534568624693732580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_thunder_phoenix_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1
+        width: 53
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6bc1678807ba0a10800000000000000
+      internalID: 1876513442012187499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_thunder_phoenix_spritesheet_48x48_0: 6195162787248908649
+      03_thunder_phoenix_spritesheet_48x48_1: -5709356891933601878
+      03_thunder_phoenix_spritesheet_48x48_10: 6419311956199059105
+      03_thunder_phoenix_spritesheet_48x48_11: -2366155805818880815
+      03_thunder_phoenix_spritesheet_48x48_12: -6944327083206773416
+      03_thunder_phoenix_spritesheet_48x48_13: 5737869575360723835
+      03_thunder_phoenix_spritesheet_48x48_14: -4218219623582851514
+      03_thunder_phoenix_spritesheet_48x48_15: 2184388684465621927
+      03_thunder_phoenix_spritesheet_48x48_16: -1496598022951858824
+      03_thunder_phoenix_spritesheet_48x48_17: 1561370374651573889
+      03_thunder_phoenix_spritesheet_48x48_18: 3672938149937296672
+      03_thunder_phoenix_spritesheet_48x48_19: 1923649643294917130
+      03_thunder_phoenix_spritesheet_48x48_2: -4427225945760359215
+      03_thunder_phoenix_spritesheet_48x48_20: -5309169925011399419
+      03_thunder_phoenix_spritesheet_48x48_21: 1712633569497090479
+      03_thunder_phoenix_spritesheet_48x48_22: -7387837228710652143
+      03_thunder_phoenix_spritesheet_48x48_23: -8867815035188108267
+      03_thunder_phoenix_spritesheet_48x48_24: -1895236172340336472
+      03_thunder_phoenix_spritesheet_48x48_25: 7411894275280843656
+      03_thunder_phoenix_spritesheet_48x48_26: -6461909621306870598
+      03_thunder_phoenix_spritesheet_48x48_27: 2043249611297488545
+      03_thunder_phoenix_spritesheet_48x48_28: -6644464777850934240
+      03_thunder_phoenix_spritesheet_48x48_29: 6913822059286417107
+      03_thunder_phoenix_spritesheet_48x48_3: -6474687102339530796
+      03_thunder_phoenix_spritesheet_48x48_30: -4188106961430975673
+      03_thunder_phoenix_spritesheet_48x48_31: -1781119545460233818
+      03_thunder_phoenix_spritesheet_48x48_32: -6875722524564191934
+      03_thunder_phoenix_spritesheet_48x48_33: -7993645744895985505
+      03_thunder_phoenix_spritesheet_48x48_34: 1230906112642992706
+      03_thunder_phoenix_spritesheet_48x48_35: -7088770319275633521
+      03_thunder_phoenix_spritesheet_48x48_36: 2611666192430433799
+      03_thunder_phoenix_spritesheet_48x48_37: -5309815972606700764
+      03_thunder_phoenix_spritesheet_48x48_38: -4625159657311776785
+      03_thunder_phoenix_spritesheet_48x48_39: -4791084529253622835
+      03_thunder_phoenix_spritesheet_48x48_4: 2642952248970711277
+      03_thunder_phoenix_spritesheet_48x48_40: -5731728853008064064
+      03_thunder_phoenix_spritesheet_48x48_41: 723261793733654109
+      03_thunder_phoenix_spritesheet_48x48_42: -7534568624693732580
+      03_thunder_phoenix_spritesheet_48x48_43: 1876513442012187499
+      03_thunder_phoenix_spritesheet_48x48_5: -3056721277138866952
+      03_thunder_phoenix_spritesheet_48x48_6: -8971659924588192804
+      03_thunder_phoenix_spritesheet_48x48_7: 3924535810606406687
+      03_thunder_phoenix_spritesheet_48x48_8: 1223205062159420727
+      03_thunder_phoenix_spritesheet_48x48_9: 8054464106212225887
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1276 @@
+fileFormatVersion: 2
+guid: 088fd6f3935084e4e9c1018d736970ba
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 378691642618692930
+    second: 02_shadow_raven_spritesheet_48x48_0
+  - first:
+      213: 4193930252665610218
+    second: 02_shadow_raven_spritesheet_48x48_1
+  - first:
+      213: -81409349344922482
+    second: 02_shadow_raven_spritesheet_48x48_2
+  - first:
+      213: 3800875810268476916
+    second: 02_shadow_raven_spritesheet_48x48_3
+  - first:
+      213: 5576363040872401545
+    second: 02_shadow_raven_spritesheet_48x48_4
+  - first:
+      213: -4132624046992420297
+    second: 02_shadow_raven_spritesheet_48x48_5
+  - first:
+      213: 5903868020070792190
+    second: 02_shadow_raven_spritesheet_48x48_6
+  - first:
+      213: -556196195796174046
+    second: 02_shadow_raven_spritesheet_48x48_7
+  - first:
+      213: 59789813285550470
+    second: 02_shadow_raven_spritesheet_48x48_8
+  - first:
+      213: 8646667482274704003
+    second: 02_shadow_raven_spritesheet_48x48_9
+  - first:
+      213: -3714774478551937650
+    second: 02_shadow_raven_spritesheet_48x48_10
+  - first:
+      213: 3361912927641508317
+    second: 02_shadow_raven_spritesheet_48x48_11
+  - first:
+      213: -568595790923618751
+    second: 02_shadow_raven_spritesheet_48x48_12
+  - first:
+      213: -1012753166818707314
+    second: 02_shadow_raven_spritesheet_48x48_13
+  - first:
+      213: 6361198656709238287
+    second: 02_shadow_raven_spritesheet_48x48_14
+  - first:
+      213: 1946996643763507943
+    second: 02_shadow_raven_spritesheet_48x48_15
+  - first:
+      213: 471971144417850877
+    second: 02_shadow_raven_spritesheet_48x48_16
+  - first:
+      213: 750848667887275274
+    second: 02_shadow_raven_spritesheet_48x48_17
+  - first:
+      213: -8412925250298189924
+    second: 02_shadow_raven_spritesheet_48x48_18
+  - first:
+      213: -3507205447413506098
+    second: 02_shadow_raven_spritesheet_48x48_19
+  - first:
+      213: -7807620856841660627
+    second: 02_shadow_raven_spritesheet_48x48_20
+  - first:
+      213: -3052282278687977760
+    second: 02_shadow_raven_spritesheet_48x48_21
+  - first:
+      213: 3059425289044046390
+    second: 02_shadow_raven_spritesheet_48x48_22
+  - first:
+      213: -6887674505047162606
+    second: 02_shadow_raven_spritesheet_48x48_23
+  - first:
+      213: -4353700074279870200
+    second: 02_shadow_raven_spritesheet_48x48_24
+  - first:
+      213: 2858173418847183528
+    second: 02_shadow_raven_spritesheet_48x48_25
+  - first:
+      213: 860331529929584955
+    second: 02_shadow_raven_spritesheet_48x48_26
+  - first:
+      213: 514981220171306577
+    second: 02_shadow_raven_spritesheet_48x48_27
+  - first:
+      213: -31824693664062736
+    second: 02_shadow_raven_spritesheet_48x48_28
+  - first:
+      213: -5518094031788889673
+    second: 02_shadow_raven_spritesheet_48x48_29
+  - first:
+      213: 7982476972116834809
+    second: 02_shadow_raven_spritesheet_48x48_30
+  - first:
+      213: -3480964560725942152
+    second: 02_shadow_raven_spritesheet_48x48_31
+  - first:
+      213: -1911878946933420564
+    second: 02_shadow_raven_spritesheet_48x48_32
+  - first:
+      213: 8140741951092351705
+    second: 02_shadow_raven_spritesheet_48x48_33
+  - first:
+      213: 5620076201901476323
+    second: 02_shadow_raven_spritesheet_48x48_34
+  - first:
+      213: -8736532404053070679
+    second: 02_shadow_raven_spritesheet_48x48_35
+  - first:
+      213: 7718629611173495402
+    second: 02_shadow_raven_spritesheet_48x48_36
+  - first:
+      213: -36934357878335400
+    second: 02_shadow_raven_spritesheet_48x48_37
+  - first:
+      213: 3226713805694165670
+    second: 02_shadow_raven_spritesheet_48x48_38
+  - first:
+      213: 9008988013975996820
+    second: 02_shadow_raven_spritesheet_48x48_39
+  - first:
+      213: -8723359644600663342
+    second: 02_shadow_raven_spritesheet_48x48_40
+  - first:
+      213: -468582778700117211
+    second: 02_shadow_raven_spritesheet_48x48_41
+  - first:
+      213: -8628906465315205372
+    second: 02_shadow_raven_spritesheet_48x48_42
+  - first:
+      213: 3432015579261792213
+    second: 02_shadow_raven_spritesheet_48x48_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 351
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24542b5ea02614500800000000000000
+      internalID: 378691642618692930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 352
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefd5ea2855d33a30800000000000000
+      internalID: 4193930252665610218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 353
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8476eac0a6cedef0800000000000000
+      internalID: -81409349344922482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 350
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f57d6a596c6fb430800000000000000
+      internalID: 3800875810268476916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 347
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a01dd04a8336d40800000000000000
+      internalID: 5576363040872401545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 351
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73297c82358f5a6c0800000000000000
+      internalID: -4132624046992420297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 351
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbbb192fa0cee150800000000000000
+      internalID: 5903868020070792190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 350
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22b352cb18ef748f0800000000000000
+      internalID: -556196195796174046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 303
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6897216b48a64d000800000000000000
+      internalID: 59789813285550470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 304
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38aa7eb53422ff770800000000000000
+      internalID: 8646667482274704003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 305
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d89312b48727cc0800000000000000
+      internalID: -3714774478551937650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 302
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd99dd9def9e7ae20800000000000000
+      internalID: 3361912927641508317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 299
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14627350421fb18f0800000000000000
+      internalID: -568595790923618751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 303
+        width: 30
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e887e9e4c5af1f1f0800000000000000
+      internalID: -1012753166818707314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 303
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e98d6a974874850800000000000000
+      internalID: 6361198656709238287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 302
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e2d662c12f150b10800000000000000
+      internalID: 1946996643763507943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 256
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5b2475147cc8600800000000000000
+      internalID: 471971144417850877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 257
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0d0f71a2ec8b6a00800000000000000
+      internalID: 750848667887275274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 256
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97ef06fe094f3b80800000000000000
+      internalID: -8412925250298189924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 255
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf5a904a37e35fc0800000000000000
+      internalID: -3507205447413506098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 208
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27950f7232c5a390800000000000000
+      internalID: -7807620856841660627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 209
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee4590707d14a5d0800000000000000
+      internalID: -3052282278687977760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 208
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63231524713457a20800000000000000
+      internalID: 3059425289044046390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 207
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2114626b7801a60a0800000000000000
+      internalID: -6887674505047162606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 163
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801e4fd69dc8493c0800000000000000
+      internalID: -4353700074279870200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 164
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2a9d8c4954aa720800000000000000
+      internalID: 2858173418847183528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 159
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31758ed7f280fb00800000000000000
+      internalID: 860331529929584955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 156
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156de46f0b4952700800000000000000
+      internalID: 514981220171306577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 154
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f261171c9fee8ff0800000000000000
+      internalID: -31824693664062736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 159
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b92506d6bacb63b0800000000000000
+      internalID: -5518094031788889673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 115
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f972ce538477ce60800000000000000
+      internalID: 7982476972116834809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 116
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 870e43acc2121bfc0800000000000000
+      internalID: -3480964560725942152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 111
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ced4c723a34a775e0800000000000000
+      internalID: -1911878946933420564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 108
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d2eafa4ca9b9f070800000000000000
+      internalID: 8140741951092351705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 106
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9c6f877858efd40800000000000000
+      internalID: 5620076201901476323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 111
+        width: 30
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac2abf011a91c680800000000000000
+      internalID: -8736532404053070679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 61
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62cece7cb41e1b60800000000000000
+      internalID: 7718629611173495402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 57
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85897aea568cc7ff0800000000000000
+      internalID: -36934357878335400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 53
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2ef344c1797cc20800000000000000
+      internalID: 3226713805694165670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 6
+        width: 128
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4998ac6fdda560d70800000000000000
+      internalID: 9008988013975996820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 13
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2899f1f9660f680800000000000000
+      internalID: -8723359644600663342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 9
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52bc6b702724f79f0800000000000000
+      internalID: -468582778700117211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 5
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fc0d6a947ff3880800000000000000
+      internalID: -8628906465315205372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_raven_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1
+        width: 53
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df61895cf7f0af20800000000000000
+      internalID: 3432015579261792213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      02_shadow_raven_spritesheet_48x48_0: 378691642618692930
+      02_shadow_raven_spritesheet_48x48_1: 4193930252665610218
+      02_shadow_raven_spritesheet_48x48_10: -3714774478551937650
+      02_shadow_raven_spritesheet_48x48_11: 3361912927641508317
+      02_shadow_raven_spritesheet_48x48_12: -568595790923618751
+      02_shadow_raven_spritesheet_48x48_13: -1012753166818707314
+      02_shadow_raven_spritesheet_48x48_14: 6361198656709238287
+      02_shadow_raven_spritesheet_48x48_15: 1946996643763507943
+      02_shadow_raven_spritesheet_48x48_16: 471971144417850877
+      02_shadow_raven_spritesheet_48x48_17: 750848667887275274
+      02_shadow_raven_spritesheet_48x48_18: -8412925250298189924
+      02_shadow_raven_spritesheet_48x48_19: -3507205447413506098
+      02_shadow_raven_spritesheet_48x48_2: -81409349344922482
+      02_shadow_raven_spritesheet_48x48_20: -7807620856841660627
+      02_shadow_raven_spritesheet_48x48_21: -3052282278687977760
+      02_shadow_raven_spritesheet_48x48_22: 3059425289044046390
+      02_shadow_raven_spritesheet_48x48_23: -6887674505047162606
+      02_shadow_raven_spritesheet_48x48_24: -4353700074279870200
+      02_shadow_raven_spritesheet_48x48_25: 2858173418847183528
+      02_shadow_raven_spritesheet_48x48_26: 860331529929584955
+      02_shadow_raven_spritesheet_48x48_27: 514981220171306577
+      02_shadow_raven_spritesheet_48x48_28: -31824693664062736
+      02_shadow_raven_spritesheet_48x48_29: -5518094031788889673
+      02_shadow_raven_spritesheet_48x48_3: 3800875810268476916
+      02_shadow_raven_spritesheet_48x48_30: 7982476972116834809
+      02_shadow_raven_spritesheet_48x48_31: -3480964560725942152
+      02_shadow_raven_spritesheet_48x48_32: -1911878946933420564
+      02_shadow_raven_spritesheet_48x48_33: 8140741951092351705
+      02_shadow_raven_spritesheet_48x48_34: 5620076201901476323
+      02_shadow_raven_spritesheet_48x48_35: -8736532404053070679
+      02_shadow_raven_spritesheet_48x48_36: 7718629611173495402
+      02_shadow_raven_spritesheet_48x48_37: -36934357878335400
+      02_shadow_raven_spritesheet_48x48_38: 3226713805694165670
+      02_shadow_raven_spritesheet_48x48_39: 9008988013975996820
+      02_shadow_raven_spritesheet_48x48_4: 5576363040872401545
+      02_shadow_raven_spritesheet_48x48_40: -8723359644600663342
+      02_shadow_raven_spritesheet_48x48_41: -468582778700117211
+      02_shadow_raven_spritesheet_48x48_42: -8628906465315205372
+      02_shadow_raven_spritesheet_48x48_43: 3432015579261792213
+      02_shadow_raven_spritesheet_48x48_5: -4132624046992420297
+      02_shadow_raven_spritesheet_48x48_6: 5903868020070792190
+      02_shadow_raven_spritesheet_48x48_7: -556196195796174046
+      02_shadow_raven_spritesheet_48x48_8: 59789813285550470
+      02_shadow_raven_spritesheet_48x48_9: 8646667482274704003
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

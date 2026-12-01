@@ -1,0 +1,2134 @@
+fileFormatVersion: 2
+guid: 6539c0b76c68d81428f5933f9095e2a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3809585670840326952
+    second: 04_venom_shroom_spritesheet_128x128_0
+  - first:
+      213: 3474631724544901260
+    second: 04_venom_shroom_spritesheet_128x128_1
+  - first:
+      213: 6337074350565737455
+    second: 04_venom_shroom_spritesheet_128x128_2
+  - first:
+      213: -3916919381856778192
+    second: 04_venom_shroom_spritesheet_128x128_3
+  - first:
+      213: -118980416971374100
+    second: 04_venom_shroom_spritesheet_128x128_4
+  - first:
+      213: -5707345508054488292
+    second: 04_venom_shroom_spritesheet_128x128_5
+  - first:
+      213: -8230955362566080249
+    second: 04_venom_shroom_spritesheet_128x128_6
+  - first:
+      213: -5233708747132857600
+    second: 04_venom_shroom_spritesheet_128x128_7
+  - first:
+      213: 1500262035255831283
+    second: 04_venom_shroom_spritesheet_128x128_8
+  - first:
+      213: 4907969821651403702
+    second: 04_venom_shroom_spritesheet_128x128_9
+  - first:
+      213: 400175901723631820
+    second: 04_venom_shroom_spritesheet_128x128_10
+  - first:
+      213: -2360317407601924756
+    second: 04_venom_shroom_spritesheet_128x128_11
+  - first:
+      213: -1674568093423116160
+    second: 04_venom_shroom_spritesheet_128x128_12
+  - first:
+      213: -4315094107836639258
+    second: 04_venom_shroom_spritesheet_128x128_13
+  - first:
+      213: 5458183184051582442
+    second: 04_venom_shroom_spritesheet_128x128_14
+  - first:
+      213: 76719334159427649
+    second: 04_venom_shroom_spritesheet_128x128_15
+  - first:
+      213: -7140905506997077731
+    second: 04_venom_shroom_spritesheet_128x128_16
+  - first:
+      213: 1204383803898862042
+    second: 04_venom_shroom_spritesheet_128x128_17
+  - first:
+      213: -7201488885521950323
+    second: 04_venom_shroom_spritesheet_128x128_18
+  - first:
+      213: 6899668816130009913
+    second: 04_venom_shroom_spritesheet_128x128_19
+  - first:
+      213: 4657151681616252116
+    second: 04_venom_shroom_spritesheet_128x128_20
+  - first:
+      213: -1029567337114965086
+    second: 04_venom_shroom_spritesheet_128x128_21
+  - first:
+      213: 8225078585885879641
+    second: 04_venom_shroom_spritesheet_128x128_22
+  - first:
+      213: 7466818990319305647
+    second: 04_venom_shroom_spritesheet_128x128_23
+  - first:
+      213: 5461124603790553006
+    second: 04_venom_shroom_spritesheet_128x128_24
+  - first:
+      213: 2608066594554003622
+    second: 04_venom_shroom_spritesheet_128x128_25
+  - first:
+      213: -7188813597998493055
+    second: 04_venom_shroom_spritesheet_128x128_26
+  - first:
+      213: -8179047438952447195
+    second: 04_venom_shroom_spritesheet_128x128_27
+  - first:
+      213: -2201148619801128437
+    second: 04_venom_shroom_spritesheet_128x128_28
+  - first:
+      213: 4118616781767142087
+    second: 04_venom_shroom_spritesheet_128x128_29
+  - first:
+      213: 2797192988274817678
+    second: 04_venom_shroom_spritesheet_128x128_30
+  - first:
+      213: -71902003465355271
+    second: 04_venom_shroom_spritesheet_128x128_31
+  - first:
+      213: -6663630422618742779
+    second: 04_venom_shroom_spritesheet_128x128_32
+  - first:
+      213: 5012101548635757936
+    second: 04_venom_shroom_spritesheet_128x128_33
+  - first:
+      213: 1323203773104443545
+    second: 04_venom_shroom_spritesheet_128x128_34
+  - first:
+      213: 3275295163599852696
+    second: 04_venom_shroom_spritesheet_128x128_35
+  - first:
+      213: 3885176591511750311
+    second: 04_venom_shroom_spritesheet_128x128_36
+  - first:
+      213: -2194880447371106286
+    second: 04_venom_shroom_spritesheet_128x128_37
+  - first:
+      213: -1946480282421436723
+    second: 04_venom_shroom_spritesheet_128x128_38
+  - first:
+      213: -858311077176194163
+    second: 04_venom_shroom_spritesheet_128x128_39
+  - first:
+      213: 3767431426380535839
+    second: 04_venom_shroom_spritesheet_128x128_40
+  - first:
+      213: 735740726898902894
+    second: 04_venom_shroom_spritesheet_128x128_41
+  - first:
+      213: -1250268726037491853
+    second: 04_venom_shroom_spritesheet_128x128_42
+  - first:
+      213: -1107678734909180964
+    second: 04_venom_shroom_spritesheet_128x128_43
+  - first:
+      213: -1392925930889067114
+    second: 04_venom_shroom_spritesheet_128x128_44
+  - first:
+      213: -6149175480633837053
+    second: 04_venom_shroom_spritesheet_128x128_45
+  - first:
+      213: -1886669859005280685
+    second: 04_venom_shroom_spritesheet_128x128_46
+  - first:
+      213: -8121412032541158625
+    second: 04_venom_shroom_spritesheet_128x128_47
+  - first:
+      213: 4030571019685066154
+    second: 04_venom_shroom_spritesheet_128x128_48
+  - first:
+      213: -3430381106307438947
+    second: 04_venom_shroom_spritesheet_128x128_49
+  - first:
+      213: -6516217673522437248
+    second: 04_venom_shroom_spritesheet_128x128_50
+  - first:
+      213: -3188732251542551916
+    second: 04_venom_shroom_spritesheet_128x128_51
+  - first:
+      213: -5174059428927792116
+    second: 04_venom_shroom_spritesheet_128x128_52
+  - first:
+      213: 2000454480787253735
+    second: 04_venom_shroom_spritesheet_128x128_53
+  - first:
+      213: 7806966652110785008
+    second: 04_venom_shroom_spritesheet_128x128_54
+  - first:
+      213: -7445502938231528268
+    second: 04_venom_shroom_spritesheet_128x128_55
+  - first:
+      213: -8619412317043202719
+    second: 04_venom_shroom_spritesheet_128x128_56
+  - first:
+      213: 271297247746027154
+    second: 04_venom_shroom_spritesheet_128x128_57
+  - first:
+      213: 4228672398943916233
+    second: 04_venom_shroom_spritesheet_128x128_58
+  - first:
+      213: 5096717096234349565
+    second: 04_venom_shroom_spritesheet_128x128_59
+  - first:
+      213: -3168011316061635245
+    second: 04_venom_shroom_spritesheet_128x128_60
+  - first:
+      213: -810894729972804199
+    second: 04_venom_shroom_spritesheet_128x128_61
+  - first:
+      213: -7376239948274457710
+    second: 04_venom_shroom_spritesheet_128x128_62
+  - first:
+      213: -8080862095515004647
+    second: 04_venom_shroom_spritesheet_128x128_63
+  - first:
+      213: -6978619708819148307
+    second: 04_venom_shroom_spritesheet_128x128_64
+  - first:
+      213: -7737309031184187594
+    second: 04_venom_shroom_spritesheet_128x128_65
+  - first:
+      213: 7476915759260450142
+    second: 04_venom_shroom_spritesheet_128x128_66
+  - first:
+      213: 7918682729320444415
+    second: 04_venom_shroom_spritesheet_128x128_67
+  - first:
+      213: -3493010230844891726
+    second: 04_venom_shroom_spritesheet_128x128_68
+  - first:
+      213: -3308595396208021094
+    second: 04_venom_shroom_spritesheet_128x128_69
+  - first:
+      213: -7123085021361113782
+    second: 04_venom_shroom_spritesheet_128x128_70
+  - first:
+      213: -2331835001251459576
+    second: 04_venom_shroom_spritesheet_128x128_71
+  - first:
+      213: 5032814880637736329
+    second: 04_venom_shroom_spritesheet_128x128_72
+  - first:
+      213: -3511989572907328828
+    second: 04_venom_shroom_spritesheet_128x128_73
+  - first:
+      213: -7509749437705543081
+    second: 04_venom_shroom_spritesheet_128x128_74
+  - first:
+      213: 2523998888359215005
+    second: 04_venom_shroom_spritesheet_128x128_75
+  - first:
+      213: 9211342038131041407
+    second: 04_venom_shroom_spritesheet_128x128_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 779
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4e4243402a12bc0800000000000000
+      internalID: -3809585670840326952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 779
+        width: 70
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c804dc2e42f583030800000000000000
+      internalID: 3474631724544901260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 779
+        width: 70
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3c5bceb8fc1f750800000000000000
+      internalID: 6337074350565737455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 779
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038859e239e44a9c0800000000000000
+      internalID: -3916919381856778192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 651
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1813fe0fb495ef0800000000000000
+      internalID: -118980416971374100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 651
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1badfdcf7f6bc0b0800000000000000
+      internalID: -5707345508054488292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 651
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709f62c05b5c5cd80800000000000000
+      internalID: -8230955362566080249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 651
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0039a45bf912e57b0800000000000000
+      internalID: -5233708747132857600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 651
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faad615f5002d410800000000000000
+      internalID: 1500262035255831283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 651
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b38edb9c8c9c1440800000000000000
+      internalID: 4907969821651403702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 523
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0a8e5ccd5bd8500800000000000000
+      internalID: 400175901723631820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 523
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6567b2c2d77e3fd0800000000000000
+      internalID: -2360317407601924756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 523
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080ef47f03db2c8e0800000000000000
+      internalID: -1674568093423116160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 523
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7140275c4bd14c0800000000000000
+      internalID: -4315094107836639258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 523
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5b76cefac5fbb40800000000000000
+      internalID: 5458183184051582442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 523
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1482af3f3df801100800000000000000
+      internalID: 76719334159427649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 395
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19fec8864866ec90800000000000000
+      internalID: -7140905506997077731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 395
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad910a440b4d6b010800000000000000
+      internalID: 1204383803898862042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 395
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d895a84830c2f0c90800000000000000
+      internalID: -7201488885521950323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 395
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93be4457b3c80cf50800000000000000
+      internalID: 6899668816130009913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 395
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc89df97c681a040800000000000000
+      internalID: 4657151681616252116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abeae636fd36b1f0800000000000000
+      internalID: -1029567337114965086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d66614569552270800000000000000
+      internalID: 8225078585885879641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 347
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa38f109f487f9760800000000000000
+      internalID: 7466818990319305647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafe41394efc9cb40800000000000000
+      internalID: 5461124603790553006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a044f6efb6b13420800000000000000
+      internalID: 2608066594554003622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1825dcede143c3c90800000000000000
+      internalID: -7188813597998493055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523cb2050bf2e7e80800000000000000
+      internalID: -8179047438952447195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0299e21ef2f371e0800000000000000
+      internalID: -2201148619801128437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca61334424482930800000000000000
+      internalID: 4118616781767142087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a7552e330a1d620800000000000000
+      internalID: 2797192988274817678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fffec0428d800ff0800000000000000
+      internalID: -71902003465355271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500e251af670683a0800000000000000
+      internalID: -6663630422618742779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d9e90adcf8e8540800000000000000
+      internalID: 5012101548635757936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 267
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990d85d22d6fc5210800000000000000
+      internalID: 1323203773104443545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 267
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8949ce8199f247d20800000000000000
+      internalID: 3275295163599852696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a688b2868beae530800000000000000
+      internalID: 3885176591511750311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 267
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218aef1bcd73a81e0800000000000000
+      internalID: -2194880447371106286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 283
+        width: 90
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dced7fbfe76bcf4e0800000000000000
+      internalID: -1946480282421436723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 283
+        width: 98
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b41227f9aa614f0800000000000000
+      internalID: -858311077176194163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f181e0debea984430800000000000000
+      internalID: 3767431426380535839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67c8910b40e53a00800000000000000
+      internalID: 735740726898902894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f41c6c73726aee0800000000000000
+      internalID: -1250268726037491853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3fb703f0cb0a0f0800000000000000
+      internalID: -1107678734909180964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6954de2fe355bace0800000000000000
+      internalID: -1392925930889067114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a3747ea7db9aaa0800000000000000
+      internalID: -6149175480633837053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ecd8d52c331d5e0800000000000000
+      internalID: -1886669859005280685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 267
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f131dc519c2fa4f80800000000000000
+      internalID: -8121412032541158625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5ff4eccf67fe730800000000000000
+      internalID: 4030571019685066154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96655a0f86d460d0800000000000000
+      internalID: -3430381106307438947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083a292ec8eb195a0800000000000000
+      internalID: -6516217673522437248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49289fe69e85fb3d0800000000000000
+      internalID: -3188732251542551916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c9ffbdc5c0238b0800000000000000
+      internalID: -5174059428927792116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9a9ac50ca03cb10800000000000000
+      internalID: 2000454480787253735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f942689ecae75c60800000000000000
+      internalID: 7806966652110785008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b4259096824ca890800000000000000
+      internalID: -7445502938231528268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165630e4a22b16880800000000000000
+      internalID: -8619412317043202719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e6170d867d3c300800000000000000
+      internalID: 271297247746027154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c01d8274234faa30800000000000000
+      internalID: 4228672398943916233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df375b9023d2bb640800000000000000
+      internalID: 5096717096234349565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d7abd2e76f804d0800000000000000
+      internalID: -3168011316061635245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9951cb51a8f1fb4f0800000000000000
+      internalID: -810894729972804199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2932e0919d452a990800000000000000
+      internalID: -7376239948274457710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 267
+        width: 62
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911d8e50db20bdf80800000000000000
+      internalID: -8080862095515004647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 267
+        width: 62
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de17b416956f62f90800000000000000
+      internalID: -6978619708819148307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 139
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f38de1e6e8f9490800000000000000
+      internalID: -7737309031184187594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 139
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d3d36c44753c760800000000000000
+      internalID: 7476915759260450142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 139
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff17a22ccffc4ed60800000000000000
+      internalID: 7918682729320444415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 11
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bd5fa9a3b5568fc0800000000000000
+      internalID: -3493010230844891726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 11
+        width: 78
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91378f44028512d0800000000000000
+      internalID: -3308595396208021094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 3
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a457ddca9e7b52d90800000000000000
+      internalID: -7123085021361113782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 0
+        width: 94
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e8593cb68a3afd0800000000000000
+      internalID: -2331835001251459576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98556bc087628d540800000000000000
+      internalID: 5032814880637736329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca9bfb3718e24fc0800000000000000
+      internalID: -3511989572907328828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 11
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7522f5dbca208c790800000000000000
+      internalID: -7509749437705543081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fb122cd9b070320800000000000000
+      internalID: 2523998888359215005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_venom_shroom_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f746c67a7c245df70800000000000000
+      internalID: 9211342038131041407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_venom_shroom_spritesheet_128x128_0: -3809585670840326952
+      04_venom_shroom_spritesheet_128x128_1: 3474631724544901260
+      04_venom_shroom_spritesheet_128x128_10: 400175901723631820
+      04_venom_shroom_spritesheet_128x128_11: -2360317407601924756
+      04_venom_shroom_spritesheet_128x128_12: -1674568093423116160
+      04_venom_shroom_spritesheet_128x128_13: -4315094107836639258
+      04_venom_shroom_spritesheet_128x128_14: 5458183184051582442
+      04_venom_shroom_spritesheet_128x128_15: 76719334159427649
+      04_venom_shroom_spritesheet_128x128_16: -7140905506997077731
+      04_venom_shroom_spritesheet_128x128_17: 1204383803898862042
+      04_venom_shroom_spritesheet_128x128_18: -7201488885521950323
+      04_venom_shroom_spritesheet_128x128_19: 6899668816130009913
+      04_venom_shroom_spritesheet_128x128_2: 6337074350565737455
+      04_venom_shroom_spritesheet_128x128_20: 4657151681616252116
+      04_venom_shroom_spritesheet_128x128_21: -1029567337114965086
+      04_venom_shroom_spritesheet_128x128_22: 8225078585885879641
+      04_venom_shroom_spritesheet_128x128_23: 7466818990319305647
+      04_venom_shroom_spritesheet_128x128_24: 5461124603790553006
+      04_venom_shroom_spritesheet_128x128_25: 2608066594554003622
+      04_venom_shroom_spritesheet_128x128_26: -7188813597998493055
+      04_venom_shroom_spritesheet_128x128_27: -8179047438952447195
+      04_venom_shroom_spritesheet_128x128_28: -2201148619801128437
+      04_venom_shroom_spritesheet_128x128_29: 4118616781767142087
+      04_venom_shroom_spritesheet_128x128_3: -3916919381856778192
+      04_venom_shroom_spritesheet_128x128_30: 2797192988274817678
+      04_venom_shroom_spritesheet_128x128_31: -71902003465355271
+      04_venom_shroom_spritesheet_128x128_32: -6663630422618742779
+      04_venom_shroom_spritesheet_128x128_33: 5012101548635757936
+      04_venom_shroom_spritesheet_128x128_34: 1323203773104443545
+      04_venom_shroom_spritesheet_128x128_35: 3275295163599852696
+      04_venom_shroom_spritesheet_128x128_36: 3885176591511750311
+      04_venom_shroom_spritesheet_128x128_37: -2194880447371106286
+      04_venom_shroom_spritesheet_128x128_38: -1946480282421436723
+      04_venom_shroom_spritesheet_128x128_39: -858311077176194163
+      04_venom_shroom_spritesheet_128x128_4: -118980416971374100
+      04_venom_shroom_spritesheet_128x128_40: 3767431426380535839
+      04_venom_shroom_spritesheet_128x128_41: 735740726898902894
+      04_venom_shroom_spritesheet_128x128_42: -1250268726037491853
+      04_venom_shroom_spritesheet_128x128_43: -1107678734909180964
+      04_venom_shroom_spritesheet_128x128_44: -1392925930889067114
+      04_venom_shroom_spritesheet_128x128_45: -6149175480633837053
+      04_venom_shroom_spritesheet_128x128_46: -1886669859005280685
+      04_venom_shroom_spritesheet_128x128_47: -8121412032541158625
+      04_venom_shroom_spritesheet_128x128_48: 4030571019685066154
+      04_venom_shroom_spritesheet_128x128_49: -3430381106307438947
+      04_venom_shroom_spritesheet_128x128_5: -5707345508054488292
+      04_venom_shroom_spritesheet_128x128_50: -6516217673522437248
+      04_venom_shroom_spritesheet_128x128_51: -3188732251542551916
+      04_venom_shroom_spritesheet_128x128_52: -5174059428927792116
+      04_venom_shroom_spritesheet_128x128_53: 2000454480787253735
+      04_venom_shroom_spritesheet_128x128_54: 7806966652110785008
+      04_venom_shroom_spritesheet_128x128_55: -7445502938231528268
+      04_venom_shroom_spritesheet_128x128_56: -8619412317043202719
+      04_venom_shroom_spritesheet_128x128_57: 271297247746027154
+      04_venom_shroom_spritesheet_128x128_58: 4228672398943916233
+      04_venom_shroom_spritesheet_128x128_59: 5096717096234349565
+      04_venom_shroom_spritesheet_128x128_6: -8230955362566080249
+      04_venom_shroom_spritesheet_128x128_60: -3168011316061635245
+      04_venom_shroom_spritesheet_128x128_61: -810894729972804199
+      04_venom_shroom_spritesheet_128x128_62: -7376239948274457710
+      04_venom_shroom_spritesheet_128x128_63: -8080862095515004647
+      04_venom_shroom_spritesheet_128x128_64: -6978619708819148307
+      04_venom_shroom_spritesheet_128x128_65: -7737309031184187594
+      04_venom_shroom_spritesheet_128x128_66: 7476915759260450142
+      04_venom_shroom_spritesheet_128x128_67: 7918682729320444415
+      04_venom_shroom_spritesheet_128x128_68: -3493010230844891726
+      04_venom_shroom_spritesheet_128x128_69: -3308595396208021094
+      04_venom_shroom_spritesheet_128x128_7: -5233708747132857600
+      04_venom_shroom_spritesheet_128x128_70: -7123085021361113782
+      04_venom_shroom_spritesheet_128x128_71: -2331835001251459576
+      04_venom_shroom_spritesheet_128x128_72: 5032814880637736329
+      04_venom_shroom_spritesheet_128x128_73: -3511989572907328828
+      04_venom_shroom_spritesheet_128x128_74: -7509749437705543081
+      04_venom_shroom_spritesheet_128x128_75: 2523998888359215005
+      04_venom_shroom_spritesheet_128x128_76: 9211342038131041407
+      04_venom_shroom_spritesheet_128x128_8: 1500262035255831283
+      04_venom_shroom_spritesheet_128x128_9: 4907969821651403702
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

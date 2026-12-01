@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: 046d6f2ac9dbab542a92c15e373f3339
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7798984996910766374
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_0
+  - first:
+      213: -6776055189598578531
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_1
+  - first:
+      213: -8806978848331885463
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_2
+  - first:
+      213: -2226396495735738727
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_3
+  - first:
+      213: -7133494220667409383
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_4
+  - first:
+      213: -6938130913447023493
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_5
+  - first:
+      213: -4123301434501691129
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_6
+  - first:
+      213: -310818865437253377
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_7
+  - first:
+      213: -1291371825250781700
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_8
+  - first:
+      213: 6529320168692929917
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_9
+  - first:
+      213: 4258145848696894814
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_10
+  - first:
+      213: -564104361538209431
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_11
+  - first:
+      213: 234693728122373929
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_12
+  - first:
+      213: 1716343699986156628
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_13
+  - first:
+      213: -2907404707451997287
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_14
+  - first:
+      213: 7880309946501394824
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_15
+  - first:
+      213: -532146254982599622
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_16
+  - first:
+      213: -8344690567907256561
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_17
+  - first:
+      213: -395039570424121083
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_18
+  - first:
+      213: -3837688079926093029
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_19
+  - first:
+      213: 346902293362619238
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_20
+  - first:
+      213: -5975577676888443541
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_21
+  - first:
+      213: 6927773279289072606
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_22
+  - first:
+      213: 3325104539338917819
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_23
+  - first:
+      213: 7598283928924291671
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_24
+  - first:
+      213: 5075835860277719728
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_25
+  - first:
+      213: -4631541909658611034
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_26
+  - first:
+      213: -3218562193161465047
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_27
+  - first:
+      213: 4620837767371128760
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_28
+  - first:
+      213: 5879326271000812807
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_29
+  - first:
+      213: 4599077059389800699
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_30
+  - first:
+      213: -6391294532086264560
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_31
+  - first:
+      213: 3179472161330978987
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_32
+  - first:
+      213: -3380771755383902037
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_33
+  - first:
+      213: 8749360995405816690
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_34
+  - first:
+      213: 1527961883919284138
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_35
+  - first:
+      213: -657930208959680628
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_36
+  - first:
+      213: -386680354501427646
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_37
+  - first:
+      213: -8300774380151429638
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_38
+  - first:
+      213: -8937317354261220464
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_39
+  - first:
+      213: -8454225971662451708
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_40
+  - first:
+      213: 814511705976843642
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_41
+  - first:
+      213: 5464997907722589262
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_42
+  - first:
+      213: -4651734295760305435
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_43
+  - first:
+      213: 6907557907861532189
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_44
+  - first:
+      213: 2123131490378104311
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_45
+  - first:
+      213: -9201167755974972380
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_46
+  - first:
+      213: -6360649295766857922
+    second: 06_magma_quetzalcoatlus_spritesheet_128x128_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 938
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629977da88f8b3c60800000000000000
+      internalID: 7798984996910766374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 940
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98d885c4bd96f1a0800000000000000
+      internalID: -6776055189598578531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 943
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9649cc8166357c580800000000000000
+      internalID: -8806978848331885463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 935
+        width: 82
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e2f7ede204a11e0800000000000000
+      internalID: -2226396495735738727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 927
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c21d91dccb00d90800000000000000
+      internalID: -7133494220667409383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 938
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c65daa1bec6bf90800000000000000
+      internalID: -6938130913447023493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 938
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7090ba6013717c6c0800000000000000
+      internalID: -4123301434501691129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 935
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff06f1083efbfabf0800000000000000
+      internalID: -310818865437253377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 810
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5bafaba20241ee0800000000000000
+      internalID: -1291371825250781700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 812
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d755cbf791ecc9a50800000000000000
+      internalID: 6529320168692929917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 815
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55f169b619f71b30800000000000000
+      internalID: 4258145848696894814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 807
+        width: 82
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969344a6216eb28f0800000000000000
+      internalID: -564104361538209431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 799
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9270fb7c3bcc14300800000000000000
+      internalID: 234693728122373929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 810
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c8726608da1d710800000000000000
+      internalID: 1716343699986156628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 810
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993760a92d2d6a7d0800000000000000
+      internalID: -2907404707451997287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 807
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8817139052c7c5d60800000000000000
+      internalID: 7880309946501394824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 684
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c253feccf6d98f0800000000000000
+      internalID: -532146254982599622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 687
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f07d55bf324b13c80800000000000000
+      internalID: -8344690567907256561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 684
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509b5ac8a99848af0800000000000000
+      internalID: -395039570424121083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 682
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b1145360bcdbac0800000000000000
+      internalID: -3837688079926093029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 556
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663b5af3cc170d400800000000000000
+      internalID: 346902293362619238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 559
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b657f4943cb721da0800000000000000
+      internalID: -5975577676888443541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 556
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbd774b715642060800000000000000
+      internalID: 6927773279289072606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 554
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7c55c16f4252e20800000000000000
+      internalID: 3325104539338917819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 436
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7528716d9f6827960800000000000000
+      internalID: 7598283928924291671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 439
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2fa0e62ddf07640800000000000000
+      internalID: 5075835860277719728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 426
+        width: 87
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2d6701c2579bfb0800000000000000
+      internalID: -4631541909658611034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 418
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923db1decbe5553d0800000000000000
+      internalID: -3218562193161465047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 412
+        width: 74
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf7dd89773802040800000000000000
+      internalID: 4620837767371128760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 426
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d10ade710979150800000000000000
+      internalID: 5879326271000812807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 308
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0c393f73433df30800000000000000
+      internalID: 4599077059389800699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 311
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d0a105c7f8d47a0800000000000000
+      internalID: -6391294532086264560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 298
+        width: 87
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0606dc511cf1c20800000000000000
+      internalID: 3179472161330978987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 290
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba03ba520061511d0800000000000000
+      internalID: -3380771755383902037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 284
+        width: 77
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27362de1879fb6970800000000000000
+      internalID: 8749360995405816690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 298
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa77859ec39643510800000000000000
+      internalID: 1527961883919284138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 164
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fa5f7f5ff8ed6f0800000000000000
+      internalID: -657930208959680628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 154
+        width: 82
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ef15c244c32aaf0800000000000000
+      internalID: -386680354501427646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 143
+        width: 82
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5296e3ea9bdcc80800000000000000
+      internalID: -8300774380151429638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 132
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093735ed73548f380800000000000000
+      internalID: -8937317354261220464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 151
+        width: 53
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c8d2c654e8caa80800000000000000
+      internalID: -8454225971662451708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 146
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7da524c41abd4b00800000000000000
+      internalID: 814511705976843642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 36
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44de0c64a297db40800000000000000
+      internalID: 5464997907722589262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 26
+        width: 82
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e284bfcd48b17fb0800000000000000
+      internalID: -4651734295760305435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 15
+        width: 82
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ee683c1539cdf50800000000000000
+      internalID: 6907557907861532189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 4
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdbe6777d0e67d10800000000000000
+      internalID: 2123131490378104311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 23
+        width: 53
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c65520da2ee4080800000000000000
+      internalID: -9201167755974972380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_magma_quetzalcoatlus_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 18
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e375af86a2f6ab7a0800000000000000
+      internalID: -6360649295766857922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      06_magma_quetzalcoatlus_spritesheet_128x128_0: 7798984996910766374
+      06_magma_quetzalcoatlus_spritesheet_128x128_1: -6776055189598578531
+      06_magma_quetzalcoatlus_spritesheet_128x128_10: 4258145848696894814
+      06_magma_quetzalcoatlus_spritesheet_128x128_11: -564104361538209431
+      06_magma_quetzalcoatlus_spritesheet_128x128_12: 234693728122373929
+      06_magma_quetzalcoatlus_spritesheet_128x128_13: 1716343699986156628
+      06_magma_quetzalcoatlus_spritesheet_128x128_14: -2907404707451997287
+      06_magma_quetzalcoatlus_spritesheet_128x128_15: 7880309946501394824
+      06_magma_quetzalcoatlus_spritesheet_128x128_16: -532146254982599622
+      06_magma_quetzalcoatlus_spritesheet_128x128_17: -8344690567907256561
+      06_magma_quetzalcoatlus_spritesheet_128x128_18: -395039570424121083
+      06_magma_quetzalcoatlus_spritesheet_128x128_19: -3837688079926093029
+      06_magma_quetzalcoatlus_spritesheet_128x128_2: -8806978848331885463
+      06_magma_quetzalcoatlus_spritesheet_128x128_20: 346902293362619238
+      06_magma_quetzalcoatlus_spritesheet_128x128_21: -5975577676888443541
+      06_magma_quetzalcoatlus_spritesheet_128x128_22: 6927773279289072606
+      06_magma_quetzalcoatlus_spritesheet_128x128_23: 3325104539338917819
+      06_magma_quetzalcoatlus_spritesheet_128x128_24: 7598283928924291671
+      06_magma_quetzalcoatlus_spritesheet_128x128_25: 5075835860277719728
+      06_magma_quetzalcoatlus_spritesheet_128x128_26: -4631541909658611034
+      06_magma_quetzalcoatlus_spritesheet_128x128_27: -3218562193161465047
+      06_magma_quetzalcoatlus_spritesheet_128x128_28: 4620837767371128760
+      06_magma_quetzalcoatlus_spritesheet_128x128_29: 5879326271000812807
+      06_magma_quetzalcoatlus_spritesheet_128x128_3: -2226396495735738727
+      06_magma_quetzalcoatlus_spritesheet_128x128_30: 4599077059389800699
+      06_magma_quetzalcoatlus_spritesheet_128x128_31: -6391294532086264560
+      06_magma_quetzalcoatlus_spritesheet_128x128_32: 3179472161330978987
+      06_magma_quetzalcoatlus_spritesheet_128x128_33: -3380771755383902037
+      06_magma_quetzalcoatlus_spritesheet_128x128_34: 8749360995405816690
+      06_magma_quetzalcoatlus_spritesheet_128x128_35: 1527961883919284138
+      06_magma_quetzalcoatlus_spritesheet_128x128_36: -657930208959680628
+      06_magma_quetzalcoatlus_spritesheet_128x128_37: -386680354501427646
+      06_magma_quetzalcoatlus_spritesheet_128x128_38: -8300774380151429638
+      06_magma_quetzalcoatlus_spritesheet_128x128_39: -8937317354261220464
+      06_magma_quetzalcoatlus_spritesheet_128x128_4: -7133494220667409383
+      06_magma_quetzalcoatlus_spritesheet_128x128_40: -8454225971662451708
+      06_magma_quetzalcoatlus_spritesheet_128x128_41: 814511705976843642
+      06_magma_quetzalcoatlus_spritesheet_128x128_42: 5464997907722589262
+      06_magma_quetzalcoatlus_spritesheet_128x128_43: -4651734295760305435
+      06_magma_quetzalcoatlus_spritesheet_128x128_44: 6907557907861532189
+      06_magma_quetzalcoatlus_spritesheet_128x128_45: 2123131490378104311
+      06_magma_quetzalcoatlus_spritesheet_128x128_46: -9201167755974972380
+      06_magma_quetzalcoatlus_spritesheet_128x128_47: -6360649295766857922
+      06_magma_quetzalcoatlus_spritesheet_128x128_5: -6938130913447023493
+      06_magma_quetzalcoatlus_spritesheet_128x128_6: -4123301434501691129
+      06_magma_quetzalcoatlus_spritesheet_128x128_7: -310818865437253377
+      06_magma_quetzalcoatlus_spritesheet_128x128_8: -1291371825250781700
+      06_magma_quetzalcoatlus_spritesheet_128x128_9: 6529320168692929917
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

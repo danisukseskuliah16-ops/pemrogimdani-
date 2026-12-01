@@ -1,0 +1,2992 @@
+fileFormatVersion: 2
+guid: 3878be73ca6d9e34299dc61f3ba88baa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3173880122505786328
+    second: 07_skeletal_minotaur_spritesheet_48x48_0
+  - first:
+      213: 7802398279236271296
+    second: 07_skeletal_minotaur_spritesheet_48x48_1
+  - first:
+      213: -851740240357243004
+    second: 07_skeletal_minotaur_spritesheet_48x48_2
+  - first:
+      213: 3342418774473394149
+    second: 07_skeletal_minotaur_spritesheet_48x48_3
+  - first:
+      213: -7815543676214084485
+    second: 07_skeletal_minotaur_spritesheet_48x48_4
+  - first:
+      213: 7399656915092895609
+    second: 07_skeletal_minotaur_spritesheet_48x48_5
+  - first:
+      213: -6949203491578394622
+    second: 07_skeletal_minotaur_spritesheet_48x48_6
+  - first:
+      213: -8448957620289012479
+    second: 07_skeletal_minotaur_spritesheet_48x48_7
+  - first:
+      213: -2359423732504549458
+    second: 07_skeletal_minotaur_spritesheet_48x48_8
+  - first:
+      213: 7124388209869652210
+    second: 07_skeletal_minotaur_spritesheet_48x48_9
+  - first:
+      213: 7245565698857479317
+    second: 07_skeletal_minotaur_spritesheet_48x48_10
+  - first:
+      213: 1240571148288190872
+    second: 07_skeletal_minotaur_spritesheet_48x48_11
+  - first:
+      213: 3870490247989899182
+    second: 07_skeletal_minotaur_spritesheet_48x48_12
+  - first:
+      213: -2107796961314838299
+    second: 07_skeletal_minotaur_spritesheet_48x48_13
+  - first:
+      213: 7218572827939466895
+    second: 07_skeletal_minotaur_spritesheet_48x48_14
+  - first:
+      213: 7667492063570631058
+    second: 07_skeletal_minotaur_spritesheet_48x48_15
+  - first:
+      213: 3052350931805295853
+    second: 07_skeletal_minotaur_spritesheet_48x48_16
+  - first:
+      213: 5462491346382201606
+    second: 07_skeletal_minotaur_spritesheet_48x48_17
+  - first:
+      213: 9212631359037231249
+    second: 07_skeletal_minotaur_spritesheet_48x48_18
+  - first:
+      213: 480261147776239276
+    second: 07_skeletal_minotaur_spritesheet_48x48_19
+  - first:
+      213: 6348172629664016645
+    second: 07_skeletal_minotaur_spritesheet_48x48_20
+  - first:
+      213: -737954505764915549
+    second: 07_skeletal_minotaur_spritesheet_48x48_21
+  - first:
+      213: -5670276946174258356
+    second: 07_skeletal_minotaur_spritesheet_48x48_22
+  - first:
+      213: -5719089538847754556
+    second: 07_skeletal_minotaur_spritesheet_48x48_23
+  - first:
+      213: -8475333696853207075
+    second: 07_skeletal_minotaur_spritesheet_48x48_24
+  - first:
+      213: -4313199948929897293
+    second: 07_skeletal_minotaur_spritesheet_48x48_25
+  - first:
+      213: -7876340768440488479
+    second: 07_skeletal_minotaur_spritesheet_48x48_26
+  - first:
+      213: -2314916252167365812
+    second: 07_skeletal_minotaur_spritesheet_48x48_27
+  - first:
+      213: 2738391287274037778
+    second: 07_skeletal_minotaur_spritesheet_48x48_28
+  - first:
+      213: 381005472689155423
+    second: 07_skeletal_minotaur_spritesheet_48x48_29
+  - first:
+      213: 2697163169651148202
+    second: 07_skeletal_minotaur_spritesheet_48x48_30
+  - first:
+      213: 1076144794121585279
+    second: 07_skeletal_minotaur_spritesheet_48x48_31
+  - first:
+      213: -7355397985285236588
+    second: 07_skeletal_minotaur_spritesheet_48x48_32
+  - first:
+      213: 1692030692507223523
+    second: 07_skeletal_minotaur_spritesheet_48x48_33
+  - first:
+      213: -2555148165051906030
+    second: 07_skeletal_minotaur_spritesheet_48x48_34
+  - first:
+      213: -2056599377859347290
+    second: 07_skeletal_minotaur_spritesheet_48x48_35
+  - first:
+      213: 3499805798482552795
+    second: 07_skeletal_minotaur_spritesheet_48x48_36
+  - first:
+      213: 7203727552670339802
+    second: 07_skeletal_minotaur_spritesheet_48x48_37
+  - first:
+      213: -4876489457354236443
+    second: 07_skeletal_minotaur_spritesheet_48x48_38
+  - first:
+      213: -5786139430339551350
+    second: 07_skeletal_minotaur_spritesheet_48x48_39
+  - first:
+      213: 8203760691771779476
+    second: 07_skeletal_minotaur_spritesheet_48x48_40
+  - first:
+      213: -5881658624553795040
+    second: 07_skeletal_minotaur_spritesheet_48x48_41
+  - first:
+      213: 5102527223829388654
+    second: 07_skeletal_minotaur_spritesheet_48x48_42
+  - first:
+      213: -7358170124949010451
+    second: 07_skeletal_minotaur_spritesheet_48x48_43
+  - first:
+      213: -4435497053685282979
+    second: 07_skeletal_minotaur_spritesheet_48x48_44
+  - first:
+      213: 6758642517618348162
+    second: 07_skeletal_minotaur_spritesheet_48x48_45
+  - first:
+      213: 2306622302089289868
+    second: 07_skeletal_minotaur_spritesheet_48x48_46
+  - first:
+      213: -6712803384880797378
+    second: 07_skeletal_minotaur_spritesheet_48x48_47
+  - first:
+      213: -1219361100662531903
+    second: 07_skeletal_minotaur_spritesheet_48x48_48
+  - first:
+      213: -1688006813992645231
+    second: 07_skeletal_minotaur_spritesheet_48x48_49
+  - first:
+      213: 7298920629917558476
+    second: 07_skeletal_minotaur_spritesheet_48x48_50
+  - first:
+      213: 2499929312965110057
+    second: 07_skeletal_minotaur_spritesheet_48x48_51
+  - first:
+      213: -3321868714816282061
+    second: 07_skeletal_minotaur_spritesheet_48x48_52
+  - first:
+      213: 8116358791154697480
+    second: 07_skeletal_minotaur_spritesheet_48x48_53
+  - first:
+      213: 2585619728180871958
+    second: 07_skeletal_minotaur_spritesheet_48x48_54
+  - first:
+      213: 3236394461423621080
+    second: 07_skeletal_minotaur_spritesheet_48x48_55
+  - first:
+      213: 2588464021545885781
+    second: 07_skeletal_minotaur_spritesheet_48x48_56
+  - first:
+      213: -7261445508547842174
+    second: 07_skeletal_minotaur_spritesheet_48x48_57
+  - first:
+      213: 6006236141213773397
+    second: 07_skeletal_minotaur_spritesheet_48x48_58
+  - first:
+      213: 7647279826483968182
+    second: 07_skeletal_minotaur_spritesheet_48x48_59
+  - first:
+      213: -5229237401060965487
+    second: 07_skeletal_minotaur_spritesheet_48x48_60
+  - first:
+      213: 2107442069751954612
+    second: 07_skeletal_minotaur_spritesheet_48x48_61
+  - first:
+      213: -2058381996475792454
+    second: 07_skeletal_minotaur_spritesheet_48x48_62
+  - first:
+      213: 2968717547375049681
+    second: 07_skeletal_minotaur_spritesheet_48x48_63
+  - first:
+      213: 8325520845583931490
+    second: 07_skeletal_minotaur_spritesheet_48x48_64
+  - first:
+      213: 1867527630915703674
+    second: 07_skeletal_minotaur_spritesheet_48x48_65
+  - first:
+      213: -1851854179179839046
+    second: 07_skeletal_minotaur_spritesheet_48x48_66
+  - first:
+      213: 957456081771282894
+    second: 07_skeletal_minotaur_spritesheet_48x48_67
+  - first:
+      213: -573046913258353156
+    second: 07_skeletal_minotaur_spritesheet_48x48_68
+  - first:
+      213: 514867546207859316
+    second: 07_skeletal_minotaur_spritesheet_48x48_69
+  - first:
+      213: 4141344418615331708
+    second: 07_skeletal_minotaur_spritesheet_48x48_70
+  - first:
+      213: -5025249874810476345
+    second: 07_skeletal_minotaur_spritesheet_48x48_71
+  - first:
+      213: -8005334292093748377
+    second: 07_skeletal_minotaur_spritesheet_48x48_72
+  - first:
+      213: -1423927673967199356
+    second: 07_skeletal_minotaur_spritesheet_48x48_73
+  - first:
+      213: -1747424162894877708
+    second: 07_skeletal_minotaur_spritesheet_48x48_74
+  - first:
+      213: 6806686385677338143
+    second: 07_skeletal_minotaur_spritesheet_48x48_75
+  - first:
+      213: 6479753245950293173
+    second: 07_skeletal_minotaur_spritesheet_48x48_76
+  - first:
+      213: -8827367958561107760
+    second: 07_skeletal_minotaur_spritesheet_48x48_77
+  - first:
+      213: -7763901030309089555
+    second: 07_skeletal_minotaur_spritesheet_48x48_78
+  - first:
+      213: 5217402426677066479
+    second: 07_skeletal_minotaur_spritesheet_48x48_79
+  - first:
+      213: 1795545123859796825
+    second: 07_skeletal_minotaur_spritesheet_48x48_80
+  - first:
+      213: -202161496260262173
+    second: 07_skeletal_minotaur_spritesheet_48x48_81
+  - first:
+      213: -1782593914271756540
+    second: 07_skeletal_minotaur_spritesheet_48x48_82
+  - first:
+      213: -907165205464882826
+    second: 07_skeletal_minotaur_spritesheet_48x48_83
+  - first:
+      213: -7993848138451291127
+    second: 07_skeletal_minotaur_spritesheet_48x48_84
+  - first:
+      213: -8609407521792009124
+    second: 07_skeletal_minotaur_spritesheet_48x48_85
+  - first:
+      213: 4645734308726455871
+    second: 07_skeletal_minotaur_spritesheet_48x48_86
+  - first:
+      213: 8789903788509408898
+    second: 07_skeletal_minotaur_spritesheet_48x48_87
+  - first:
+      213: -5603766757991123381
+    second: 07_skeletal_minotaur_spritesheet_48x48_88
+  - first:
+      213: -5802586949429794611
+    second: 07_skeletal_minotaur_spritesheet_48x48_89
+  - first:
+      213: 2406315422665540224
+    second: 07_skeletal_minotaur_spritesheet_48x48_90
+  - first:
+      213: -6300516910676304673
+    second: 07_skeletal_minotaur_spritesheet_48x48_91
+  - first:
+      213: -8548124486008635708
+    second: 07_skeletal_minotaur_spritesheet_48x48_92
+  - first:
+      213: 4805864519216755817
+    second: 07_skeletal_minotaur_spritesheet_48x48_93
+  - first:
+      213: -5824828274804717499
+    second: 07_skeletal_minotaur_spritesheet_48x48_94
+  - first:
+      213: -1756540492376746907
+    second: 07_skeletal_minotaur_spritesheet_48x48_95
+  - first:
+      213: 6452935294471297789
+    second: 07_skeletal_minotaur_spritesheet_48x48_96
+  - first:
+      213: -3071018297162854259
+    second: 07_skeletal_minotaur_spritesheet_48x48_97
+  - first:
+      213: 1103212926395668677
+    second: 07_skeletal_minotaur_spritesheet_48x48_98
+  - first:
+      213: 514362132275081000
+    second: 07_skeletal_minotaur_spritesheet_48x48_99
+  - first:
+      213: -5095854864502431196
+    second: 07_skeletal_minotaur_spritesheet_48x48_100
+  - first:
+      213: -4839595298254539019
+    second: 07_skeletal_minotaur_spritesheet_48x48_101
+  - first:
+      213: -8062627626254446615
+    second: 07_skeletal_minotaur_spritesheet_48x48_102
+  - first:
+      213: -7170366197076337860
+    second: 07_skeletal_minotaur_spritesheet_48x48_103
+  - first:
+      213: -9033712057734401
+    second: 07_skeletal_minotaur_spritesheet_48x48_104
+  - first:
+      213: -4201237339734360064
+    second: 07_skeletal_minotaur_spritesheet_48x48_105
+  - first:
+      213: -5893181530272915189
+    second: 07_skeletal_minotaur_spritesheet_48x48_106
+  - first:
+      213: 4695154465010315422
+    second: 07_skeletal_minotaur_spritesheet_48x48_107
+  - first:
+      213: 6750223204029014454
+    second: 07_skeletal_minotaur_spritesheet_48x48_108
+  - first:
+      213: 5897799969199213202
+    second: 07_skeletal_minotaur_spritesheet_48x48_109
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 436
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d371adc723eb0c20800000000000000
+      internalID: 3173880122505786328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 446
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc3ff565efa74c60800000000000000
+      internalID: 7802398279236271296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 436
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487c99c93c20e24f0800000000000000
+      internalID: -851740240357243004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 445
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e7451f9a28a26e20800000000000000
+      internalID: 3342418774473394149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 436
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c75bc5f6c998390800000000000000
+      internalID: -7815543676214084485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 445
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 977ffdb52ccd0b660800000000000000
+      internalID: 7399656915092895609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 436
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208c09c2e387f8f90800000000000000
+      internalID: -6949203491578394622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 446
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10df7501fc54fba80800000000000000
+      internalID: -8448957620289012479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 398
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7a075bd94a14fd0800000000000000
+      internalID: -2359423732504549458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 388
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0034b8459eed260800000000000000
+      internalID: 7124388209869652210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 397
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ca72d4d9b6d8460800000000000000
+      internalID: 7245565698857479317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 388
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899e054f2e4673110800000000000000
+      internalID: 1240571148288190872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 397
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf2d02bf5eb6b530800000000000000
+      internalID: 3870490247989899182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 388
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e86e2ec4d99fb2e0800000000000000
+      internalID: -2107796961314838299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 398
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e6e9acdb58d2460800000000000000
+      internalID: 7218572827939466895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 388
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299114f5867686a60800000000000000
+      internalID: 7667492063570631058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de4561c10012c5a20800000000000000
+      internalID: 3052350931805295853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 350
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 603a1c120faaecb40800000000000000
+      internalID: 5462491346382201606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190d9021967d9df70800000000000000
+      internalID: 9212631359037231249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 352
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6cf9828fa3aa600800000000000000
+      internalID: 480261147776239276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 345
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5092bf36f5d391850800000000000000
+      internalID: 6348172629664016645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6bb7f694242c5f0800000000000000
+      internalID: -737954505764915549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 351
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43523de8212f41b0800000000000000
+      internalID: -5670276946174258356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 344
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6b35e8d56b1a0b0800000000000000
+      internalID: -5719089538847754556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd79a2e28e0916a80800000000000000
+      internalID: -8475333696853207075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 350
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcecceaf7f6424c0800000000000000
+      internalID: -4313199948929897293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed6d2f3dcd91b290800000000000000
+      internalID: -7876340768440488479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 352
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b19c00fe3cfdfd0800000000000000
+      internalID: -2314916252167365812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 345
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2126efdfd58b00620800000000000000
+      internalID: 2738391287274037778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ded11757a994500800000000000000
+      internalID: 381005472689155423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 351
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5c254dc9f3e6520800000000000000
+      internalID: 2697163169651148202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 344
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f72c0841dfb3fee00800000000000000
+      internalID: 1076144794121585279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 302
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4981371c0806ce990800000000000000
+      internalID: -7355397985285236588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e583f733fc4b7710800000000000000
+      internalID: 1692030692507223523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 304
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2180799184a4a8cd0800000000000000
+      internalID: -2555148165051906030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac776d13cd7573e0800000000000000
+      internalID: -2056599377859347290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 297
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7a769b4dec19030800000000000000
+      internalID: 3499805798482552795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 303
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad21c9bca08c8f360800000000000000
+      internalID: 7203727552670339802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed967fdcaa335cb0800000000000000
+      internalID: -4876489457354236443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 296
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fdab928d083bfa0800000000000000
+      internalID: -5786139430339551350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 302
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499ae5f32ec99d170800000000000000
+      internalID: 8203760691771779476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 022cb51b4a6206ea0800000000000000
+      internalID: -5881658624553795040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 304
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6d5c19c971dfc640800000000000000
+      internalID: 5102527223829388654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7c581b14782e990800000000000000
+      internalID: -7358170124949010451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 297
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d570cc01ee2f172c0800000000000000
+      internalID: -4435497053685282979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 303
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2805e7a9f858bcd50800000000000000
+      internalID: 6758642517618348162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80a60343c4c20020800000000000000
+      internalID: 2306622302089289868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 296
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39e32d23e457d2a0800000000000000
+      internalID: -6712803384880797378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c894161a85f31fe0800000000000000
+      internalID: -1219361100662531903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 254
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d87810fbef298e0800000000000000
+      internalID: -1688006813992645231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6a10e34a9fa4560800000000000000
+      internalID: 7298920629917558476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 255
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9292fd6077881b220800000000000000
+      internalID: 2499929312965110057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33264eef00a56e1d0800000000000000
+      internalID: -3321868714816282061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 252
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8050568715913a070800000000000000
+      internalID: 8116358791154697480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613867e8177f1e320800000000000000
+      internalID: 2585619728180871958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 252
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d352329d9bf9ec20800000000000000
+      internalID: 3236394461423621080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_56
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5502f1630521ce320800000000000000
+      internalID: 2588464021545885781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_57
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 252
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f662368c92a3b90800000000000000
+      internalID: -7261445508547842174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_58
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ee822b2ff6a5350800000000000000
+      internalID: 6006236141213773397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_59
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 254
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b876933c78902a60800000000000000
+      internalID: 7647279826483968182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_60
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 206
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19303971a440e67b0800000000000000
+      internalID: -5229237401060965487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_61
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc774095632f3d10800000000000000
+      internalID: 2107442069751954612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_62
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 207
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab34000ea782f63e0800000000000000
+      internalID: -2058381996475792454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_63
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db32c161e0033920800000000000000
+      internalID: 2968717547375049681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_64
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 204
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268d32b39113a8370800000000000000
+      internalID: 8325520845583931490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_65
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7315f85c7acae910800000000000000
+      internalID: 1867527630915703674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_66
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 204
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1c9228f64ec46e0800000000000000
+      internalID: -1851854179179839046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_67
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1c30acb31994d00800000000000000
+      internalID: 957456081771282894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_68
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 204
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd0a975ed02c08f0800000000000000
+      internalID: -573046913258353156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_69
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472b81e2e4d252700800000000000000
+      internalID: 514867546207859316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_70
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 206
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7b0d149ec2097930800000000000000
+      internalID: 4141344418615331708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_71
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c868502dd9b24ab0800000000000000
+      internalID: -5025249874810476345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_72
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 158
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bbf7b10e657e090800000000000000
+      internalID: -8005334292093748377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_73
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 148
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b365723513d3ce0800000000000000
+      internalID: -1423927673967199356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_74
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 159
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb67ba6bf6efb7e0800000000000000
+      internalID: -1747424162894877708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_75
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 148
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1609c35435367e50800000000000000
+      internalID: 6806686385677338143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_76
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 159
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b43d09fe35bce950800000000000000
+      internalID: 6479753245950293173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_77
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 148
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0dc407c93ee7580800000000000000
+      internalID: -8827367958561107760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_78
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 159
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee2329d525114490800000000000000
+      internalID: -7763901030309089555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_79
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 148
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feaf8543ddfe76840800000000000000
+      internalID: 5217402426677066479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_80
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 159
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95319d5e6ce0be810800000000000000
+      internalID: 1795545123859796825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_81
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 148
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e64524b037c13df0800000000000000
+      internalID: -202161496260262173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_82
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 157
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f0f019744f247e0800000000000000
+      internalID: -1782593914271756540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_83
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 148
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671ebaf4d0a1963f0800000000000000
+      internalID: -907165205464882826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_84
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 110
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9047137a875201190800000000000000
+      internalID: -7993848138451291127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_85
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 100
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5cd209397d358880800000000000000
+      internalID: -8609407521792009124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_86
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 111
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e3c785db6f87040800000000000000
+      internalID: 4645734308726455871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_87
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 100
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ea6fbbce20cf970800000000000000
+      internalID: 8789903788509408898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_88
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 111
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46fbc9d2db6b32b0800000000000000
+      internalID: -5603766757991123381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_89
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 100
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc86be4b9e1197fa0800000000000000
+      internalID: -5802586949429794611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_90
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 100
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0820681b023f46120800000000000000
+      internalID: 2406315422665540224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_91
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 111
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc1cc550411098a0800000000000000
+      internalID: -6300516910676304673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_92
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 100
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cef2a3e116fe5980800000000000000
+      internalID: -8548124486008635708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_93
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 111
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9647192515cd1b240800000000000000
+      internalID: 4805864519216755817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_94
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 109
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5480d9a9b8d0a2fa0800000000000000
+      internalID: -5824828274804717499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_95
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 100
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5645b4e8ab38f97e0800000000000000
+      internalID: -1756540492376746907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_96
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 52
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfada81167e6d8950800000000000000
+      internalID: 6452935294471297789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_97
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 61
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8012e2312d8165d0800000000000000
+      internalID: -3071018297162854259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_98
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 52
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8de6dbf466f4f00800000000000000
+      internalID: 1103212926395668677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_99
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 52
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f2b2452a1632700800000000000000
+      internalID: 514362132275081000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_100
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 422e26eeff2e749b0800000000000000
+      internalID: -5095854864502431196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_101
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f633eea7bd46dcb0800000000000000
+      internalID: -4839595298254539019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_102
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 52
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef4adc34eacb1090800000000000000
+      internalID: -8062627626254446615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_103
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 13
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bdbc91fedbd7c90800000000000000
+      internalID: -7170366197076337860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_104
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 4
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffaabc103e7efdff0800000000000000
+      internalID: -9033712057734401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_105
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 4
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000c60c06e432b5c0800000000000000
+      internalID: -4201237339734360064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_106
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 4
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01a0332f96373ea0800000000000000
+      internalID: -5893181530272915189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_107
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9077842c1a882140800000000000000
+      internalID: 4695154465010315422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_108
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1afb66d3c9dad50800000000000000
+      internalID: 6750223204029014454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_skeletal_minotaur_spritesheet_48x48_109
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 4
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29acd68f2d139d150800000000000000
+      internalID: 5897799969199213202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      07_skeletal_minotaur_spritesheet_48x48_0: 3173880122505786328
+      07_skeletal_minotaur_spritesheet_48x48_1: 7802398279236271296
+      07_skeletal_minotaur_spritesheet_48x48_10: 7245565698857479317
+      07_skeletal_minotaur_spritesheet_48x48_100: -5095854864502431196
+      07_skeletal_minotaur_spritesheet_48x48_101: -4839595298254539019
+      07_skeletal_minotaur_spritesheet_48x48_102: -8062627626254446615
+      07_skeletal_minotaur_spritesheet_48x48_103: -7170366197076337860
+      07_skeletal_minotaur_spritesheet_48x48_104: -9033712057734401
+      07_skeletal_minotaur_spritesheet_48x48_105: -4201237339734360064
+      07_skeletal_minotaur_spritesheet_48x48_106: -5893181530272915189
+      07_skeletal_minotaur_spritesheet_48x48_107: 4695154465010315422
+      07_skeletal_minotaur_spritesheet_48x48_108: 6750223204029014454
+      07_skeletal_minotaur_spritesheet_48x48_109: 5897799969199213202
+      07_skeletal_minotaur_spritesheet_48x48_11: 1240571148288190872
+      07_skeletal_minotaur_spritesheet_48x48_12: 3870490247989899182
+      07_skeletal_minotaur_spritesheet_48x48_13: -2107796961314838299
+      07_skeletal_minotaur_spritesheet_48x48_14: 7218572827939466895
+      07_skeletal_minotaur_spritesheet_48x48_15: 7667492063570631058
+      07_skeletal_minotaur_spritesheet_48x48_16: 3052350931805295853
+      07_skeletal_minotaur_spritesheet_48x48_17: 5462491346382201606
+      07_skeletal_minotaur_spritesheet_48x48_18: 9212631359037231249
+      07_skeletal_minotaur_spritesheet_48x48_19: 480261147776239276
+      07_skeletal_minotaur_spritesheet_48x48_2: -851740240357243004
+      07_skeletal_minotaur_spritesheet_48x48_20: 6348172629664016645
+      07_skeletal_minotaur_spritesheet_48x48_21: -737954505764915549
+      07_skeletal_minotaur_spritesheet_48x48_22: -5670276946174258356
+      07_skeletal_minotaur_spritesheet_48x48_23: -5719089538847754556
+      07_skeletal_minotaur_spritesheet_48x48_24: -8475333696853207075
+      07_skeletal_minotaur_spritesheet_48x48_25: -4313199948929897293
+      07_skeletal_minotaur_spritesheet_48x48_26: -7876340768440488479
+      07_skeletal_minotaur_spritesheet_48x48_27: -2314916252167365812
+      07_skeletal_minotaur_spritesheet_48x48_28: 2738391287274037778
+      07_skeletal_minotaur_spritesheet_48x48_29: 381005472689155423
+      07_skeletal_minotaur_spritesheet_48x48_3: 3342418774473394149
+      07_skeletal_minotaur_spritesheet_48x48_30: 2697163169651148202
+      07_skeletal_minotaur_spritesheet_48x48_31: 1076144794121585279
+      07_skeletal_minotaur_spritesheet_48x48_32: -7355397985285236588
+      07_skeletal_minotaur_spritesheet_48x48_33: 1692030692507223523
+      07_skeletal_minotaur_spritesheet_48x48_34: -2555148165051906030
+      07_skeletal_minotaur_spritesheet_48x48_35: -2056599377859347290
+      07_skeletal_minotaur_spritesheet_48x48_36: 3499805798482552795
+      07_skeletal_minotaur_spritesheet_48x48_37: 7203727552670339802
+      07_skeletal_minotaur_spritesheet_48x48_38: -4876489457354236443
+      07_skeletal_minotaur_spritesheet_48x48_39: -5786139430339551350
+      07_skeletal_minotaur_spritesheet_48x48_4: -7815543676214084485
+      07_skeletal_minotaur_spritesheet_48x48_40: 8203760691771779476
+      07_skeletal_minotaur_spritesheet_48x48_41: -5881658624553795040
+      07_skeletal_minotaur_spritesheet_48x48_42: 5102527223829388654
+      07_skeletal_minotaur_spritesheet_48x48_43: -7358170124949010451
+      07_skeletal_minotaur_spritesheet_48x48_44: -4435497053685282979
+      07_skeletal_minotaur_spritesheet_48x48_45: 6758642517618348162
+      07_skeletal_minotaur_spritesheet_48x48_46: 2306622302089289868
+      07_skeletal_minotaur_spritesheet_48x48_47: -6712803384880797378
+      07_skeletal_minotaur_spritesheet_48x48_48: -1219361100662531903
+      07_skeletal_minotaur_spritesheet_48x48_49: -1688006813992645231
+      07_skeletal_minotaur_spritesheet_48x48_5: 7399656915092895609
+      07_skeletal_minotaur_spritesheet_48x48_50: 7298920629917558476
+      07_skeletal_minotaur_spritesheet_48x48_51: 2499929312965110057
+      07_skeletal_minotaur_spritesheet_48x48_52: -3321868714816282061
+      07_skeletal_minotaur_spritesheet_48x48_53: 8116358791154697480
+      07_skeletal_minotaur_spritesheet_48x48_54: 2585619728180871958
+      07_skeletal_minotaur_spritesheet_48x48_55: 3236394461423621080
+      07_skeletal_minotaur_spritesheet_48x48_56: 2588464021545885781
+      07_skeletal_minotaur_spritesheet_48x48_57: -7261445508547842174
+      07_skeletal_minotaur_spritesheet_48x48_58: 6006236141213773397
+      07_skeletal_minotaur_spritesheet_48x48_59: 7647279826483968182
+      07_skeletal_minotaur_spritesheet_48x48_6: -6949203491578394622
+      07_skeletal_minotaur_spritesheet_48x48_60: -5229237401060965487
+      07_skeletal_minotaur_spritesheet_48x48_61: 2107442069751954612
+      07_skeletal_minotaur_spritesheet_48x48_62: -2058381996475792454
+      07_skeletal_minotaur_spritesheet_48x48_63: 2968717547375049681
+      07_skeletal_minotaur_spritesheet_48x48_64: 8325520845583931490
+      07_skeletal_minotaur_spritesheet_48x48_65: 1867527630915703674
+      07_skeletal_minotaur_spritesheet_48x48_66: -1851854179179839046
+      07_skeletal_minotaur_spritesheet_48x48_67: 957456081771282894
+      07_skeletal_minotaur_spritesheet_48x48_68: -573046913258353156
+      07_skeletal_minotaur_spritesheet_48x48_69: 514867546207859316
+      07_skeletal_minotaur_spritesheet_48x48_7: -8448957620289012479
+      07_skeletal_minotaur_spritesheet_48x48_70: 4141344418615331708
+      07_skeletal_minotaur_spritesheet_48x48_71: -5025249874810476345
+      07_skeletal_minotaur_spritesheet_48x48_72: -8005334292093748377
+      07_skeletal_minotaur_spritesheet_48x48_73: -1423927673967199356
+      07_skeletal_minotaur_spritesheet_48x48_74: -1747424162894877708
+      07_skeletal_minotaur_spritesheet_48x48_75: 6806686385677338143
+      07_skeletal_minotaur_spritesheet_48x48_76: 6479753245950293173
+      07_skeletal_minotaur_spritesheet_48x48_77: -8827367958561107760
+      07_skeletal_minotaur_spritesheet_48x48_78: -7763901030309089555
+      07_skeletal_minotaur_spritesheet_48x48_79: 5217402426677066479
+      07_skeletal_minotaur_spritesheet_48x48_8: -2359423732504549458
+      07_skeletal_minotaur_spritesheet_48x48_80: 1795545123859796825
+      07_skeletal_minotaur_spritesheet_48x48_81: -202161496260262173
+      07_skeletal_minotaur_spritesheet_48x48_82: -1782593914271756540
+      07_skeletal_minotaur_spritesheet_48x48_83: -907165205464882826
+      07_skeletal_minotaur_spritesheet_48x48_84: -7993848138451291127
+      07_skeletal_minotaur_spritesheet_48x48_85: -8609407521792009124
+      07_skeletal_minotaur_spritesheet_48x48_86: 4645734308726455871
+      07_skeletal_minotaur_spritesheet_48x48_87: 8789903788509408898
+      07_skeletal_minotaur_spritesheet_48x48_88: -5603766757991123381
+      07_skeletal_minotaur_spritesheet_48x48_89: -5802586949429794611
+      07_skeletal_minotaur_spritesheet_48x48_9: 7124388209869652210
+      07_skeletal_minotaur_spritesheet_48x48_90: 2406315422665540224
+      07_skeletal_minotaur_spritesheet_48x48_91: -6300516910676304673
+      07_skeletal_minotaur_spritesheet_48x48_92: -8548124486008635708
+      07_skeletal_minotaur_spritesheet_48x48_93: 4805864519216755817
+      07_skeletal_minotaur_spritesheet_48x48_94: -5824828274804717499
+      07_skeletal_minotaur_spritesheet_48x48_95: -1756540492376746907
+      07_skeletal_minotaur_spritesheet_48x48_96: 6452935294471297789
+      07_skeletal_minotaur_spritesheet_48x48_97: -3071018297162854259
+      07_skeletal_minotaur_spritesheet_48x48_98: 1103212926395668677
+      07_skeletal_minotaur_spritesheet_48x48_99: 514362132275081000
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

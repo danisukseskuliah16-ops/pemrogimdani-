@@ -1,0 +1,2524 @@
+fileFormatVersion: 2
+guid: 3a1dfe5c0114d494aa31e58fc65e9853
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2304150985184478353
+    second: 03_skeleton_warrior_spritesheet_128x128_0
+  - first:
+      213: 3642996217360414829
+    second: 03_skeleton_warrior_spritesheet_128x128_1
+  - first:
+      213: 2929002709305587776
+    second: 03_skeleton_warrior_spritesheet_128x128_2
+  - first:
+      213: 3393911943025853695
+    second: 03_skeleton_warrior_spritesheet_128x128_3
+  - first:
+      213: -7376797800184240376
+    second: 03_skeleton_warrior_spritesheet_128x128_4
+  - first:
+      213: 3848151743232112967
+    second: 03_skeleton_warrior_spritesheet_128x128_5
+  - first:
+      213: 6775986117623362665
+    second: 03_skeleton_warrior_spritesheet_128x128_6
+  - first:
+      213: -8784125170553055489
+    second: 03_skeleton_warrior_spritesheet_128x128_7
+  - first:
+      213: -8602262620912683493
+    second: 03_skeleton_warrior_spritesheet_128x128_8
+  - first:
+      213: 3411116178224532133
+    second: 03_skeleton_warrior_spritesheet_128x128_9
+  - first:
+      213: 3718055139672138439
+    second: 03_skeleton_warrior_spritesheet_128x128_10
+  - first:
+      213: 732069649736072587
+    second: 03_skeleton_warrior_spritesheet_128x128_11
+  - first:
+      213: 9148870863768223783
+    second: 03_skeleton_warrior_spritesheet_128x128_12
+  - first:
+      213: 7893242261802225812
+    second: 03_skeleton_warrior_spritesheet_128x128_13
+  - first:
+      213: -7567835135500900202
+    second: 03_skeleton_warrior_spritesheet_128x128_14
+  - first:
+      213: -4296234790074111598
+    second: 03_skeleton_warrior_spritesheet_128x128_15
+  - first:
+      213: -6969893928903261264
+    second: 03_skeleton_warrior_spritesheet_128x128_16
+  - first:
+      213: -8311566926198613052
+    second: 03_skeleton_warrior_spritesheet_128x128_17
+  - first:
+      213: -9020924493169836835
+    second: 03_skeleton_warrior_spritesheet_128x128_18
+  - first:
+      213: -2737444286285516714
+    second: 03_skeleton_warrior_spritesheet_128x128_19
+  - first:
+      213: -4002391129552267454
+    second: 03_skeleton_warrior_spritesheet_128x128_20
+  - first:
+      213: 9159127262137148859
+    second: 03_skeleton_warrior_spritesheet_128x128_21
+  - first:
+      213: 2971896498561797243
+    second: 03_skeleton_warrior_spritesheet_128x128_22
+  - first:
+      213: 848665041583518422
+    second: 03_skeleton_warrior_spritesheet_128x128_23
+  - first:
+      213: -2023489637865182676
+    second: 03_skeleton_warrior_spritesheet_128x128_24
+  - first:
+      213: 3653690654769809587
+    second: 03_skeleton_warrior_spritesheet_128x128_25
+  - first:
+      213: 4135827614807158481
+    second: 03_skeleton_warrior_spritesheet_128x128_26
+  - first:
+      213: -123124799118796705
+    second: 03_skeleton_warrior_spritesheet_128x128_27
+  - first:
+      213: 2017274502998176348
+    second: 03_skeleton_warrior_spritesheet_128x128_28
+  - first:
+      213: -7081040026127558289
+    second: 03_skeleton_warrior_spritesheet_128x128_29
+  - first:
+      213: 8519845239652145393
+    second: 03_skeleton_warrior_spritesheet_128x128_30
+  - first:
+      213: -6337151938969915704
+    second: 03_skeleton_warrior_spritesheet_128x128_31
+  - first:
+      213: 4047837621616253958
+    second: 03_skeleton_warrior_spritesheet_128x128_32
+  - first:
+      213: 7595981113698645197
+    second: 03_skeleton_warrior_spritesheet_128x128_33
+  - first:
+      213: 2038806574548401633
+    second: 03_skeleton_warrior_spritesheet_128x128_34
+  - first:
+      213: 3854611246381591132
+    second: 03_skeleton_warrior_spritesheet_128x128_35
+  - first:
+      213: -8558381346611034462
+    second: 03_skeleton_warrior_spritesheet_128x128_36
+  - first:
+      213: -102847877974451122
+    second: 03_skeleton_warrior_spritesheet_128x128_37
+  - first:
+      213: 3929720963874193195
+    second: 03_skeleton_warrior_spritesheet_128x128_38
+  - first:
+      213: -3787423390000350777
+    second: 03_skeleton_warrior_spritesheet_128x128_39
+  - first:
+      213: 5193244729836524886
+    second: 03_skeleton_warrior_spritesheet_128x128_40
+  - first:
+      213: 868410187318645866
+    second: 03_skeleton_warrior_spritesheet_128x128_41
+  - first:
+      213: 8803592955803737398
+    second: 03_skeleton_warrior_spritesheet_128x128_42
+  - first:
+      213: -1432591578468700538
+    second: 03_skeleton_warrior_spritesheet_128x128_43
+  - first:
+      213: 911969673867549560
+    second: 03_skeleton_warrior_spritesheet_128x128_44
+  - first:
+      213: -3639897527867965165
+    second: 03_skeleton_warrior_spritesheet_128x128_45
+  - first:
+      213: -8132200122982531625
+    second: 03_skeleton_warrior_spritesheet_128x128_46
+  - first:
+      213: -8834015386483463456
+    second: 03_skeleton_warrior_spritesheet_128x128_47
+  - first:
+      213: -7039664719541355288
+    second: 03_skeleton_warrior_spritesheet_128x128_48
+  - first:
+      213: 8573535721060852370
+    second: 03_skeleton_warrior_spritesheet_128x128_49
+  - first:
+      213: -4973982728343650612
+    second: 03_skeleton_warrior_spritesheet_128x128_50
+  - first:
+      213: -7678856418891950626
+    second: 03_skeleton_warrior_spritesheet_128x128_51
+  - first:
+      213: 4888105547724679534
+    second: 03_skeleton_warrior_spritesheet_128x128_52
+  - first:
+      213: -6519496655270453967
+    second: 03_skeleton_warrior_spritesheet_128x128_53
+  - first:
+      213: 4890347500454794233
+    second: 03_skeleton_warrior_spritesheet_128x128_54
+  - first:
+      213: -196665055238239575
+    second: 03_skeleton_warrior_spritesheet_128x128_55
+  - first:
+      213: -5665949526167332252
+    second: 03_skeleton_warrior_spritesheet_128x128_56
+  - first:
+      213: 6759327372961063435
+    second: 03_skeleton_warrior_spritesheet_128x128_57
+  - first:
+      213: 881614821034066862
+    second: 03_skeleton_warrior_spritesheet_128x128_58
+  - first:
+      213: -6541305994823483380
+    second: 03_skeleton_warrior_spritesheet_128x128_59
+  - first:
+      213: -3540080305341798503
+    second: 03_skeleton_warrior_spritesheet_128x128_60
+  - first:
+      213: 7450466137608665287
+    second: 03_skeleton_warrior_spritesheet_128x128_61
+  - first:
+      213: -6942434004875858610
+    second: 03_skeleton_warrior_spritesheet_128x128_62
+  - first:
+      213: 8594425305321707323
+    second: 03_skeleton_warrior_spritesheet_128x128_63
+  - first:
+      213: -8387856443759453640
+    second: 03_skeleton_warrior_spritesheet_128x128_64
+  - first:
+      213: -9142112837826199763
+    second: 03_skeleton_warrior_spritesheet_128x128_65
+  - first:
+      213: -2473406319172539590
+    second: 03_skeleton_warrior_spritesheet_128x128_66
+  - first:
+      213: -5334136735893899978
+    second: 03_skeleton_warrior_spritesheet_128x128_67
+  - first:
+      213: -6991118146201731190
+    second: 03_skeleton_warrior_spritesheet_128x128_68
+  - first:
+      213: -8699094587822462432
+    second: 03_skeleton_warrior_spritesheet_128x128_69
+  - first:
+      213: 2083819483627177253
+    second: 03_skeleton_warrior_spritesheet_128x128_70
+  - first:
+      213: 624489375834076175
+    second: 03_skeleton_warrior_spritesheet_128x128_71
+  - first:
+      213: -8015080759170565333
+    second: 03_skeleton_warrior_spritesheet_128x128_72
+  - first:
+      213: -4459735129904553658
+    second: 03_skeleton_warrior_spritesheet_128x128_73
+  - first:
+      213: -227556957266884767
+    second: 03_skeleton_warrior_spritesheet_128x128_74
+  - first:
+      213: -3606329622461280626
+    second: 03_skeleton_warrior_spritesheet_128x128_75
+  - first:
+      213: 8022586061608442461
+    second: 03_skeleton_warrior_spritesheet_128x128_76
+  - first:
+      213: -8266086921638186992
+    second: 03_skeleton_warrior_spritesheet_128x128_77
+  - first:
+      213: 8447844164134666620
+    second: 03_skeleton_warrior_spritesheet_128x128_78
+  - first:
+      213: 2890308715117746896
+    second: 03_skeleton_warrior_spritesheet_128x128_79
+  - first:
+      213: -817484420660172504
+    second: 03_skeleton_warrior_spritesheet_128x128_80
+  - first:
+      213: 4969438821772210012
+    second: 03_skeleton_warrior_spritesheet_128x128_81
+  - first:
+      213: -5862119031720700827
+    second: 03_skeleton_warrior_spritesheet_128x128_82
+  - first:
+      213: 3458780459986878618
+    second: 03_skeleton_warrior_spritesheet_128x128_83
+  - first:
+      213: 5950679486285258611
+    second: 03_skeleton_warrior_spritesheet_128x128_84
+  - first:
+      213: -4166873458337879075
+    second: 03_skeleton_warrior_spritesheet_128x128_85
+  - first:
+      213: 411386181105080611
+    second: 03_skeleton_warrior_spritesheet_128x128_86
+  - first:
+      213: -1179761653520450900
+    second: 03_skeleton_warrior_spritesheet_128x128_87
+  - first:
+      213: 8475085682212183689
+    second: 03_skeleton_warrior_spritesheet_128x128_88
+  - first:
+      213: 3255537660106045962
+    second: 03_skeleton_warrior_spritesheet_128x128_89
+  - first:
+      213: 6861296507999424699
+    second: 03_skeleton_warrior_spritesheet_128x128_90
+  - first:
+      213: 1235434073901030210
+    second: 03_skeleton_warrior_spritesheet_128x128_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 779
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b763b03e20600e0800000000000000
+      internalID: -2304150985184478353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 779
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68fbdd12c58e8230800000000000000
+      internalID: 3642996217360414829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 779
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048f0521278e5a820800000000000000
+      internalID: 2929002709305587776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 779
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff403033ee8991f20800000000000000
+      internalID: 3393911943025853695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 651
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807a2241c7950a990800000000000000
+      internalID: -7376797800184240376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 687
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74976214f91676530800000000000000
+      internalID: 3848151743232112967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 683
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9643be72973290e50800000000000000
+      internalID: 6775986117623362665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 651
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff61e9a92b4881680800000000000000
+      internalID: -8784125170553055489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 687
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b16f0e719bf9e9880800000000000000
+      internalID: -8602262620912683493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 683
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa49aa5718b65f20800000000000000
+      internalID: 3411116178224532133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 651
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2297f437f299330800000000000000
+      internalID: 3718055139672138439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 651
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8dfc5fb775d82a00800000000000000
+      internalID: 732069649736072587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 651
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72083dae39157fe70800000000000000
+      internalID: 9148870863768223783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 651
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49092d4540e6a8d60800000000000000
+      internalID: 7893242261802225812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 523
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698afb55a06a9f690800000000000000
+      internalID: -7567835135500900202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 559
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29925f98835b064c0800000000000000
+      internalID: -4296234790074111598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 555
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3c1955666f54f90800000000000000
+      internalID: -6969893928903261264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 523
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbdb0dcae167ac80800000000000000
+      internalID: -8311566926198613052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 559
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcbdf6e7fc3fc280800000000000000
+      internalID: -9020924493169836835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 555
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650778bdce4a20ad0800000000000000
+      internalID: -2737444286285516714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 523
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 247dcd62976a478c0800000000000000
+      internalID: -4002391129552267454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 523
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5e740c7b1cb1f70800000000000000
+      internalID: 9159127262137148859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 523
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cc002ae1c4e3920800000000000000
+      internalID: 2971896498561797243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 523
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2b0e0eb5017cb00800000000000000
+      internalID: 848665041583518422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 395
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2aac5035ee1be3e0800000000000000
+      internalID: -2023489637865182676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 427
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b808bcda4484b230800000000000000
+      internalID: 3653690654769809587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 395
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dee4d89d49656930800000000000000
+      internalID: 4135827614807158481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 395
+        width: 78
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f589b75c5a29a4ef0800000000000000
+      internalID: -123124799118796705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 395
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52b8a5f87ccefb10800000000000000
+      internalID: 2017274502998176348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 395
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69185afc971bbd90800000000000000
+      internalID: -7081040026127558289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 267
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f8d4cafa129c3670800000000000000
+      internalID: 8519845239652145393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 299
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce250e13e9ed08a0800000000000000
+      internalID: -6337151938969915704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c16e8dedecc2830800000000000000
+      internalID: 4047837621616253958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 303
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc47592e3985a6960800000000000000
+      internalID: 7595981113698645197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed30b907cb4b4c10800000000000000
+      internalID: 2038806574548401633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 303
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5aecc781845e7530800000000000000
+      internalID: 3854611246381591132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 303
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a68bee62858a3980800000000000000
+      internalID: -8558381346611034462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 267
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c1e6f566c929ef0800000000000000
+      internalID: -102847877974451122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f7026656c298630800000000000000
+      internalID: 3929720963874193195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 331
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9f5015e7e507bc0800000000000000
+      internalID: -3787423390000350777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6555399119c121840800000000000000
+      internalID: 5193244729836524886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a64557ed6763d0c00800000000000000
+      internalID: 868410187318645866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63d10dd5625ac2a70800000000000000
+      internalID: 8803592955803737398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e2821bc896e1ce0800000000000000
+      internalID: -1432591578468700538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87bddc82697f7ac00800000000000000
+      internalID: 911969673867549560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3118b90cb7c7c7dc0800000000000000
+      internalID: -3639897527867965165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddfc3b031f942f80800000000000000
+      internalID: -8132200122982531625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea61548fc5476580800000000000000
+      internalID: -8834015386483463456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec33ed3c361e4e90800000000000000
+      internalID: -7039664719541355288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29264f250515bf670800000000000000
+      internalID: 8573535721060852370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccef526df0dd8fab0800000000000000
+      internalID: -4973982728343650612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed597b675c83f6590800000000000000
+      internalID: -7678856418891950626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69eebce81a06d340800000000000000
+      internalID: 4888105547724679534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dd14475581685a0800000000000000
+      internalID: -6519496655270453967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3d3d834210ed340800000000000000
+      internalID: 4890347500454794233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aacaca9c2e454df0800000000000000
+      internalID: -196665055238239575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ad089ece08e51b0800000000000000
+      internalID: -5665949526167332252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b022be9ee64fdcd50800000000000000
+      internalID: 6759327372961063435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3847c32002c3c00800000000000000
+      internalID: 881614821034066862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 271
+        width: 18
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00c963eadc9835a0800000000000000
+      internalID: -6541305994823483380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 271
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997eebbe7bb1fdec0800000000000000
+      internalID: -3540080305341798503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8bd375a7f556760800000000000000
+      internalID: 7450466137608665287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d28ce1e0587af90800000000000000
+      internalID: -6942434004875858610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37145ca748854770800000000000000
+      internalID: 8594425305321707323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83a1fb25109589b80800000000000000
+      internalID: -8387856443759453640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2fb4dc9fc0b02180800000000000000
+      internalID: -9142112837826199763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ba380be02bcadd0800000000000000
+      internalID: -2473406319172539590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635bea176e659f5b0800000000000000
+      internalID: -5334136735893899978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8fbbd8261f8afe90800000000000000
+      internalID: -6991118146201731190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02aa159ef8b964780800000000000000
+      internalID: -8699094587822462432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525c2a1a7c63bec10800000000000000
+      internalID: 2083819483627177253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04789457c1aaa800800000000000000
+      internalID: 624489375834076175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2bf197e386b4c090800000000000000
+      internalID: -8015080759170565333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 267
+        width: 70
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64165bd2786db12c0800000000000000
+      internalID: -4459735129904553658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16740fb272e87dcf0800000000000000
+      internalID: -227556957266884767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e0a36c05eb3fdc0800000000000000
+      internalID: -3606329622461280626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5adb2e7483f55f60800000000000000
+      internalID: 8022586061608442461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010f0498db5f84d80800000000000000
+      internalID: -8266086921638186992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c718a193285cc3570800000000000000
+      internalID: 8447844164134666620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da1fcf76707c1820800000000000000
+      internalID: 2890308715117746896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_80
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 171
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82962292046b7a4f0800000000000000
+      internalID: -817484420660172504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_81
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 139
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5fa4c8774ef6f440800000000000000
+      internalID: 4969438821772210012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_82
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 139
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5641b3bacc195aea0800000000000000
+      internalID: -5862119031720700827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_83
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 11
+        width: 62
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a908491c08e000030800000000000000
+      internalID: 3458780459986878618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_84
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 11
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f9c38f67f059250800000000000000
+      internalID: 5950679486285258611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_85
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 11
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb64cbaaaa4c26c0800000000000000
+      internalID: -4166873458337879075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_86
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 11
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329d5465d8985b500800000000000000
+      internalID: 411386181105080611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_87
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa394ad605a0afe0800000000000000
+      internalID: -1179761653520450900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_88
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e9149668d8d9570800000000000000
+      internalID: 8475085682212183689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_89
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 11
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0af687d04efd2d20800000000000000
+      internalID: 3255537660106045962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_90
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb01fe142d8383f50800000000000000
+      internalID: 6861296507999424699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_skeleton_warrior_spritesheet_128x128_91
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bd84e9eb4252110800000000000000
+      internalID: 1235434073901030210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_skeleton_warrior_spritesheet_128x128_0: -2304150985184478353
+      03_skeleton_warrior_spritesheet_128x128_1: 3642996217360414829
+      03_skeleton_warrior_spritesheet_128x128_10: 3718055139672138439
+      03_skeleton_warrior_spritesheet_128x128_11: 732069649736072587
+      03_skeleton_warrior_spritesheet_128x128_12: 9148870863768223783
+      03_skeleton_warrior_spritesheet_128x128_13: 7893242261802225812
+      03_skeleton_warrior_spritesheet_128x128_14: -7567835135500900202
+      03_skeleton_warrior_spritesheet_128x128_15: -4296234790074111598
+      03_skeleton_warrior_spritesheet_128x128_16: -6969893928903261264
+      03_skeleton_warrior_spritesheet_128x128_17: -8311566926198613052
+      03_skeleton_warrior_spritesheet_128x128_18: -9020924493169836835
+      03_skeleton_warrior_spritesheet_128x128_19: -2737444286285516714
+      03_skeleton_warrior_spritesheet_128x128_2: 2929002709305587776
+      03_skeleton_warrior_spritesheet_128x128_20: -4002391129552267454
+      03_skeleton_warrior_spritesheet_128x128_21: 9159127262137148859
+      03_skeleton_warrior_spritesheet_128x128_22: 2971896498561797243
+      03_skeleton_warrior_spritesheet_128x128_23: 848665041583518422
+      03_skeleton_warrior_spritesheet_128x128_24: -2023489637865182676
+      03_skeleton_warrior_spritesheet_128x128_25: 3653690654769809587
+      03_skeleton_warrior_spritesheet_128x128_26: 4135827614807158481
+      03_skeleton_warrior_spritesheet_128x128_27: -123124799118796705
+      03_skeleton_warrior_spritesheet_128x128_28: 2017274502998176348
+      03_skeleton_warrior_spritesheet_128x128_29: -7081040026127558289
+      03_skeleton_warrior_spritesheet_128x128_3: 3393911943025853695
+      03_skeleton_warrior_spritesheet_128x128_30: 8519845239652145393
+      03_skeleton_warrior_spritesheet_128x128_31: -6337151938969915704
+      03_skeleton_warrior_spritesheet_128x128_32: 4047837621616253958
+      03_skeleton_warrior_spritesheet_128x128_33: 7595981113698645197
+      03_skeleton_warrior_spritesheet_128x128_34: 2038806574548401633
+      03_skeleton_warrior_spritesheet_128x128_35: 3854611246381591132
+      03_skeleton_warrior_spritesheet_128x128_36: -8558381346611034462
+      03_skeleton_warrior_spritesheet_128x128_37: -102847877974451122
+      03_skeleton_warrior_spritesheet_128x128_38: 3929720963874193195
+      03_skeleton_warrior_spritesheet_128x128_39: -3787423390000350777
+      03_skeleton_warrior_spritesheet_128x128_4: -7376797800184240376
+      03_skeleton_warrior_spritesheet_128x128_40: 5193244729836524886
+      03_skeleton_warrior_spritesheet_128x128_41: 868410187318645866
+      03_skeleton_warrior_spritesheet_128x128_42: 8803592955803737398
+      03_skeleton_warrior_spritesheet_128x128_43: -1432591578468700538
+      03_skeleton_warrior_spritesheet_128x128_44: 911969673867549560
+      03_skeleton_warrior_spritesheet_128x128_45: -3639897527867965165
+      03_skeleton_warrior_spritesheet_128x128_46: -8132200122982531625
+      03_skeleton_warrior_spritesheet_128x128_47: -8834015386483463456
+      03_skeleton_warrior_spritesheet_128x128_48: -7039664719541355288
+      03_skeleton_warrior_spritesheet_128x128_49: 8573535721060852370
+      03_skeleton_warrior_spritesheet_128x128_5: 3848151743232112967
+      03_skeleton_warrior_spritesheet_128x128_50: -4973982728343650612
+      03_skeleton_warrior_spritesheet_128x128_51: -7678856418891950626
+      03_skeleton_warrior_spritesheet_128x128_52: 4888105547724679534
+      03_skeleton_warrior_spritesheet_128x128_53: -6519496655270453967
+      03_skeleton_warrior_spritesheet_128x128_54: 4890347500454794233
+      03_skeleton_warrior_spritesheet_128x128_55: -196665055238239575
+      03_skeleton_warrior_spritesheet_128x128_56: -5665949526167332252
+      03_skeleton_warrior_spritesheet_128x128_57: 6759327372961063435
+      03_skeleton_warrior_spritesheet_128x128_58: 881614821034066862
+      03_skeleton_warrior_spritesheet_128x128_59: -6541305994823483380
+      03_skeleton_warrior_spritesheet_128x128_6: 6775986117623362665
+      03_skeleton_warrior_spritesheet_128x128_60: -3540080305341798503
+      03_skeleton_warrior_spritesheet_128x128_61: 7450466137608665287
+      03_skeleton_warrior_spritesheet_128x128_62: -6942434004875858610
+      03_skeleton_warrior_spritesheet_128x128_63: 8594425305321707323
+      03_skeleton_warrior_spritesheet_128x128_64: -8387856443759453640
+      03_skeleton_warrior_spritesheet_128x128_65: -9142112837826199763
+      03_skeleton_warrior_spritesheet_128x128_66: -2473406319172539590
+      03_skeleton_warrior_spritesheet_128x128_67: -5334136735893899978
+      03_skeleton_warrior_spritesheet_128x128_68: -6991118146201731190
+      03_skeleton_warrior_spritesheet_128x128_69: -8699094587822462432
+      03_skeleton_warrior_spritesheet_128x128_7: -8784125170553055489
+      03_skeleton_warrior_spritesheet_128x128_70: 2083819483627177253
+      03_skeleton_warrior_spritesheet_128x128_71: 624489375834076175
+      03_skeleton_warrior_spritesheet_128x128_72: -8015080759170565333
+      03_skeleton_warrior_spritesheet_128x128_73: -4459735129904553658
+      03_skeleton_warrior_spritesheet_128x128_74: -227556957266884767
+      03_skeleton_warrior_spritesheet_128x128_75: -3606329622461280626
+      03_skeleton_warrior_spritesheet_128x128_76: 8022586061608442461
+      03_skeleton_warrior_spritesheet_128x128_77: -8266086921638186992
+      03_skeleton_warrior_spritesheet_128x128_78: 8447844164134666620
+      03_skeleton_warrior_spritesheet_128x128_79: 2890308715117746896
+      03_skeleton_warrior_spritesheet_128x128_8: -8602262620912683493
+      03_skeleton_warrior_spritesheet_128x128_80: -817484420660172504
+      03_skeleton_warrior_spritesheet_128x128_81: 4969438821772210012
+      03_skeleton_warrior_spritesheet_128x128_82: -5862119031720700827
+      03_skeleton_warrior_spritesheet_128x128_83: 3458780459986878618
+      03_skeleton_warrior_spritesheet_128x128_84: 5950679486285258611
+      03_skeleton_warrior_spritesheet_128x128_85: -4166873458337879075
+      03_skeleton_warrior_spritesheet_128x128_86: 411386181105080611
+      03_skeleton_warrior_spritesheet_128x128_87: -1179761653520450900
+      03_skeleton_warrior_spritesheet_128x128_88: 8475085682212183689
+      03_skeleton_warrior_spritesheet_128x128_89: 3255537660106045962
+      03_skeleton_warrior_spritesheet_128x128_9: 3411116178224532133
+      03_skeleton_warrior_spritesheet_128x128_90: 6861296507999424699
+      03_skeleton_warrior_spritesheet_128x128_91: 1235434073901030210
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

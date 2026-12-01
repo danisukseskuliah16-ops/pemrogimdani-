@@ -1,0 +1,2758 @@
+fileFormatVersion: 2
+guid: 6a3de0c814a38104e808fe2f401ab369
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2637070398127255747
+    second: 02_shadow_bat_spritesheet_128x128_0
+  - first:
+      213: 2922742890359848394
+    second: 02_shadow_bat_spritesheet_128x128_1
+  - first:
+      213: -549555281267181391
+    second: 02_shadow_bat_spritesheet_128x128_2
+  - first:
+      213: 5622440556805163703
+    second: 02_shadow_bat_spritesheet_128x128_3
+  - first:
+      213: 7355804669118252109
+    second: 02_shadow_bat_spritesheet_128x128_4
+  - first:
+      213: -1884886457843073327
+    second: 02_shadow_bat_spritesheet_128x128_5
+  - first:
+      213: 515270941304574820
+    second: 02_shadow_bat_spritesheet_128x128_6
+  - first:
+      213: 5969267873781630421
+    second: 02_shadow_bat_spritesheet_128x128_7
+  - first:
+      213: 6530847464477086089
+    second: 02_shadow_bat_spritesheet_128x128_8
+  - first:
+      213: 8378642118530323620
+    second: 02_shadow_bat_spritesheet_128x128_9
+  - first:
+      213: -5730672706718455948
+    second: 02_shadow_bat_spritesheet_128x128_10
+  - first:
+      213: 7170591115549719729
+    second: 02_shadow_bat_spritesheet_128x128_11
+  - first:
+      213: 3901707245684034765
+    second: 02_shadow_bat_spritesheet_128x128_12
+  - first:
+      213: 5812433807617885681
+    second: 02_shadow_bat_spritesheet_128x128_13
+  - first:
+      213: 374008865878055772
+    second: 02_shadow_bat_spritesheet_128x128_14
+  - first:
+      213: -907481223082260844
+    second: 02_shadow_bat_spritesheet_128x128_15
+  - first:
+      213: 8698913506006022645
+    second: 02_shadow_bat_spritesheet_128x128_16
+  - first:
+      213: -336944418143991846
+    second: 02_shadow_bat_spritesheet_128x128_17
+  - first:
+      213: 3226514030265354444
+    second: 02_shadow_bat_spritesheet_128x128_18
+  - first:
+      213: -2762185885271115216
+    second: 02_shadow_bat_spritesheet_128x128_19
+  - first:
+      213: -1384744329405261582
+    second: 02_shadow_bat_spritesheet_128x128_20
+  - first:
+      213: 5758500522331514376
+    second: 02_shadow_bat_spritesheet_128x128_21
+  - first:
+      213: 845316969445465995
+    second: 02_shadow_bat_spritesheet_128x128_22
+  - first:
+      213: -400929488679473210
+    second: 02_shadow_bat_spritesheet_128x128_23
+  - first:
+      213: 269755609007266673
+    second: 02_shadow_bat_spritesheet_128x128_24
+  - first:
+      213: -2730650619770651583
+    second: 02_shadow_bat_spritesheet_128x128_25
+  - first:
+      213: -5701763562042261739
+    second: 02_shadow_bat_spritesheet_128x128_26
+  - first:
+      213: -964258576917890757
+    second: 02_shadow_bat_spritesheet_128x128_27
+  - first:
+      213: 7989165042295722286
+    second: 02_shadow_bat_spritesheet_128x128_28
+  - first:
+      213: -8547732537238581743
+    second: 02_shadow_bat_spritesheet_128x128_29
+  - first:
+      213: 7322264124814892713
+    second: 02_shadow_bat_spritesheet_128x128_30
+  - first:
+      213: -2144892127601442505
+    second: 02_shadow_bat_spritesheet_128x128_31
+  - first:
+      213: 8965343740546529670
+    second: 02_shadow_bat_spritesheet_128x128_32
+  - first:
+      213: 7365402491907168153
+    second: 02_shadow_bat_spritesheet_128x128_33
+  - first:
+      213: -6951065495188136841
+    second: 02_shadow_bat_spritesheet_128x128_34
+  - first:
+      213: -5493455445245996458
+    second: 02_shadow_bat_spritesheet_128x128_35
+  - first:
+      213: 3015896319664414640
+    second: 02_shadow_bat_spritesheet_128x128_36
+  - first:
+      213: -5889779913998125771
+    second: 02_shadow_bat_spritesheet_128x128_37
+  - first:
+      213: 7013711699445536611
+    second: 02_shadow_bat_spritesheet_128x128_38
+  - first:
+      213: 8357789722571646047
+    second: 02_shadow_bat_spritesheet_128x128_39
+  - first:
+      213: -7191625495644028600
+    second: 02_shadow_bat_spritesheet_128x128_40
+  - first:
+      213: 6806023477760556483
+    second: 02_shadow_bat_spritesheet_128x128_41
+  - first:
+      213: 4188074517106483899
+    second: 02_shadow_bat_spritesheet_128x128_42
+  - first:
+      213: 5925162687772845651
+    second: 02_shadow_bat_spritesheet_128x128_43
+  - first:
+      213: 1685622025556156200
+    second: 02_shadow_bat_spritesheet_128x128_44
+  - first:
+      213: -6780573536484186187
+    second: 02_shadow_bat_spritesheet_128x128_45
+  - first:
+      213: -6168067457222084066
+    second: 02_shadow_bat_spritesheet_128x128_46
+  - first:
+      213: 3190941069151611871
+    second: 02_shadow_bat_spritesheet_128x128_47
+  - first:
+      213: 3868908655064561937
+    second: 02_shadow_bat_spritesheet_128x128_48
+  - first:
+      213: 404039415072017005
+    second: 02_shadow_bat_spritesheet_128x128_49
+  - first:
+      213: -2791512700041099286
+    second: 02_shadow_bat_spritesheet_128x128_50
+  - first:
+      213: 3404051739877588269
+    second: 02_shadow_bat_spritesheet_128x128_51
+  - first:
+      213: 5872021847765123161
+    second: 02_shadow_bat_spritesheet_128x128_52
+  - first:
+      213: -4486915224727266535
+    second: 02_shadow_bat_spritesheet_128x128_53
+  - first:
+      213: 6087128799229243236
+    second: 02_shadow_bat_spritesheet_128x128_54
+  - first:
+      213: -7572761695563108189
+    second: 02_shadow_bat_spritesheet_128x128_55
+  - first:
+      213: -5829035165404568026
+    second: 02_shadow_bat_spritesheet_128x128_56
+  - first:
+      213: 6173753206541776520
+    second: 02_shadow_bat_spritesheet_128x128_57
+  - first:
+      213: -8835988542432563294
+    second: 02_shadow_bat_spritesheet_128x128_58
+  - first:
+      213: -7365879449713031484
+    second: 02_shadow_bat_spritesheet_128x128_59
+  - first:
+      213: -9201851118374550694
+    second: 02_shadow_bat_spritesheet_128x128_60
+  - first:
+      213: -7244700269759834591
+    second: 02_shadow_bat_spritesheet_128x128_61
+  - first:
+      213: 7410807360839885396
+    second: 02_shadow_bat_spritesheet_128x128_62
+  - first:
+      213: -6970186802388390496
+    second: 02_shadow_bat_spritesheet_128x128_63
+  - first:
+      213: 483199886240120004
+    second: 02_shadow_bat_spritesheet_128x128_64
+  - first:
+      213: -3375169873357410905
+    second: 02_shadow_bat_spritesheet_128x128_65
+  - first:
+      213: -924966881096089479
+    second: 02_shadow_bat_spritesheet_128x128_66
+  - first:
+      213: 808008543745661914
+    second: 02_shadow_bat_spritesheet_128x128_67
+  - first:
+      213: 1660981867255016923
+    second: 02_shadow_bat_spritesheet_128x128_68
+  - first:
+      213: -4959233317666566875
+    second: 02_shadow_bat_spritesheet_128x128_69
+  - first:
+      213: 6611067665858635680
+    second: 02_shadow_bat_spritesheet_128x128_70
+  - first:
+      213: 5845851251993019253
+    second: 02_shadow_bat_spritesheet_128x128_71
+  - first:
+      213: 3073542525140142530
+    second: 02_shadow_bat_spritesheet_128x128_72
+  - first:
+      213: -328224731731840218
+    second: 02_shadow_bat_spritesheet_128x128_73
+  - first:
+      213: 4214658669075258899
+    second: 02_shadow_bat_spritesheet_128x128_74
+  - first:
+      213: 4725005560190968493
+    second: 02_shadow_bat_spritesheet_128x128_75
+  - first:
+      213: 560159806427467630
+    second: 02_shadow_bat_spritesheet_128x128_76
+  - first:
+      213: 8133467060513951829
+    second: 02_shadow_bat_spritesheet_128x128_77
+  - first:
+      213: 6003840815074469357
+    second: 02_shadow_bat_spritesheet_128x128_78
+  - first:
+      213: -4812475510926905870
+    second: 02_shadow_bat_spritesheet_128x128_79
+  - first:
+      213: -6642496299292471572
+    second: 02_shadow_bat_spritesheet_128x128_80
+  - first:
+      213: 1585921797361414648
+    second: 02_shadow_bat_spritesheet_128x128_81
+  - first:
+      213: -2916801617449338174
+    second: 02_shadow_bat_spritesheet_128x128_82
+  - first:
+      213: -4410893497993900052
+    second: 02_shadow_bat_spritesheet_128x128_83
+  - first:
+      213: 7936317084086898356
+    second: 02_shadow_bat_spritesheet_128x128_84
+  - first:
+      213: -8224867585476847242
+    second: 02_shadow_bat_spritesheet_128x128_85
+  - first:
+      213: 2837543596654109696
+    second: 02_shadow_bat_spritesheet_128x128_86
+  - first:
+      213: -7739520069406190716
+    second: 02_shadow_bat_spritesheet_128x128_87
+  - first:
+      213: 3740990034180986973
+    second: 02_shadow_bat_spritesheet_128x128_88
+  - first:
+      213: 8810942466834891694
+    second: 02_shadow_bat_spritesheet_128x128_89
+  - first:
+      213: -7714953333871994132
+    second: 02_shadow_bat_spritesheet_128x128_90
+  - first:
+      213: 2186688955493106383
+    second: 02_shadow_bat_spritesheet_128x128_91
+  - first:
+      213: 8234849156917696466
+    second: 02_shadow_bat_spritesheet_128x128_92
+  - first:
+      213: 7980659012873769154
+    second: 02_shadow_bat_spritesheet_128x128_93
+  - first:
+      213: -9080653810001661877
+    second: 02_shadow_bat_spritesheet_128x128_94
+  - first:
+      213: 4043589356439451522
+    second: 02_shadow_bat_spritesheet_128x128_95
+  - first:
+      213: 561913613396442904
+    second: 02_shadow_bat_spritesheet_128x128_96
+  - first:
+      213: -5726295171356249239
+    second: 02_shadow_bat_spritesheet_128x128_97
+  - first:
+      213: -6743625158313254029
+    second: 02_shadow_bat_spritesheet_128x128_98
+  - first:
+      213: 8752585395927632686
+    second: 02_shadow_bat_spritesheet_128x128_99
+  - first:
+      213: -7699821784746788237
+    second: 02_shadow_bat_spritesheet_128x128_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 807
+        width: 86
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f4de7d17e376bd0800000000000000
+      internalID: -2637070398127255747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 807
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acd72b56c2baf8820800000000000000
+      internalID: 2922742890359848394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 803
+        width: 86
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b831a322669f58f0800000000000000
+      internalID: -549555281267181391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 811
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba0f1fb5ebe60e40800000000000000
+      internalID: 5622440556805163703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 779
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4404f3bf51151660800000000000000
+      internalID: 7355804669118252109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 779
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1deb15ec0c987d5e0800000000000000
+      internalID: -1884886457843073327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 779
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4635a8be03c962700800000000000000
+      internalID: 515270941304574820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 779
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5c7e1318917d250800000000000000
+      internalID: 5969267873781630421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 675
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981da62ca2b32aa50800000000000000
+      internalID: 6530847464477086089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 691
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a450276d9ae64470800000000000000
+      internalID: 8378642118530323620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 687
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4772500298f8870b0800000000000000
+      internalID: -5730672706718455948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 683
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcb9efc0ae038360800000000000000
+      internalID: 7170591115549719729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 691
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc809c5116a52630800000000000000
+      internalID: 3901707245684034765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 679
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5098f90c9e9a050800000000000000
+      internalID: 5812433807617885681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b1289f41fb03500800000000000000
+      internalID: 374008865878055772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49648d9b2aaf763f0800000000000000
+      internalID: -907481223082260844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f93651bebfb8b870800000000000000
+      internalID: 8698913506006022645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad70a7f36dee25bf0800000000000000
+      internalID: -336944418143991846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8c7cc6a61e6cc20800000000000000
+      internalID: 3226514030265354444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a31d0729ebaa9d0800000000000000
+      internalID: -2762185885271115216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 547
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f8101d7e5668cce0800000000000000
+      internalID: -1384744329405261582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 563
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806a87817bd4aef40800000000000000
+      internalID: 5758500522331514376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 559
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f18661e4b2bbb00800000000000000
+      internalID: 845316969445465995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 555
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfe74711cc9f6af0800000000000000
+      internalID: -400929488679473210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 563
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b1c031c4d5eb300800000000000000
+      internalID: 269755609007266673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 551
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14cbeda9ab7ca1ad0800000000000000
+      internalID: -2730650619770651583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f7433ef344fd0b0800000000000000
+      internalID: -5701763562042261739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b397f23eee34e92f0800000000000000
+      internalID: -964258576917890757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21510e07473fde60800000000000000
+      internalID: 7989165042295722286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e88d29b8a506980800000000000000
+      internalID: -8547732537238581743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae9d2f2d68ed9560800000000000000
+      internalID: 7322264124814892713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731c8cc59ffcb32e0800000000000000
+      internalID: -2144892127601442505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 419
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6893c80b1ac4b6c70800000000000000
+      internalID: 8965343740546529670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 431
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99757e5fa8a273660800000000000000
+      internalID: 7365402491907168153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 419
+        width: 94
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c16dca2cad88f90800000000000000
+      internalID: -6951065495188136841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 419
+        width: 90
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6525dacc06353c3b0800000000000000
+      internalID: -5493455445245996458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 427
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf510d49bd9ad920800000000000000
+      internalID: 3015896319664414640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 395
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53539e4af5c434ea0800000000000000
+      internalID: -5889779913998125771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 395
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367d37261a5b55160800000000000000
+      internalID: 7013711699445536611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 395
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f542b41a875dcf370800000000000000
+      internalID: 8357789722571646047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 395
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841ce7ee6b6323c90800000000000000
+      internalID: -7191625495644028600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 395
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cdf2ec0b4ad37e50800000000000000
+      internalID: 6806023477760556483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 291
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb26ffc75970f1a30800000000000000
+      internalID: 4188074517106483899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 303
+        width: 94
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356691952186a3250800000000000000
+      internalID: 5925162687772845651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f59da2d48846710800000000000000
+      internalID: 1685622025556156200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 299
+        width: 90
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b722782b4096e1a0800000000000000
+      internalID: -6780573536484186187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1a71a5d35f966aa0800000000000000
+      internalID: -6168067457222084066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 299
+        width: 98
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbacfdfeff784c20800000000000000
+      internalID: 3190941069151611871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 299
+        width: 110
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119be856cef11b530800000000000000
+      internalID: 3868908655064561937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6acf9215bf6b9500800000000000000
+      internalID: 404039415072017005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 291
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae70f084dfd8249d0800000000000000
+      internalID: -2791512700041099286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d3470a50f9d3f20800000000000000
+      internalID: 3404051739877588269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9508f5d52cc9d7150800000000000000
+      internalID: 5872021847765123161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bd6d430664bb1c0800000000000000
+      internalID: -4486915224727266535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46feb145463d97450800000000000000
+      internalID: 6087128799229243236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0b64f2c5528e690800000000000000
+      internalID: -7572761695563108189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 626ecce866b1b1fa0800000000000000
+      internalID: -5829035165404568026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886f9d6d4d39da550800000000000000
+      internalID: 6173753206541776520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afa2e85c33406580800000000000000
+      internalID: -8835988542432563294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c64185aaa327c990800000000000000
+      internalID: -7365879449713031484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53014d49257c4080800000000000000
+      internalID: -9201851118374550694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126d9cc1d77a57b90800000000000000
+      internalID: -7244700269759834591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45226b1d70a78d660800000000000000
+      internalID: 7410807360839885396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad2689680ce44f90800000000000000
+      internalID: -6970186802388390496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ccf9d68cbba4b600800000000000000
+      internalID: 483199886240120004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad6ee1f1ecf821d0800000000000000
+      internalID: -3375169873357410905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9704447b58bd923f0800000000000000
+      internalID: -924966881096089479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbd0715d7f963b00800000000000000
+      internalID: 808008543745661914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdda910453efc0710800000000000000
+      internalID: 1660981867255016923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dc33e92934d2bb0800000000000000
+      internalID: -4959233317666566875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 283
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a72391e30b3fbb50800000000000000
+      internalID: 6611067665858635680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57301d4bdb2a02150800000000000000
+      internalID: 5845851251993019253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9090d64aa67aa20800000000000000
+      internalID: 3073542525140142530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62330a27859e17bf0800000000000000
+      internalID: -328224731731840218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31e50c3bab97d7a30800000000000000
+      internalID: 4214658669075258899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2ade8d587929140800000000000000
+      internalID: 4725005560190968493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 279
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f8f87406616c700800000000000000
+      internalID: 560159806427467630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 267
+        width: 62
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5505646d231efd070800000000000000
+      internalID: 8133467060513951829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5618e596de15350800000000000000
+      internalID: 6003840815074469357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd6fe83507a63db0800000000000000
+      internalID: -4812475510926905870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_80
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cee43da2fcc11d3a0800000000000000
+      internalID: -6642496299292471572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_81
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1b64dd873520610800000000000000
+      internalID: 1585921797361414648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_82
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cab5aff1607587d0800000000000000
+      internalID: -2916801617449338174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_83
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 163
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef4ef5cbbb59c2c0800000000000000
+      internalID: -4410893497993900052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_84
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 175
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be0ddde656732e60800000000000000
+      internalID: 7936317084086898356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_85
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 171
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679170b12866bdd80800000000000000
+      internalID: -8224867585476847242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_86
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004a0410edaf06720800000000000000
+      internalID: 2837543596654109696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_87
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 139
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483990ba083b79490800000000000000
+      internalID: -7739520069406190716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_88
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 139
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5852af8d9aaae330800000000000000
+      internalID: 3740990034180986973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_89
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 35
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea30910cd71c64a70800000000000000
+      internalID: 8810942466834891694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_90
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 35
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea18d381dafee490800000000000000
+      internalID: -7714953333871994132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_91
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 27
+        width: 86
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc2cf6af40ea85e10800000000000000
+      internalID: 2186688955493106383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_92
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 11
+        width: 86
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d711099daf084270800000000000000
+      internalID: 8234849156917696466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_93
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c05cdfb61ff0ce60800000000000000
+      internalID: 7980659012873769154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_94
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40bd8e98790bf180800000000000000
+      internalID: -9080653810001661877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_95
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 11
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287bf188817bd1830800000000000000
+      internalID: 4043589356439451522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_96
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f73f844715cc700800000000000000
+      internalID: 561913613396442904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_97
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963b64081ec1880b0800000000000000
+      internalID: -5726295171356249239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_98
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 11
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373e954d5a4d962a0800000000000000
+      internalID: -6743625158313254029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_99
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 11
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bc98e5b0e677970800000000000000
+      internalID: 8752585395927632686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 02_shadow_bat_spritesheet_128x128_100
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 11
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a7a56d1ecb42590800000000000000
+      internalID: -7699821784746788237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      02_shadow_bat_spritesheet_128x128_0: -2637070398127255747
+      02_shadow_bat_spritesheet_128x128_1: 2922742890359848394
+      02_shadow_bat_spritesheet_128x128_10: -5730672706718455948
+      02_shadow_bat_spritesheet_128x128_100: -7699821784746788237
+      02_shadow_bat_spritesheet_128x128_11: 7170591115549719729
+      02_shadow_bat_spritesheet_128x128_12: 3901707245684034765
+      02_shadow_bat_spritesheet_128x128_13: 5812433807617885681
+      02_shadow_bat_spritesheet_128x128_14: 374008865878055772
+      02_shadow_bat_spritesheet_128x128_15: -907481223082260844
+      02_shadow_bat_spritesheet_128x128_16: 8698913506006022645
+      02_shadow_bat_spritesheet_128x128_17: -336944418143991846
+      02_shadow_bat_spritesheet_128x128_18: 3226514030265354444
+      02_shadow_bat_spritesheet_128x128_19: -2762185885271115216
+      02_shadow_bat_spritesheet_128x128_2: -549555281267181391
+      02_shadow_bat_spritesheet_128x128_20: -1384744329405261582
+      02_shadow_bat_spritesheet_128x128_21: 5758500522331514376
+      02_shadow_bat_spritesheet_128x128_22: 845316969445465995
+      02_shadow_bat_spritesheet_128x128_23: -400929488679473210
+      02_shadow_bat_spritesheet_128x128_24: 269755609007266673
+      02_shadow_bat_spritesheet_128x128_25: -2730650619770651583
+      02_shadow_bat_spritesheet_128x128_26: -5701763562042261739
+      02_shadow_bat_spritesheet_128x128_27: -964258576917890757
+      02_shadow_bat_spritesheet_128x128_28: 7989165042295722286
+      02_shadow_bat_spritesheet_128x128_29: -8547732537238581743
+      02_shadow_bat_spritesheet_128x128_3: 5622440556805163703
+      02_shadow_bat_spritesheet_128x128_30: 7322264124814892713
+      02_shadow_bat_spritesheet_128x128_31: -2144892127601442505
+      02_shadow_bat_spritesheet_128x128_32: 8965343740546529670
+      02_shadow_bat_spritesheet_128x128_33: 7365402491907168153
+      02_shadow_bat_spritesheet_128x128_34: -6951065495188136841
+      02_shadow_bat_spritesheet_128x128_35: -5493455445245996458
+      02_shadow_bat_spritesheet_128x128_36: 3015896319664414640
+      02_shadow_bat_spritesheet_128x128_37: -5889779913998125771
+      02_shadow_bat_spritesheet_128x128_38: 7013711699445536611
+      02_shadow_bat_spritesheet_128x128_39: 8357789722571646047
+      02_shadow_bat_spritesheet_128x128_4: 7355804669118252109
+      02_shadow_bat_spritesheet_128x128_40: -7191625495644028600
+      02_shadow_bat_spritesheet_128x128_41: 6806023477760556483
+      02_shadow_bat_spritesheet_128x128_42: 4188074517106483899
+      02_shadow_bat_spritesheet_128x128_43: 5925162687772845651
+      02_shadow_bat_spritesheet_128x128_44: 1685622025556156200
+      02_shadow_bat_spritesheet_128x128_45: -6780573536484186187
+      02_shadow_bat_spritesheet_128x128_46: -6168067457222084066
+      02_shadow_bat_spritesheet_128x128_47: 3190941069151611871
+      02_shadow_bat_spritesheet_128x128_48: 3868908655064561937
+      02_shadow_bat_spritesheet_128x128_49: 404039415072017005
+      02_shadow_bat_spritesheet_128x128_5: -1884886457843073327
+      02_shadow_bat_spritesheet_128x128_50: -2791512700041099286
+      02_shadow_bat_spritesheet_128x128_51: 3404051739877588269
+      02_shadow_bat_spritesheet_128x128_52: 5872021847765123161
+      02_shadow_bat_spritesheet_128x128_53: -4486915224727266535
+      02_shadow_bat_spritesheet_128x128_54: 6087128799229243236
+      02_shadow_bat_spritesheet_128x128_55: -7572761695563108189
+      02_shadow_bat_spritesheet_128x128_56: -5829035165404568026
+      02_shadow_bat_spritesheet_128x128_57: 6173753206541776520
+      02_shadow_bat_spritesheet_128x128_58: -8835988542432563294
+      02_shadow_bat_spritesheet_128x128_59: -7365879449713031484
+      02_shadow_bat_spritesheet_128x128_6: 515270941304574820
+      02_shadow_bat_spritesheet_128x128_60: -9201851118374550694
+      02_shadow_bat_spritesheet_128x128_61: -7244700269759834591
+      02_shadow_bat_spritesheet_128x128_62: 7410807360839885396
+      02_shadow_bat_spritesheet_128x128_63: -6970186802388390496
+      02_shadow_bat_spritesheet_128x128_64: 483199886240120004
+      02_shadow_bat_spritesheet_128x128_65: -3375169873357410905
+      02_shadow_bat_spritesheet_128x128_66: -924966881096089479
+      02_shadow_bat_spritesheet_128x128_67: 808008543745661914
+      02_shadow_bat_spritesheet_128x128_68: 1660981867255016923
+      02_shadow_bat_spritesheet_128x128_69: -4959233317666566875
+      02_shadow_bat_spritesheet_128x128_7: 5969267873781630421
+      02_shadow_bat_spritesheet_128x128_70: 6611067665858635680
+      02_shadow_bat_spritesheet_128x128_71: 5845851251993019253
+      02_shadow_bat_spritesheet_128x128_72: 3073542525140142530
+      02_shadow_bat_spritesheet_128x128_73: -328224731731840218
+      02_shadow_bat_spritesheet_128x128_74: 4214658669075258899
+      02_shadow_bat_spritesheet_128x128_75: 4725005560190968493
+      02_shadow_bat_spritesheet_128x128_76: 560159806427467630
+      02_shadow_bat_spritesheet_128x128_77: 8133467060513951829
+      02_shadow_bat_spritesheet_128x128_78: 6003840815074469357
+      02_shadow_bat_spritesheet_128x128_79: -4812475510926905870
+      02_shadow_bat_spritesheet_128x128_8: 6530847464477086089
+      02_shadow_bat_spritesheet_128x128_80: -6642496299292471572
+      02_shadow_bat_spritesheet_128x128_81: 1585921797361414648
+      02_shadow_bat_spritesheet_128x128_82: -2916801617449338174
+      02_shadow_bat_spritesheet_128x128_83: -4410893497993900052
+      02_shadow_bat_spritesheet_128x128_84: 7936317084086898356
+      02_shadow_bat_spritesheet_128x128_85: -8224867585476847242
+      02_shadow_bat_spritesheet_128x128_86: 2837543596654109696
+      02_shadow_bat_spritesheet_128x128_87: -7739520069406190716
+      02_shadow_bat_spritesheet_128x128_88: 3740990034180986973
+      02_shadow_bat_spritesheet_128x128_89: 8810942466834891694
+      02_shadow_bat_spritesheet_128x128_9: 8378642118530323620
+      02_shadow_bat_spritesheet_128x128_90: -7714953333871994132
+      02_shadow_bat_spritesheet_128x128_91: 2186688955493106383
+      02_shadow_bat_spritesheet_128x128_92: 8234849156917696466
+      02_shadow_bat_spritesheet_128x128_93: 7980659012873769154
+      02_shadow_bat_spritesheet_128x128_94: -9080653810001661877
+      02_shadow_bat_spritesheet_128x128_95: 4043589356439451522
+      02_shadow_bat_spritesheet_128x128_96: 561913613396442904
+      02_shadow_bat_spritesheet_128x128_97: -5726295171356249239
+      02_shadow_bat_spritesheet_128x128_98: -6743625158313254029
+      02_shadow_bat_spritesheet_128x128_99: 8752585395927632686
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

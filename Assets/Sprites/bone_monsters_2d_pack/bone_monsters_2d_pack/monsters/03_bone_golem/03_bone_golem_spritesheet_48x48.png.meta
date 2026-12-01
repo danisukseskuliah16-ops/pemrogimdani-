@@ -1,0 +1,2056 @@
+fileFormatVersion: 2
+guid: 5d6f9a524204d4d46a5e451a3840ba36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1262530134085816716
+    second: 03_bone_golem_spritesheet_48x48_0
+  - first:
+      213: -948463659576559793
+    second: 03_bone_golem_spritesheet_48x48_1
+  - first:
+      213: 8696161516247033393
+    second: 03_bone_golem_spritesheet_48x48_2
+  - first:
+      213: -5178160974769709423
+    second: 03_bone_golem_spritesheet_48x48_3
+  - first:
+      213: 6494988808542905688
+    second: 03_bone_golem_spritesheet_48x48_4
+  - first:
+      213: 5863679021627584363
+    second: 03_bone_golem_spritesheet_48x48_5
+  - first:
+      213: 7466854560962218675
+    second: 03_bone_golem_spritesheet_48x48_6
+  - first:
+      213: 7937220050742048267
+    second: 03_bone_golem_spritesheet_48x48_7
+  - first:
+      213: 7630098488318313864
+    second: 03_bone_golem_spritesheet_48x48_8
+  - first:
+      213: -4061208624809767657
+    second: 03_bone_golem_spritesheet_48x48_9
+  - first:
+      213: -4669744364810176776
+    second: 03_bone_golem_spritesheet_48x48_10
+  - first:
+      213: 1365771346957037847
+    second: 03_bone_golem_spritesheet_48x48_11
+  - first:
+      213: 2661875949881082186
+    second: 03_bone_golem_spritesheet_48x48_12
+  - first:
+      213: 5664616984168372502
+    second: 03_bone_golem_spritesheet_48x48_13
+  - first:
+      213: -5938234135233575360
+    second: 03_bone_golem_spritesheet_48x48_14
+  - first:
+      213: 318953007493658313
+    second: 03_bone_golem_spritesheet_48x48_15
+  - first:
+      213: 747049372727115051
+    second: 03_bone_golem_spritesheet_48x48_16
+  - first:
+      213: 2249918646644295366
+    second: 03_bone_golem_spritesheet_48x48_17
+  - first:
+      213: 5034163566826588456
+    second: 03_bone_golem_spritesheet_48x48_18
+  - first:
+      213: 8782138380597321144
+    second: 03_bone_golem_spritesheet_48x48_19
+  - first:
+      213: -7243146237396993108
+    second: 03_bone_golem_spritesheet_48x48_20
+  - first:
+      213: 7748720962012292694
+    second: 03_bone_golem_spritesheet_48x48_21
+  - first:
+      213: -4607027828759116012
+    second: 03_bone_golem_spritesheet_48x48_22
+  - first:
+      213: 4343995085891436492
+    second: 03_bone_golem_spritesheet_48x48_23
+  - first:
+      213: -4157523445181072336
+    second: 03_bone_golem_spritesheet_48x48_24
+  - first:
+      213: -277130941626790835
+    second: 03_bone_golem_spritesheet_48x48_25
+  - first:
+      213: -691313806960540448
+    second: 03_bone_golem_spritesheet_48x48_26
+  - first:
+      213: -1368652998602178761
+    second: 03_bone_golem_spritesheet_48x48_27
+  - first:
+      213: -3174505323447923590
+    second: 03_bone_golem_spritesheet_48x48_28
+  - first:
+      213: 5449961247129101910
+    second: 03_bone_golem_spritesheet_48x48_29
+  - first:
+      213: -8191951986021774028
+    second: 03_bone_golem_spritesheet_48x48_30
+  - first:
+      213: -7493501400007988162
+    second: 03_bone_golem_spritesheet_48x48_31
+  - first:
+      213: 2275343626642302510
+    second: 03_bone_golem_spritesheet_48x48_32
+  - first:
+      213: 5065292936365367531
+    second: 03_bone_golem_spritesheet_48x48_33
+  - first:
+      213: -7023321403443634941
+    second: 03_bone_golem_spritesheet_48x48_34
+  - first:
+      213: 2301517464904741010
+    second: 03_bone_golem_spritesheet_48x48_35
+  - first:
+      213: 8125383536435322556
+    second: 03_bone_golem_spritesheet_48x48_36
+  - first:
+      213: 1768214158112068181
+    second: 03_bone_golem_spritesheet_48x48_37
+  - first:
+      213: -7227406709874995117
+    second: 03_bone_golem_spritesheet_48x48_38
+  - first:
+      213: 8100182960903250766
+    second: 03_bone_golem_spritesheet_48x48_39
+  - first:
+      213: -731288036807884038
+    second: 03_bone_golem_spritesheet_48x48_40
+  - first:
+      213: -7829274941544845644
+    second: 03_bone_golem_spritesheet_48x48_41
+  - first:
+      213: -2933078363547642131
+    second: 03_bone_golem_spritesheet_48x48_42
+  - first:
+      213: 5586415335860175925
+    second: 03_bone_golem_spritesheet_48x48_43
+  - first:
+      213: -4558048360187376038
+    second: 03_bone_golem_spritesheet_48x48_44
+  - first:
+      213: 3841304863792499444
+    second: 03_bone_golem_spritesheet_48x48_45
+  - first:
+      213: 5178792555324232277
+    second: 03_bone_golem_spritesheet_48x48_46
+  - first:
+      213: -380404390635710789
+    second: 03_bone_golem_spritesheet_48x48_47
+  - first:
+      213: 2934689420935766813
+    second: 03_bone_golem_spritesheet_48x48_48
+  - first:
+      213: 8621378808882446416
+    second: 03_bone_golem_spritesheet_48x48_49
+  - first:
+      213: 581992806957765937
+    second: 03_bone_golem_spritesheet_48x48_50
+  - first:
+      213: -575270086495539986
+    second: 03_bone_golem_spritesheet_48x48_51
+  - first:
+      213: -1151334360310922897
+    second: 03_bone_golem_spritesheet_48x48_52
+  - first:
+      213: 5775803235020812660
+    second: 03_bone_golem_spritesheet_48x48_53
+  - first:
+      213: -5265923084826052725
+    second: 03_bone_golem_spritesheet_48x48_54
+  - first:
+      213: -4711305836563533949
+    second: 03_bone_golem_spritesheet_48x48_55
+  - first:
+      213: -4244103121783554454
+    second: 03_bone_golem_spritesheet_48x48_56
+  - first:
+      213: 2497506531780662264
+    second: 03_bone_golem_spritesheet_48x48_57
+  - first:
+      213: -3493355384278537011
+    second: 03_bone_golem_spritesheet_48x48_58
+  - first:
+      213: 1006670220626525369
+    second: 03_bone_golem_spritesheet_48x48_59
+  - first:
+      213: -4661804674454599930
+    second: 03_bone_golem_spritesheet_48x48_60
+  - first:
+      213: -6144745896694905226
+    second: 03_bone_golem_spritesheet_48x48_61
+  - first:
+      213: 1295131046591584141
+    second: 03_bone_golem_spritesheet_48x48_62
+  - first:
+      213: -3377148750822661491
+    second: 03_bone_golem_spritesheet_48x48_63
+  - first:
+      213: -8850001447198953855
+    second: 03_bone_golem_spritesheet_48x48_64
+  - first:
+      213: -6653366621408558646
+    second: 03_bone_golem_spritesheet_48x48_65
+  - first:
+      213: -8778672091358939953
+    second: 03_bone_golem_spritesheet_48x48_66
+  - first:
+      213: -749667794323833533
+    second: 03_bone_golem_spritesheet_48x48_67
+  - first:
+      213: 7695208289484548912
+    second: 03_bone_golem_spritesheet_48x48_68
+  - first:
+      213: 5964809178817002467
+    second: 03_bone_golem_spritesheet_48x48_69
+  - first:
+      213: -7233036251392101994
+    second: 03_bone_golem_spritesheet_48x48_70
+  - first:
+      213: 5456579444635038652
+    second: 03_bone_golem_spritesheet_48x48_71
+  - first:
+      213: 2957922336300447698
+    second: 03_bone_golem_spritesheet_48x48_72
+  - first:
+      213: 2162333006670213673
+    second: 03_bone_golem_spritesheet_48x48_73
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 436
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c815960c778658110800000000000000
+      internalID: 1262530134085816716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 436
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f477298a35166d2f0800000000000000
+      internalID: -948463659576559793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 436
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136a35523d8fea870800000000000000
+      internalID: 8696161516247033393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 436
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e9f0d470a7328b0800000000000000
+      internalID: -5178160974769709423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 388
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8556651d8e5d22a50800000000000000
+      internalID: 6494988808542905688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 388
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fa509c009ff5150800000000000000
+      internalID: 5863679021627584363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 388
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba88af79a89f9760800000000000000
+      internalID: 7466854560962218675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 388
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06769c359ba62e60800000000000000
+      internalID: 7937220050742048267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 340
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885457d262e83e960800000000000000
+      internalID: 7630098488318313864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71d067fd540b3a7c0800000000000000
+      internalID: -4061208624809767657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 345
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f67b97dd3cb13fb0800000000000000
+      internalID: -4669744364810176776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711f7cbcdc134f210800000000000000
+      internalID: 1365771346957037847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 344
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4141dcb212e0f420800000000000000
+      internalID: 2661875949881082186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 340
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619100a7223cc9e40800000000000000
+      internalID: 5664616984168372502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046cd402487279da0800000000000000
+      internalID: -5938234135233575360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 345
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c6b3b702162d6400800000000000000
+      internalID: 318953007493658313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 340
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2df31b427d0e5a00800000000000000
+      internalID: 747049372727115051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 344
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6c2caa611593f10800000000000000
+      internalID: 2249918646644295366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 292
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82989e58711fcd540800000000000000
+      internalID: 5034163566826588456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 297
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdd3dfc35c60e970800000000000000
+      internalID: 8782138380597321144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cabbeb77fdc2b7b90800000000000000
+      internalID: -7243146237396993108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 296
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656ad5419acf88b60800000000000000
+      internalID: 7748720962012292694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417497c499c8010c0800000000000000
+      internalID: -4607027828759116012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 292
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccff990e388f84c30800000000000000
+      internalID: 4343995085891436492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 297
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cbf9044728d46c0800000000000000
+      internalID: -4157523445181072336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4cc01c70ee672cf0800000000000000
+      internalID: -277130941626790835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 296
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e44bcb51c5f766f0800000000000000
+      internalID: -691313806960540448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 292
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73f3b856951910de0800000000000000
+      internalID: -1368652998602178761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 244
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ccc424a34e1f3d0800000000000000
+      internalID: -3174505323447923590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 244
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65666ce01e622ab40800000000000000
+      internalID: 5449961247129101910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 254
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dcd105217505e80800000000000000
+      internalID: -8191951986021774028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 244
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ca1a0dd2cb10890800000000000000
+      internalID: -7493501400007988162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 244
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26a6ff19f4a39f10800000000000000
+      internalID: 2275343626642302510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 244
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be06a5ba6198b4640800000000000000
+      internalID: 5065292936365367531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 244
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d185c0566288e90800000000000000
+      internalID: -7023321403443634941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 196
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 290310cb0f1a0ff10800000000000000
+      internalID: 2301517464904741010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 206
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbed809b64923c070800000000000000
+      internalID: 8125383536435322556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 196
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552161d8865f98810800000000000000
+      internalID: 1768214158112068181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 196
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35050aac3e713bb90800000000000000
+      internalID: -7227406709874995117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 196
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e436f408c71a96070800000000000000
+      internalID: 8100182960903250766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 196
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2c291b761f9d5f0800000000000000
+      internalID: -731288036807884038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 196
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be2a540ce3d85390800000000000000
+      internalID: -7829274941544845644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 148
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6db5ab4cc9b47d0800000000000000
+      internalID: -2933078363547642131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 158
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5348dbd562fe68d40800000000000000
+      internalID: 5586415335860175925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 148
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ecafd7a2f8eb0c0800000000000000
+      internalID: -4558048360187376038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 158
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fa0558eb6e0f4530800000000000000
+      internalID: 3841304863792499444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 148
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552d9810464ced740800000000000000
+      internalID: 5178792555324232277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 158
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6d821e83888baf0800000000000000
+      internalID: -380404390635710789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 148
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1329fcca7c1ab820800000000000000
+      internalID: 2934689420935766813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 158
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050c481495a45a770800000000000000
+      internalID: 8621378808882446416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 148
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135dc88df57a31800800000000000000
+      internalID: 581992806957765937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 148
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec668c77ea3408f0800000000000000
+      internalID: -575270086495539986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 100
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6147f3df73a500f0800000000000000
+      internalID: -1151334360310922897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 110
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471b7f3d076c72050800000000000000
+      internalID: 5775803235020812660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 100
+        width: 25
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87f96abadeabe6b0800000000000000
+      internalID: -5265923084826052725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 110
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38fe76f9d441e9eb0800000000000000
+      internalID: -4711305836563533949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_56
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 100
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ef6fb62bae915c0800000000000000
+      internalID: -4244103121783554454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_57
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 100
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3110355fce8a220800000000000000
+      internalID: 2497506531780662264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_58
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 110
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc21ed59cb158fc0800000000000000
+      internalID: -3493355384278537011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_59
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 100
+        width: 34
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc786a6b3968fd00800000000000000
+      internalID: 1006670220626525369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_60
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 110
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607c0ee0951fd4fb0800000000000000
+      internalID: -4661804674454599930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_61
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 100
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6760678c92a79baa0800000000000000
+      internalID: -6144745896694905226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_62
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 52
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87dba133da39f110800000000000000
+      internalID: 1295131046591584141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_63
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 52
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82af81aa15f121d0800000000000000
+      internalID: -3377148750822661491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_64
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 52
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e6306b29a7e2580800000000000000
+      internalID: -8850001447198953855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_65
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac180821f4e7aa3a0800000000000000
+      internalID: -6653366621408558646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_66
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc43aea8e34eb2680800000000000000
+      internalID: -8778672091358939953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_67
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 52
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34df6cbec15a895f0800000000000000
+      internalID: -749667794323833533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_68
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 4
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b2e571b2fdaca60800000000000000
+      internalID: 7695208289484548912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_69
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 4
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb7060685247c250800000000000000
+      internalID: 5964809178817002467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_70
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 4
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69130440ad71f9b90800000000000000
+      internalID: -7233036251392101994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_71
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb37b2e381aa9bb40800000000000000
+      internalID: 5456579444635038652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_72
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7b16071b6ac0920800000000000000
+      internalID: 2957922336300447698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 03_bone_golem_spritesheet_48x48_73
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 4
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9223eacb966220e10800000000000000
+      internalID: 2162333006670213673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      03_bone_golem_spritesheet_48x48_0: 1262530134085816716
+      03_bone_golem_spritesheet_48x48_1: -948463659576559793
+      03_bone_golem_spritesheet_48x48_10: -4669744364810176776
+      03_bone_golem_spritesheet_48x48_11: 1365771346957037847
+      03_bone_golem_spritesheet_48x48_12: 2661875949881082186
+      03_bone_golem_spritesheet_48x48_13: 5664616984168372502
+      03_bone_golem_spritesheet_48x48_14: -5938234135233575360
+      03_bone_golem_spritesheet_48x48_15: 318953007493658313
+      03_bone_golem_spritesheet_48x48_16: 747049372727115051
+      03_bone_golem_spritesheet_48x48_17: 2249918646644295366
+      03_bone_golem_spritesheet_48x48_18: 5034163566826588456
+      03_bone_golem_spritesheet_48x48_19: 8782138380597321144
+      03_bone_golem_spritesheet_48x48_2: 8696161516247033393
+      03_bone_golem_spritesheet_48x48_20: -7243146237396993108
+      03_bone_golem_spritesheet_48x48_21: 7748720962012292694
+      03_bone_golem_spritesheet_48x48_22: -4607027828759116012
+      03_bone_golem_spritesheet_48x48_23: 4343995085891436492
+      03_bone_golem_spritesheet_48x48_24: -4157523445181072336
+      03_bone_golem_spritesheet_48x48_25: -277130941626790835
+      03_bone_golem_spritesheet_48x48_26: -691313806960540448
+      03_bone_golem_spritesheet_48x48_27: -1368652998602178761
+      03_bone_golem_spritesheet_48x48_28: -3174505323447923590
+      03_bone_golem_spritesheet_48x48_29: 5449961247129101910
+      03_bone_golem_spritesheet_48x48_3: -5178160974769709423
+      03_bone_golem_spritesheet_48x48_30: -8191951986021774028
+      03_bone_golem_spritesheet_48x48_31: -7493501400007988162
+      03_bone_golem_spritesheet_48x48_32: 2275343626642302510
+      03_bone_golem_spritesheet_48x48_33: 5065292936365367531
+      03_bone_golem_spritesheet_48x48_34: -7023321403443634941
+      03_bone_golem_spritesheet_48x48_35: 2301517464904741010
+      03_bone_golem_spritesheet_48x48_36: 8125383536435322556
+      03_bone_golem_spritesheet_48x48_37: 1768214158112068181
+      03_bone_golem_spritesheet_48x48_38: -7227406709874995117
+      03_bone_golem_spritesheet_48x48_39: 8100182960903250766
+      03_bone_golem_spritesheet_48x48_4: 6494988808542905688
+      03_bone_golem_spritesheet_48x48_40: -731288036807884038
+      03_bone_golem_spritesheet_48x48_41: -7829274941544845644
+      03_bone_golem_spritesheet_48x48_42: -2933078363547642131
+      03_bone_golem_spritesheet_48x48_43: 5586415335860175925
+      03_bone_golem_spritesheet_48x48_44: -4558048360187376038
+      03_bone_golem_spritesheet_48x48_45: 3841304863792499444
+      03_bone_golem_spritesheet_48x48_46: 5178792555324232277
+      03_bone_golem_spritesheet_48x48_47: -380404390635710789
+      03_bone_golem_spritesheet_48x48_48: 2934689420935766813
+      03_bone_golem_spritesheet_48x48_49: 8621378808882446416
+      03_bone_golem_spritesheet_48x48_5: 5863679021627584363
+      03_bone_golem_spritesheet_48x48_50: 581992806957765937
+      03_bone_golem_spritesheet_48x48_51: -575270086495539986
+      03_bone_golem_spritesheet_48x48_52: -1151334360310922897
+      03_bone_golem_spritesheet_48x48_53: 5775803235020812660
+      03_bone_golem_spritesheet_48x48_54: -5265923084826052725
+      03_bone_golem_spritesheet_48x48_55: -4711305836563533949
+      03_bone_golem_spritesheet_48x48_56: -4244103121783554454
+      03_bone_golem_spritesheet_48x48_57: 2497506531780662264
+      03_bone_golem_spritesheet_48x48_58: -3493355384278537011
+      03_bone_golem_spritesheet_48x48_59: 1006670220626525369
+      03_bone_golem_spritesheet_48x48_6: 7466854560962218675
+      03_bone_golem_spritesheet_48x48_60: -4661804674454599930
+      03_bone_golem_spritesheet_48x48_61: -6144745896694905226
+      03_bone_golem_spritesheet_48x48_62: 1295131046591584141
+      03_bone_golem_spritesheet_48x48_63: -3377148750822661491
+      03_bone_golem_spritesheet_48x48_64: -8850001447198953855
+      03_bone_golem_spritesheet_48x48_65: -6653366621408558646
+      03_bone_golem_spritesheet_48x48_66: -8778672091358939953
+      03_bone_golem_spritesheet_48x48_67: -749667794323833533
+      03_bone_golem_spritesheet_48x48_68: 7695208289484548912
+      03_bone_golem_spritesheet_48x48_69: 5964809178817002467
+      03_bone_golem_spritesheet_48x48_7: 7937220050742048267
+      03_bone_golem_spritesheet_48x48_70: -7233036251392101994
+      03_bone_golem_spritesheet_48x48_71: 5456579444635038652
+      03_bone_golem_spritesheet_48x48_72: 2957922336300447698
+      03_bone_golem_spritesheet_48x48_73: 2162333006670213673
+      03_bone_golem_spritesheet_48x48_8: 7630098488318313864
+      03_bone_golem_spritesheet_48x48_9: -4061208624809767657
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

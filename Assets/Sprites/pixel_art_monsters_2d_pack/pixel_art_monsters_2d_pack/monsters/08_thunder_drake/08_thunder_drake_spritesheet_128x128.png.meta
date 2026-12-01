@@ -1,0 +1,2758 @@
+fileFormatVersion: 2
+guid: 3f0dbe844653d9e4e81fae73dc9146a5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -623719212815159062
+    second: 08_thunder_drake_spritesheet_128x128_0
+  - first:
+      213: 3688065320195703437
+    second: 08_thunder_drake_spritesheet_128x128_1
+  - first:
+      213: -4148927808143559965
+    second: 08_thunder_drake_spritesheet_128x128_2
+  - first:
+      213: 6961373153247621084
+    second: 08_thunder_drake_spritesheet_128x128_3
+  - first:
+      213: 7971626930272817926
+    second: 08_thunder_drake_spritesheet_128x128_4
+  - first:
+      213: 5572307044465060532
+    second: 08_thunder_drake_spritesheet_128x128_5
+  - first:
+      213: 3761013921699315118
+    second: 08_thunder_drake_spritesheet_128x128_6
+  - first:
+      213: 5123404610852505993
+    second: 08_thunder_drake_spritesheet_128x128_7
+  - first:
+      213: -5258086513494456344
+    second: 08_thunder_drake_spritesheet_128x128_8
+  - first:
+      213: 6903792821370705049
+    second: 08_thunder_drake_spritesheet_128x128_9
+  - first:
+      213: 770162174878944694
+    second: 08_thunder_drake_spritesheet_128x128_10
+  - first:
+      213: -2689864975551160388
+    second: 08_thunder_drake_spritesheet_128x128_11
+  - first:
+      213: 8979395031545257291
+    second: 08_thunder_drake_spritesheet_128x128_12
+  - first:
+      213: -3077838295112935233
+    second: 08_thunder_drake_spritesheet_128x128_13
+  - first:
+      213: 1333179271226613089
+    second: 08_thunder_drake_spritesheet_128x128_14
+  - first:
+      213: -2847384809857027185
+    second: 08_thunder_drake_spritesheet_128x128_15
+  - first:
+      213: 6456829024808326254
+    second: 08_thunder_drake_spritesheet_128x128_16
+  - first:
+      213: -3468635230658268019
+    second: 08_thunder_drake_spritesheet_128x128_17
+  - first:
+      213: 665980304318092661
+    second: 08_thunder_drake_spritesheet_128x128_18
+  - first:
+      213: -4656104702526015290
+    second: 08_thunder_drake_spritesheet_128x128_19
+  - first:
+      213: 6592865961088555439
+    second: 08_thunder_drake_spritesheet_128x128_20
+  - first:
+      213: -5490998546050546939
+    second: 08_thunder_drake_spritesheet_128x128_21
+  - first:
+      213: -3419489280738264373
+    second: 08_thunder_drake_spritesheet_128x128_22
+  - first:
+      213: -2415781070811910179
+    second: 08_thunder_drake_spritesheet_128x128_23
+  - first:
+      213: 2509414466240426348
+    second: 08_thunder_drake_spritesheet_128x128_24
+  - first:
+      213: 6259439251550165999
+    second: 08_thunder_drake_spritesheet_128x128_25
+  - first:
+      213: -1981673866809477930
+    second: 08_thunder_drake_spritesheet_128x128_26
+  - first:
+      213: 5275126544995708026
+    second: 08_thunder_drake_spritesheet_128x128_27
+  - first:
+      213: -9050456707350064666
+    second: 08_thunder_drake_spritesheet_128x128_28
+  - first:
+      213: -1259876440229527164
+    second: 08_thunder_drake_spritesheet_128x128_29
+  - first:
+      213: -6396585327911985917
+    second: 08_thunder_drake_spritesheet_128x128_30
+  - first:
+      213: -6441878046475897013
+    second: 08_thunder_drake_spritesheet_128x128_31
+  - first:
+      213: 2457373321071231170
+    second: 08_thunder_drake_spritesheet_128x128_32
+  - first:
+      213: 8877055611301619609
+    second: 08_thunder_drake_spritesheet_128x128_33
+  - first:
+      213: 3988655560888638382
+    second: 08_thunder_drake_spritesheet_128x128_34
+  - first:
+      213: 7049634122078832397
+    second: 08_thunder_drake_spritesheet_128x128_35
+  - first:
+      213: 8611342345095891595
+    second: 08_thunder_drake_spritesheet_128x128_36
+  - first:
+      213: -7399447311984496202
+    second: 08_thunder_drake_spritesheet_128x128_37
+  - first:
+      213: -4332373524329729173
+    second: 08_thunder_drake_spritesheet_128x128_38
+  - first:
+      213: 8331462816982371872
+    second: 08_thunder_drake_spritesheet_128x128_39
+  - first:
+      213: 1273141667710195534
+    second: 08_thunder_drake_spritesheet_128x128_40
+  - first:
+      213: 745274644926481112
+    second: 08_thunder_drake_spritesheet_128x128_41
+  - first:
+      213: -4849040016464913349
+    second: 08_thunder_drake_spritesheet_128x128_42
+  - first:
+      213: -2009747676190955435
+    second: 08_thunder_drake_spritesheet_128x128_43
+  - first:
+      213: -4131625135124993412
+    second: 08_thunder_drake_spritesheet_128x128_44
+  - first:
+      213: -8887325591151754976
+    second: 08_thunder_drake_spritesheet_128x128_45
+  - first:
+      213: 681171552524384157
+    second: 08_thunder_drake_spritesheet_128x128_46
+  - first:
+      213: 4744666993688777354
+    second: 08_thunder_drake_spritesheet_128x128_47
+  - first:
+      213: -8847287098931288012
+    second: 08_thunder_drake_spritesheet_128x128_48
+  - first:
+      213: 2096841844319823267
+    second: 08_thunder_drake_spritesheet_128x128_49
+  - first:
+      213: 881046842428472916
+    second: 08_thunder_drake_spritesheet_128x128_50
+  - first:
+      213: 4364607422343425816
+    second: 08_thunder_drake_spritesheet_128x128_51
+  - first:
+      213: -3969704455545489171
+    second: 08_thunder_drake_spritesheet_128x128_52
+  - first:
+      213: -5940681991341428673
+    second: 08_thunder_drake_spritesheet_128x128_53
+  - first:
+      213: -7023999633868630456
+    second: 08_thunder_drake_spritesheet_128x128_54
+  - first:
+      213: -3813668407428148916
+    second: 08_thunder_drake_spritesheet_128x128_55
+  - first:
+      213: 1217890041990680754
+    second: 08_thunder_drake_spritesheet_128x128_56
+  - first:
+      213: -3092803142173739382
+    second: 08_thunder_drake_spritesheet_128x128_57
+  - first:
+      213: 652451626098916225
+    second: 08_thunder_drake_spritesheet_128x128_58
+  - first:
+      213: -3215130149552668834
+    second: 08_thunder_drake_spritesheet_128x128_59
+  - first:
+      213: -6125586709955376184
+    second: 08_thunder_drake_spritesheet_128x128_60
+  - first:
+      213: -3356893560231448708
+    second: 08_thunder_drake_spritesheet_128x128_61
+  - first:
+      213: 4453031326990960918
+    second: 08_thunder_drake_spritesheet_128x128_62
+  - first:
+      213: 2161651441480137296
+    second: 08_thunder_drake_spritesheet_128x128_63
+  - first:
+      213: -2231599026133403465
+    second: 08_thunder_drake_spritesheet_128x128_64
+  - first:
+      213: 1562637170521960854
+    second: 08_thunder_drake_spritesheet_128x128_65
+  - first:
+      213: -5449249120061088648
+    second: 08_thunder_drake_spritesheet_128x128_66
+  - first:
+      213: 6237848443964547268
+    second: 08_thunder_drake_spritesheet_128x128_67
+  - first:
+      213: -4354060293102667484
+    second: 08_thunder_drake_spritesheet_128x128_68
+  - first:
+      213: 5874166968000903491
+    second: 08_thunder_drake_spritesheet_128x128_69
+  - first:
+      213: 6731583948933555443
+    second: 08_thunder_drake_spritesheet_128x128_70
+  - first:
+      213: 5760543566260021891
+    second: 08_thunder_drake_spritesheet_128x128_71
+  - first:
+      213: 9120978022361660608
+    second: 08_thunder_drake_spritesheet_128x128_72
+  - first:
+      213: 6704120065125912048
+    second: 08_thunder_drake_spritesheet_128x128_73
+  - first:
+      213: 7411898386916066161
+    second: 08_thunder_drake_spritesheet_128x128_74
+  - first:
+      213: -5672335110398752619
+    second: 08_thunder_drake_spritesheet_128x128_75
+  - first:
+      213: -2480255473059188178
+    second: 08_thunder_drake_spritesheet_128x128_76
+  - first:
+      213: 477607105284748444
+    second: 08_thunder_drake_spritesheet_128x128_77
+  - first:
+      213: 8514129208351696603
+    second: 08_thunder_drake_spritesheet_128x128_78
+  - first:
+      213: 6518565176849238760
+    second: 08_thunder_drake_spritesheet_128x128_79
+  - first:
+      213: 7824206864107099769
+    second: 08_thunder_drake_spritesheet_128x128_80
+  - first:
+      213: -2355192963020220951
+    second: 08_thunder_drake_spritesheet_128x128_81
+  - first:
+      213: -7036746595336415414
+    second: 08_thunder_drake_spritesheet_128x128_82
+  - first:
+      213: 517944695275253428
+    second: 08_thunder_drake_spritesheet_128x128_83
+  - first:
+      213: 8991095443538999172
+    second: 08_thunder_drake_spritesheet_128x128_84
+  - first:
+      213: -2495284926126050403
+    second: 08_thunder_drake_spritesheet_128x128_85
+  - first:
+      213: 28222293551018611
+    second: 08_thunder_drake_spritesheet_128x128_86
+  - first:
+      213: 4022195551917110248
+    second: 08_thunder_drake_spritesheet_128x128_87
+  - first:
+      213: 4908923754837044851
+    second: 08_thunder_drake_spritesheet_128x128_88
+  - first:
+      213: 2040382704891359888
+    second: 08_thunder_drake_spritesheet_128x128_89
+  - first:
+      213: -51425013224194274
+    second: 08_thunder_drake_spritesheet_128x128_90
+  - first:
+      213: -8715426472734664343
+    second: 08_thunder_drake_spritesheet_128x128_91
+  - first:
+      213: -7166411562605772789
+    second: 08_thunder_drake_spritesheet_128x128_92
+  - first:
+      213: -808119001977792154
+    second: 08_thunder_drake_spritesheet_128x128_93
+  - first:
+      213: -3373298732052615848
+    second: 08_thunder_drake_spritesheet_128x128_94
+  - first:
+      213: 727940589961420457
+    second: 08_thunder_drake_spritesheet_128x128_95
+  - first:
+      213: -562251046203750839
+    second: 08_thunder_drake_spritesheet_128x128_96
+  - first:
+      213: 5016733297379582776
+    second: 08_thunder_drake_spritesheet_128x128_97
+  - first:
+      213: -1851423035261149840
+    second: 08_thunder_drake_spritesheet_128x128_98
+  - first:
+      213: -5429900819672931022
+    second: 08_thunder_drake_spritesheet_128x128_99
+  - first:
+      213: 6382937388094111625
+    second: 08_thunder_drake_spritesheet_128x128_100
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 807
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae0f0983eaa1857f0800000000000000
+      internalID: -623719212815159062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 799
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82c3b65ed3ae2330800000000000000
+      internalID: 3688065320195703437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 803
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e2fcd4f32c0c66c0800000000000000
+      internalID: -4148927808143559965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 803
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdfe34cfff3cb9060800000000000000
+      internalID: 6961373153247621084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 779
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60359d42578e0ae60800000000000000
+      internalID: 7971626930272817926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 779
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba2fbccbbfc45d40800000000000000
+      internalID: 5572307044465060532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 779
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eadbf2e2c3ec13430800000000000000
+      internalID: 3761013921699315118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 779
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989467e395df91740800000000000000
+      internalID: 5123404610852505993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 679
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e704ecac268707b0800000000000000
+      internalID: -5258086513494456344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 683
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99451b04ef23fcf50800000000000000
+      internalID: 6903792821370705049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 683
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd0a15ea6a20ba00800000000000000
+      internalID: 770162174878944694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 675
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf12866e0eabaad0800000000000000
+      internalID: -2689864975551160388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 687
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d9921d4383d9c70800000000000000
+      internalID: 8979395031545257291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 679
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb813bfa0625945d0800000000000000
+      internalID: -3077838295112935233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 651
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d5063db77608210800000000000000
+      internalID: 1333179271226613089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 651
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83f0adf99e0c78d0800000000000000
+      internalID: -2847384809857027185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 651
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64d12fc9c34b9950800000000000000
+      internalID: 6456829024808326254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 651
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d847535a2aeecdfc0800000000000000
+      internalID: -3468635230658268019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 651
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575594aee890e3900800000000000000
+      internalID: 665980304318092661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 651
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c839e03171326fb0800000000000000
+      internalID: -4656104702526015290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 551
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9927e39a09e7b50800000000000000
+      internalID: 6592865961088555439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 555
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50388783aed0cc3b0800000000000000
+      internalID: -5490998546050546939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 555
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaf65ccd988b80d0800000000000000
+      internalID: -3419489280738264373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 547
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfa42b5aeb697ed0800000000000000
+      internalID: -2415781070811910179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 559
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61bc7e592b33d220800000000000000
+      internalID: 2509414466240426348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 551
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: febd8c9d5defdd650800000000000000
+      internalID: 6259439251550165999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 523
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d475241e1eaf74e0800000000000000
+      internalID: -1981673866809477930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 523
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ce3b3d4a3053940800000000000000
+      internalID: 5275126544995708026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 523
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e119577391566280800000000000000
+      internalID: -9050456707350064666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 523
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4814c3f7d05048ee0800000000000000
+      internalID: -1259876440229527164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 523
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d945ae883ca37a0800000000000000
+      internalID: -6396585327911985917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 523
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47ba691c0ad996a0800000000000000
+      internalID: -6441878046475897013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 423
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c009fa04085a1220800000000000000
+      internalID: 2457373321071231170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 423
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 997650bbb03a13b70800000000000000
+      internalID: 8877055611301619609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 419
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab572e891d8a5730800000000000000
+      internalID: 3988655560888638382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 419
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d074bfa22e455d160800000000000000
+      internalID: 7049634122078832397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 423
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a48beec32a18770800000000000000
+      internalID: 8611342345095891595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 395
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b1f1faafd1ef4990800000000000000
+      internalID: -7399447311984496202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 395
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63f408cb3150e3c0800000000000000
+      internalID: -4332373524329729173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 395
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e0c914a4d4f9370800000000000000
+      internalID: 8331462816982371872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 395
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e475d94f99b1ba110800000000000000
+      internalID: 1273141667710195534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 395
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2c2f6475fb75a00800000000000000
+      internalID: 745274644926481112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 295
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c54fcdbcfb4bcb0800000000000000
+      internalID: -4849040016464913349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558a878f221fb14e0800000000000000
+      internalID: -2009747676190955435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 70
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7aacc374d489a6c0800000000000000
+      internalID: -4131625135124993412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02149204670e9a480800000000000000
+      internalID: -8887325591151754976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9731530be1047900800000000000000
+      internalID: 681171552524384157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 299
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8217501e7178d140800000000000000
+      internalID: 4744666993688777354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438ed4a224f183580800000000000000
+      internalID: -8847287098931288012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5abd04c8a791d10800000000000000
+      internalID: 2096841844319823267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 299
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ebd696f6b1a3c00800000000000000
+      internalID: 881046842428472916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 299
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f20d07353329c30800000000000000
+      internalID: 4364607422343425816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 303
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8fcef74d6c8e8c0800000000000000
+      internalID: -3969704455545489171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 299
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30b88634357e8da0800000000000000
+      internalID: -5940681991341428673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84659c83c8db58e90800000000000000
+      internalID: -7023999633868630456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c419d140ac0231bc0800000000000000
+      internalID: -3813668407428148916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 291
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b017506a80d6e010800000000000000
+      internalID: 1217890041990680754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86b586bde72415d0800000000000000
+      internalID: -3092803142173739382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18b70ce0c49fd0900800000000000000
+      internalID: 652451626098916225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fb349d9209163d0800000000000000
+      internalID: -3215130149552668834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb8140975b8dfaa0800000000000000
+      internalID: -6125586709955376184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7fab91b71be961d0800000000000000
+      internalID: -3356893560231448708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6198bf216685ccd30800000000000000
+      internalID: 4453031326990960918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a72a9788abffd10800000000000000
+      internalID: 2161651441480137296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8f53e5284c701e0800000000000000
+      internalID: -2231599026133403465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69178c53a3a9fa510800000000000000
+      internalID: 1562637170521960854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c1622fbc06064b0800000000000000
+      internalID: -5449249120061088648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c0ea393c1a419650800000000000000
+      internalID: 6237848443964547268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4297bf27b354393c0800000000000000
+      internalID: -4354060293102667484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349f6071cbb358150800000000000000
+      internalID: 5874166968000903491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f4e7e3afe36b6d50800000000000000
+      internalID: 6731583948933555443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a27145adf81ff40800000000000000
+      internalID: 5760543566260021891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ccf203bf29349e70800000000000000
+      internalID: 9120978022361660608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd0665eda1d90d50800000000000000
+      internalID: 6704120065125912048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 267
+        width: 62
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1734c6f105a5cd660800000000000000
+      internalID: 7411898386916066161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598c4b93541d741b0800000000000000
+      internalID: -5672335110398752619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22b618c9cc549dd0800000000000000
+      internalID: -2480255473059188178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9433bcb12dc0a600800000000000000
+      internalID: 477607105284748444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 267
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6a49bb763482670800000000000000
+      internalID: 8514129208351696603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 267
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea8453dd78967a50800000000000000
+      internalID: 6518565176849238760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_80
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 267
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976d64040ba259c60800000000000000
+      internalID: 7824206864107099769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_81
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e51ead7a7ca05fd0800000000000000
+      internalID: -2355192963020220951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_82
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 267
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47988af044785e90800000000000000
+      internalID: -7036746595336415414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_83
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 267
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beed27c4fb103700800000000000000
+      internalID: 517944695275253428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_84
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48776c54ba9c6cc70800000000000000
+      internalID: 8991095443538999172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_85
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 167
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93bedc8497fe5dd0800000000000000
+      internalID: -2495284926126050403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_86
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 167
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372fad5c604446000800000000000000
+      internalID: 28222293551018611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_87
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 167
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3fc214b85b1d730800000000000000
+      internalID: 4022195551917110248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_88
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ee98c7520002440800000000000000
+      internalID: 4908923754837044851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_89
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 139
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09276ea7245e05c10800000000000000
+      internalID: 2040382704891359888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_90
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 139
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fb332193d494ff0800000000000000
+      internalID: -51425013224194274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_91
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 39
+        width: 66
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9695d92acc59c0780800000000000000
+      internalID: -8715426472734664343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_92
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 11
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0081a037aacb8c90800000000000000
+      internalID: -7166411562605772789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_93
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 11
+        width: 66
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669dede9c0cf8c4f0800000000000000
+      internalID: -808119001977792154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_94
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 11
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d6abafca2af21d0800000000000000
+      internalID: -3373298732052615848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_95
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae1d3a1c1a2a1a00800000000000000
+      internalID: 727940589961420457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_96
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 11
+        width: 62
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9460f6407ab7238f0800000000000000
+      internalID: -562251046203750839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_97
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8332f2baa540f9540800000000000000
+      internalID: 5016733297379582776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_98
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 11
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d98460f8c6e46e0800000000000000
+      internalID: -1851423035261149840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_99
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235eacd29fd15a4b0800000000000000
+      internalID: -5429900819672931022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 08_thunder_drake_spritesheet_128x128_100
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fb8e87cbfb49850800000000000000
+      internalID: 6382937388094111625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      08_thunder_drake_spritesheet_128x128_0: -623719212815159062
+      08_thunder_drake_spritesheet_128x128_1: 3688065320195703437
+      08_thunder_drake_spritesheet_128x128_10: 770162174878944694
+      08_thunder_drake_spritesheet_128x128_100: 6382937388094111625
+      08_thunder_drake_spritesheet_128x128_11: -2689864975551160388
+      08_thunder_drake_spritesheet_128x128_12: 8979395031545257291
+      08_thunder_drake_spritesheet_128x128_13: -3077838295112935233
+      08_thunder_drake_spritesheet_128x128_14: 1333179271226613089
+      08_thunder_drake_spritesheet_128x128_15: -2847384809857027185
+      08_thunder_drake_spritesheet_128x128_16: 6456829024808326254
+      08_thunder_drake_spritesheet_128x128_17: -3468635230658268019
+      08_thunder_drake_spritesheet_128x128_18: 665980304318092661
+      08_thunder_drake_spritesheet_128x128_19: -4656104702526015290
+      08_thunder_drake_spritesheet_128x128_2: -4148927808143559965
+      08_thunder_drake_spritesheet_128x128_20: 6592865961088555439
+      08_thunder_drake_spritesheet_128x128_21: -5490998546050546939
+      08_thunder_drake_spritesheet_128x128_22: -3419489280738264373
+      08_thunder_drake_spritesheet_128x128_23: -2415781070811910179
+      08_thunder_drake_spritesheet_128x128_24: 2509414466240426348
+      08_thunder_drake_spritesheet_128x128_25: 6259439251550165999
+      08_thunder_drake_spritesheet_128x128_26: -1981673866809477930
+      08_thunder_drake_spritesheet_128x128_27: 5275126544995708026
+      08_thunder_drake_spritesheet_128x128_28: -9050456707350064666
+      08_thunder_drake_spritesheet_128x128_29: -1259876440229527164
+      08_thunder_drake_spritesheet_128x128_3: 6961373153247621084
+      08_thunder_drake_spritesheet_128x128_30: -6396585327911985917
+      08_thunder_drake_spritesheet_128x128_31: -6441878046475897013
+      08_thunder_drake_spritesheet_128x128_32: 2457373321071231170
+      08_thunder_drake_spritesheet_128x128_33: 8877055611301619609
+      08_thunder_drake_spritesheet_128x128_34: 3988655560888638382
+      08_thunder_drake_spritesheet_128x128_35: 7049634122078832397
+      08_thunder_drake_spritesheet_128x128_36: 8611342345095891595
+      08_thunder_drake_spritesheet_128x128_37: -7399447311984496202
+      08_thunder_drake_spritesheet_128x128_38: -4332373524329729173
+      08_thunder_drake_spritesheet_128x128_39: 8331462816982371872
+      08_thunder_drake_spritesheet_128x128_4: 7971626930272817926
+      08_thunder_drake_spritesheet_128x128_40: 1273141667710195534
+      08_thunder_drake_spritesheet_128x128_41: 745274644926481112
+      08_thunder_drake_spritesheet_128x128_42: -4849040016464913349
+      08_thunder_drake_spritesheet_128x128_43: -2009747676190955435
+      08_thunder_drake_spritesheet_128x128_44: -4131625135124993412
+      08_thunder_drake_spritesheet_128x128_45: -8887325591151754976
+      08_thunder_drake_spritesheet_128x128_46: 681171552524384157
+      08_thunder_drake_spritesheet_128x128_47: 4744666993688777354
+      08_thunder_drake_spritesheet_128x128_48: -8847287098931288012
+      08_thunder_drake_spritesheet_128x128_49: 2096841844319823267
+      08_thunder_drake_spritesheet_128x128_5: 5572307044465060532
+      08_thunder_drake_spritesheet_128x128_50: 881046842428472916
+      08_thunder_drake_spritesheet_128x128_51: 4364607422343425816
+      08_thunder_drake_spritesheet_128x128_52: -3969704455545489171
+      08_thunder_drake_spritesheet_128x128_53: -5940681991341428673
+      08_thunder_drake_spritesheet_128x128_54: -7023999633868630456
+      08_thunder_drake_spritesheet_128x128_55: -3813668407428148916
+      08_thunder_drake_spritesheet_128x128_56: 1217890041990680754
+      08_thunder_drake_spritesheet_128x128_57: -3092803142173739382
+      08_thunder_drake_spritesheet_128x128_58: 652451626098916225
+      08_thunder_drake_spritesheet_128x128_59: -3215130149552668834
+      08_thunder_drake_spritesheet_128x128_6: 3761013921699315118
+      08_thunder_drake_spritesheet_128x128_60: -6125586709955376184
+      08_thunder_drake_spritesheet_128x128_61: -3356893560231448708
+      08_thunder_drake_spritesheet_128x128_62: 4453031326990960918
+      08_thunder_drake_spritesheet_128x128_63: 2161651441480137296
+      08_thunder_drake_spritesheet_128x128_64: -2231599026133403465
+      08_thunder_drake_spritesheet_128x128_65: 1562637170521960854
+      08_thunder_drake_spritesheet_128x128_66: -5449249120061088648
+      08_thunder_drake_spritesheet_128x128_67: 6237848443964547268
+      08_thunder_drake_spritesheet_128x128_68: -4354060293102667484
+      08_thunder_drake_spritesheet_128x128_69: 5874166968000903491
+      08_thunder_drake_spritesheet_128x128_7: 5123404610852505993
+      08_thunder_drake_spritesheet_128x128_70: 6731583948933555443
+      08_thunder_drake_spritesheet_128x128_71: 5760543566260021891
+      08_thunder_drake_spritesheet_128x128_72: 9120978022361660608
+      08_thunder_drake_spritesheet_128x128_73: 6704120065125912048
+      08_thunder_drake_spritesheet_128x128_74: 7411898386916066161
+      08_thunder_drake_spritesheet_128x128_75: -5672335110398752619
+      08_thunder_drake_spritesheet_128x128_76: -2480255473059188178
+      08_thunder_drake_spritesheet_128x128_77: 477607105284748444
+      08_thunder_drake_spritesheet_128x128_78: 8514129208351696603
+      08_thunder_drake_spritesheet_128x128_79: 6518565176849238760
+      08_thunder_drake_spritesheet_128x128_8: -5258086513494456344
+      08_thunder_drake_spritesheet_128x128_80: 7824206864107099769
+      08_thunder_drake_spritesheet_128x128_81: -2355192963020220951
+      08_thunder_drake_spritesheet_128x128_82: -7036746595336415414
+      08_thunder_drake_spritesheet_128x128_83: 517944695275253428
+      08_thunder_drake_spritesheet_128x128_84: 8991095443538999172
+      08_thunder_drake_spritesheet_128x128_85: -2495284926126050403
+      08_thunder_drake_spritesheet_128x128_86: 28222293551018611
+      08_thunder_drake_spritesheet_128x128_87: 4022195551917110248
+      08_thunder_drake_spritesheet_128x128_88: 4908923754837044851
+      08_thunder_drake_spritesheet_128x128_89: 2040382704891359888
+      08_thunder_drake_spritesheet_128x128_9: 6903792821370705049
+      08_thunder_drake_spritesheet_128x128_90: -51425013224194274
+      08_thunder_drake_spritesheet_128x128_91: -8715426472734664343
+      08_thunder_drake_spritesheet_128x128_92: -7166411562605772789
+      08_thunder_drake_spritesheet_128x128_93: -808119001977792154
+      08_thunder_drake_spritesheet_128x128_94: -3373298732052615848
+      08_thunder_drake_spritesheet_128x128_95: 727940589961420457
+      08_thunder_drake_spritesheet_128x128_96: -562251046203750839
+      08_thunder_drake_spritesheet_128x128_97: 5016733297379582776
+      08_thunder_drake_spritesheet_128x128_98: -1851423035261149840
+      08_thunder_drake_spritesheet_128x128_99: -5429900819672931022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

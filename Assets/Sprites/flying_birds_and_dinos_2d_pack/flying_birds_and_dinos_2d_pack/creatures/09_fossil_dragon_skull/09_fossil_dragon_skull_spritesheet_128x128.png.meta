@@ -1,0 +1,2524 @@
+fileFormatVersion: 2
+guid: 1baf01ec985764e4cad0132a6222aa01
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4709664841946325275
+    second: 09_fossil_dragon_skull_spritesheet_128x128_0
+  - first:
+      213: 4146737417990464004
+    second: 09_fossil_dragon_skull_spritesheet_128x128_1
+  - first:
+      213: 5894986993114722479
+    second: 09_fossil_dragon_skull_spritesheet_128x128_2
+  - first:
+      213: -5662582615670147713
+    second: 09_fossil_dragon_skull_spritesheet_128x128_3
+  - first:
+      213: 441873402489716158
+    second: 09_fossil_dragon_skull_spritesheet_128x128_4
+  - first:
+      213: 5073223126709602595
+    second: 09_fossil_dragon_skull_spritesheet_128x128_5
+  - first:
+      213: -4124396052904240011
+    second: 09_fossil_dragon_skull_spritesheet_128x128_6
+  - first:
+      213: 2778397914673312096
+    second: 09_fossil_dragon_skull_spritesheet_128x128_7
+  - first:
+      213: -6557796709630987048
+    second: 09_fossil_dragon_skull_spritesheet_128x128_8
+  - first:
+      213: -1503837544887065993
+    second: 09_fossil_dragon_skull_spritesheet_128x128_9
+  - first:
+      213: 253397145396998963
+    second: 09_fossil_dragon_skull_spritesheet_128x128_10
+  - first:
+      213: 440129513005602154
+    second: 09_fossil_dragon_skull_spritesheet_128x128_11
+  - first:
+      213: 2290498449582969577
+    second: 09_fossil_dragon_skull_spritesheet_128x128_12
+  - first:
+      213: 3665243754314774812
+    second: 09_fossil_dragon_skull_spritesheet_128x128_13
+  - first:
+      213: 6330771619581059856
+    second: 09_fossil_dragon_skull_spritesheet_128x128_14
+  - first:
+      213: 7664853763266579902
+    second: 09_fossil_dragon_skull_spritesheet_128x128_15
+  - first:
+      213: 2459893377693420648
+    second: 09_fossil_dragon_skull_spritesheet_128x128_16
+  - first:
+      213: -6287563227599646314
+    second: 09_fossil_dragon_skull_spritesheet_128x128_17
+  - first:
+      213: -7807637435979496512
+    second: 09_fossil_dragon_skull_spritesheet_128x128_18
+  - first:
+      213: 4117355206038326742
+    second: 09_fossil_dragon_skull_spritesheet_128x128_19
+  - first:
+      213: -7624328729844440583
+    second: 09_fossil_dragon_skull_spritesheet_128x128_20
+  - first:
+      213: -5268591932715951038
+    second: 09_fossil_dragon_skull_spritesheet_128x128_21
+  - first:
+      213: 8417775939400797230
+    second: 09_fossil_dragon_skull_spritesheet_128x128_22
+  - first:
+      213: 4598061442759589808
+    second: 09_fossil_dragon_skull_spritesheet_128x128_23
+  - first:
+      213: 3624840381267119255
+    second: 09_fossil_dragon_skull_spritesheet_128x128_24
+  - first:
+      213: -7039138264930069180
+    second: 09_fossil_dragon_skull_spritesheet_128x128_25
+  - first:
+      213: -8893841670941597081
+    second: 09_fossil_dragon_skull_spritesheet_128x128_26
+  - first:
+      213: 2508839329468036721
+    second: 09_fossil_dragon_skull_spritesheet_128x128_27
+  - first:
+      213: -544462554573897400
+    second: 09_fossil_dragon_skull_spritesheet_128x128_28
+  - first:
+      213: -754623654418560502
+    second: 09_fossil_dragon_skull_spritesheet_128x128_29
+  - first:
+      213: 5183549387118818766
+    second: 09_fossil_dragon_skull_spritesheet_128x128_30
+  - first:
+      213: -775213037291817969
+    second: 09_fossil_dragon_skull_spritesheet_128x128_31
+  - first:
+      213: -3802151972441173708
+    second: 09_fossil_dragon_skull_spritesheet_128x128_32
+  - first:
+      213: 92777447809913971
+    second: 09_fossil_dragon_skull_spritesheet_128x128_33
+  - first:
+      213: 8592405809380902043
+    second: 09_fossil_dragon_skull_spritesheet_128x128_34
+  - first:
+      213: -3118582144422790303
+    second: 09_fossil_dragon_skull_spritesheet_128x128_35
+  - first:
+      213: 4985452762275467522
+    second: 09_fossil_dragon_skull_spritesheet_128x128_36
+  - first:
+      213: -532725399713304194
+    second: 09_fossil_dragon_skull_spritesheet_128x128_37
+  - first:
+      213: 2808020421205280581
+    second: 09_fossil_dragon_skull_spritesheet_128x128_38
+  - first:
+      213: 4895340787376151687
+    second: 09_fossil_dragon_skull_spritesheet_128x128_39
+  - first:
+      213: 2354580174866618735
+    second: 09_fossil_dragon_skull_spritesheet_128x128_40
+  - first:
+      213: -1178168069515248716
+    second: 09_fossil_dragon_skull_spritesheet_128x128_41
+  - first:
+      213: 2933285481708298841
+    second: 09_fossil_dragon_skull_spritesheet_128x128_42
+  - first:
+      213: 3587659475009147154
+    second: 09_fossil_dragon_skull_spritesheet_128x128_43
+  - first:
+      213: -4055346481848845390
+    second: 09_fossil_dragon_skull_spritesheet_128x128_44
+  - first:
+      213: 5700072705870299534
+    second: 09_fossil_dragon_skull_spritesheet_128x128_45
+  - first:
+      213: -6846066294128774571
+    second: 09_fossil_dragon_skull_spritesheet_128x128_46
+  - first:
+      213: -5362752072784578609
+    second: 09_fossil_dragon_skull_spritesheet_128x128_47
+  - first:
+      213: 4551118235894190993
+    second: 09_fossil_dragon_skull_spritesheet_128x128_48
+  - first:
+      213: 6977306748463553177
+    second: 09_fossil_dragon_skull_spritesheet_128x128_49
+  - first:
+      213: 6544185039630377176
+    second: 09_fossil_dragon_skull_spritesheet_128x128_50
+  - first:
+      213: -3601159327019761016
+    second: 09_fossil_dragon_skull_spritesheet_128x128_51
+  - first:
+      213: 1651835512207542833
+    second: 09_fossil_dragon_skull_spritesheet_128x128_52
+  - first:
+      213: 7755113811984708966
+    second: 09_fossil_dragon_skull_spritesheet_128x128_53
+  - first:
+      213: 2144039479633868546
+    second: 09_fossil_dragon_skull_spritesheet_128x128_54
+  - first:
+      213: -3445061010768356322
+    second: 09_fossil_dragon_skull_spritesheet_128x128_55
+  - first:
+      213: -1482892264925694591
+    second: 09_fossil_dragon_skull_spritesheet_128x128_56
+  - first:
+      213: 257677516408837473
+    second: 09_fossil_dragon_skull_spritesheet_128x128_57
+  - first:
+      213: 1883870398508678354
+    second: 09_fossil_dragon_skull_spritesheet_128x128_58
+  - first:
+      213: -990269972949740194
+    second: 09_fossil_dragon_skull_spritesheet_128x128_59
+  - first:
+      213: 3233656092985236699
+    second: 09_fossil_dragon_skull_spritesheet_128x128_60
+  - first:
+      213: -5691489387566951107
+    second: 09_fossil_dragon_skull_spritesheet_128x128_61
+  - first:
+      213: 3828323076390864975
+    second: 09_fossil_dragon_skull_spritesheet_128x128_62
+  - first:
+      213: 4487427103078872196
+    second: 09_fossil_dragon_skull_spritesheet_128x128_63
+  - first:
+      213: -6348534199588982369
+    second: 09_fossil_dragon_skull_spritesheet_128x128_64
+  - first:
+      213: -4485917932930072898
+    second: 09_fossil_dragon_skull_spritesheet_128x128_65
+  - first:
+      213: -6413367498542693939
+    second: 09_fossil_dragon_skull_spritesheet_128x128_66
+  - first:
+      213: 6742316614333151573
+    second: 09_fossil_dragon_skull_spritesheet_128x128_67
+  - first:
+      213: -2408779391822536296
+    second: 09_fossil_dragon_skull_spritesheet_128x128_68
+  - first:
+      213: 2694814620384032612
+    second: 09_fossil_dragon_skull_spritesheet_128x128_69
+  - first:
+      213: 2744423676003045917
+    second: 09_fossil_dragon_skull_spritesheet_128x128_70
+  - first:
+      213: 6717475611106940312
+    second: 09_fossil_dragon_skull_spritesheet_128x128_71
+  - first:
+      213: 1785666436472134645
+    second: 09_fossil_dragon_skull_spritesheet_128x128_72
+  - first:
+      213: 7017385710086658582
+    second: 09_fossil_dragon_skull_spritesheet_128x128_73
+  - first:
+      213: -6725375604684650975
+    second: 09_fossil_dragon_skull_spritesheet_128x128_74
+  - first:
+      213: -7000100087093392563
+    second: 09_fossil_dragon_skull_spritesheet_128x128_75
+  - first:
+      213: -7230388513171205766
+    second: 09_fossil_dragon_skull_spritesheet_128x128_76
+  - first:
+      213: 8977714878232371717
+    second: 09_fossil_dragon_skull_spritesheet_128x128_77
+  - first:
+      213: -6325066532032103089
+    second: 09_fossil_dragon_skull_spritesheet_128x128_78
+  - first:
+      213: 6031774609156992076
+    second: 09_fossil_dragon_skull_spritesheet_128x128_79
+  - first:
+      213: 8736452713723370773
+    second: 09_fossil_dragon_skull_spritesheet_128x128_80
+  - first:
+      213: -5140629626737043829
+    second: 09_fossil_dragon_skull_spritesheet_128x128_81
+  - first:
+      213: 7334800049128973825
+    second: 09_fossil_dragon_skull_spritesheet_128x128_82
+  - first:
+      213: 6305134031282592492
+    second: 09_fossil_dragon_skull_spritesheet_128x128_83
+  - first:
+      213: 8256645419016565913
+    second: 09_fossil_dragon_skull_spritesheet_128x128_84
+  - first:
+      213: -7577009752833384236
+    second: 09_fossil_dragon_skull_spritesheet_128x128_85
+  - first:
+      213: 4259313526796554118
+    second: 09_fossil_dragon_skull_spritesheet_128x128_86
+  - first:
+      213: -84656102389943792
+    second: 09_fossil_dragon_skull_spritesheet_128x128_87
+  - first:
+      213: -3113523112537930795
+    second: 09_fossil_dragon_skull_spritesheet_128x128_88
+  - first:
+      213: 2000504245578101045
+    second: 09_fossil_dragon_skull_spritesheet_128x128_89
+  - first:
+      213: -4820841416486690810
+    second: 09_fossil_dragon_skull_spritesheet_128x128_90
+  - first:
+      213: 2562273362712073608
+    second: 09_fossil_dragon_skull_spritesheet_128x128_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 943
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b116b5b88371c5140800000000000000
+      internalID: 4709664841946325275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 938
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402642816bb2c8930800000000000000
+      internalID: 4146737417990464004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 951
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0b620ff633fc150800000000000000
+      internalID: 5894986993114722479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 940
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75bda9dc177a61b0800000000000000
+      internalID: -5662582615670147713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 948
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebdb717b489d12600800000000000000
+      internalID: 441873402489716158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 940
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32982ddfd85b76640800000000000000
+      internalID: 5073223126709602595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 956
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c9e9154a333c6c0800000000000000
+      internalID: -4124396052904240011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 932
+        width: 82
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 061f9ccce2ade8620800000000000000
+      internalID: 2778397914673312096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 948
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4383523a60ef4a0800000000000000
+      internalID: -6557796709630987048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 924
+        width: 82
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7726c1978bb412be0800000000000000
+      internalID: -1503837544887065993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 951
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3337c767c5f348300800000000000000
+      internalID: 253397145396998963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 932
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a655dddc577ab1600800000000000000
+      internalID: 440129513005602154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 943
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2d9fd443c79cf10800000000000000
+      internalID: 2290498449582969577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 938
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19b62776cf8dd230800000000000000
+      internalID: 3665243754314774812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 946
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013e0430f3b6bd750800000000000000
+      internalID: 6330771619581059856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 935
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebd02d633e70f5a60800000000000000
+      internalID: 7664853763266579902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 810
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c80c27efb432220800000000000000
+      internalID: 2459893377693420648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 815
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6915d14be861eb8a0800000000000000
+      internalID: -6287563227599646314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 812
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3866d5e13b5a390800000000000000
+      internalID: -7807637435979496512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 823
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd0506ceb8c32930800000000000000
+      internalID: 4117355206038326742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 812
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f121d66a61f03690800000000000000
+      internalID: -7624328729844440583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 820
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c1af72d8332e6b0800000000000000
+      internalID: -5268591932715951038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 804
+        width: 82
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c80da1e92f1d470800000000000000
+      internalID: 8417775939400797230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 828
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bffa1745889fcf30800000000000000
+      internalID: 4598061442759589808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 796
+        width: 82
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c0bec1f150e4230800000000000000
+      internalID: 3624840381267119255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 820
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445dbf10b05ff4e90800000000000000
+      internalID: -7039138264930069180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 804
+        width: 82
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762a5f23f1ab29480800000000000000
+      internalID: -8893841670941597081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 823
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176b877e31031d220800000000000000
+      internalID: 2508839329468036721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 810
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8410f19f03ea178f0800000000000000
+      internalID: -544462554573897400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 815
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a4643d8c90785f0800000000000000
+      internalID: -754623654418560502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 807
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec539e634baafe740800000000000000
+      internalID: 5183549387118818766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 818
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0438fe89d3ed35f0800000000000000
+      internalID: -775213037291817969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 690
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431d79cfcea0c3bc0800000000000000
+      internalID: -3802151972441173708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 684
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37490e3e89c994100800000000000000
+      internalID: 92777447809913971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 698
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94c6222f8b5e3770800000000000000
+      internalID: 8592405809380902043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 687
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bbdc6001298b4d0800000000000000
+      internalID: -3118582144422790303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 690
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2015beb8fd2ef2540800000000000000
+      internalID: 4985452762275467522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 684
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71b24b42116b98f0800000000000000
+      internalID: -532725399713304194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 692
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547cbff02b718f620800000000000000
+      internalID: 2808020421205280581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 682
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c590e628ebfe340800000000000000
+      internalID: 4895340787376151687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 556
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f691a16a1362da020800000000000000
+      internalID: 2354580174866618735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 562
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbf5da026e46afe0800000000000000
+      internalID: -1178168069515248716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 559
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952a80aba9f15b820800000000000000
+      internalID: 2933285481708298841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 570
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2111cf6c84de9c130800000000000000
+      internalID: 3587659475009147154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 556
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbf4446cd388b7c0800000000000000
+      internalID: -4055346481848845390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 562
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e818c4bfce9ba1f40800000000000000
+      internalID: 5700072705870299534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 554
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552fdad3af2edf0a0800000000000000
+      internalID: -6846066294128774571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 564
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc77f23276da395b0800000000000000
+      internalID: -5362752072784578609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 442
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19396453ce1d82f30800000000000000
+      internalID: 4551118235894190993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 436
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a1b17358f54d060800000000000000
+      internalID: 6977306748463553177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 450
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d02897fe9d91da50800000000000000
+      internalID: 6544185039630377176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 439
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882076dfbac160ec0800000000000000
+      internalID: -3601159327019761016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 428
+        width: 87
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a818485af7ce610800000000000000
+      internalID: 1651835512207542833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 418
+        width: 79
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665f2147ce2bf9b60800000000000000
+      internalID: 7755113811984708966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 407
+        width: 74
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2077dff0c8821cd10800000000000000
+      internalID: 2144039479633868546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 436
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1c9a9f634fa030d0800000000000000
+      internalID: -3445061010768356322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 426
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185fdec7755bb6be0800000000000000
+      internalID: -1482892264925694591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 434
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16557200654739300800000000000000
+      internalID: 257677516408837473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 431
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcbbf1752ad42a10800000000000000
+      internalID: 1883870398508678354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 423
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55589ec4bad142f0800000000000000
+      internalID: -990269972949740194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 308
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc992c751140ec20800000000000000
+      internalID: 3233656092985236699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 314
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d359a2b8e84c301b0800000000000000
+      internalID: -5691489387566951107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 311
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4845bdfd8fe02530800000000000000
+      internalID: 3828323076390864975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 322
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484f972cc2b864e30800000000000000
+      internalID: 4487427103078872196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 300
+        width: 87
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91741d08c975e7a0800000000000000
+      internalID: -6348534199588982369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 290
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebef52c4861deb1c0800000000000000
+      internalID: -4485917932930072898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 279
+        width: 77
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1c3535d342ff6a0800000000000000
+      internalID: -6413367498542693939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 298
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 559ba880d35819d50800000000000000
+      internalID: 6742316614333151573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 308
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 891e228c7eb429ed0800000000000000
+      internalID: -2408779391822536296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 306
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467f4879e97e56520800000000000000
+      internalID: 2694814620384032612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 303
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d125551fac6261620800000000000000
+      internalID: 2744423676003045917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 295
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89511634a74493d50800000000000000
+      internalID: 6717475611106940312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 178
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb5241c926f7c810800000000000000
+      internalID: 1785666436472134645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 162
+        width: 82
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61a1e95af13c26160800000000000000
+      internalID: 7017385710086658582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 175
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12681b5258aaaa2a0800000000000000
+      internalID: -6725375604684650975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 151
+        width: 82
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b0e941f06aade90800000000000000
+      internalID: -7000100087093392563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 140
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a719d5c94ff78ab90800000000000000
+      internalID: -7230388513171205766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 130
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502a7c3ad10479c70800000000000000
+      internalID: 8977714878232371717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 162
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4db3813089d838a0800000000000000
+      internalID: -6325066532032103089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 159
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ce500ac0b25b350800000000000000
+      internalID: 6031774609156992076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_80
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 151
+        width: 53
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d9a76947d1e3970800000000000000
+      internalID: 8736452713723370773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_81
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 146
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b865d783790d8a8b0800000000000000
+      internalID: -5140629626737043829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_82
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 34
+        width: 82
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106a9d288c17ac560800000000000000
+      internalID: 7334800049128973825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_83
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 50
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cea53d3def5508750800000000000000
+      internalID: 6305134031282592492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_84
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 23
+        width: 82
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994b6d4534f759270800000000000000
+      internalID: 8256645419016565913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_85
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 47
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d022b646cd09d690800000000000000
+      internalID: -7577009752833384236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_86
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 12
+        width: 82
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f89b7f51f1c1b30800000000000000
+      internalID: 4259313526796554118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_87
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 2
+        width: 82
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0127af039bd33def0800000000000000
+      internalID: -84656102389943792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_88
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 34
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3453da93b8ac4d0800000000000000
+      internalID: -3113523112537930795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_89
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 31
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 531f751230833cb10800000000000000
+      internalID: 2000504245578101045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_90
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 23
+        width: 53
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600e1db064ee81db0800000000000000
+      internalID: -4820841416486690810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_fossil_dragon_skull_spritesheet_128x128_91
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 18
+        width: 52
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88516e14c060f8320800000000000000
+      internalID: 2562273362712073608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      09_fossil_dragon_skull_spritesheet_128x128_0: 4709664841946325275
+      09_fossil_dragon_skull_spritesheet_128x128_1: 4146737417990464004
+      09_fossil_dragon_skull_spritesheet_128x128_10: 253397145396998963
+      09_fossil_dragon_skull_spritesheet_128x128_11: 440129513005602154
+      09_fossil_dragon_skull_spritesheet_128x128_12: 2290498449582969577
+      09_fossil_dragon_skull_spritesheet_128x128_13: 3665243754314774812
+      09_fossil_dragon_skull_spritesheet_128x128_14: 6330771619581059856
+      09_fossil_dragon_skull_spritesheet_128x128_15: 7664853763266579902
+      09_fossil_dragon_skull_spritesheet_128x128_16: 2459893377693420648
+      09_fossil_dragon_skull_spritesheet_128x128_17: -6287563227599646314
+      09_fossil_dragon_skull_spritesheet_128x128_18: -7807637435979496512
+      09_fossil_dragon_skull_spritesheet_128x128_19: 4117355206038326742
+      09_fossil_dragon_skull_spritesheet_128x128_2: 5894986993114722479
+      09_fossil_dragon_skull_spritesheet_128x128_20: -7624328729844440583
+      09_fossil_dragon_skull_spritesheet_128x128_21: -5268591932715951038
+      09_fossil_dragon_skull_spritesheet_128x128_22: 8417775939400797230
+      09_fossil_dragon_skull_spritesheet_128x128_23: 4598061442759589808
+      09_fossil_dragon_skull_spritesheet_128x128_24: 3624840381267119255
+      09_fossil_dragon_skull_spritesheet_128x128_25: -7039138264930069180
+      09_fossil_dragon_skull_spritesheet_128x128_26: -8893841670941597081
+      09_fossil_dragon_skull_spritesheet_128x128_27: 2508839329468036721
+      09_fossil_dragon_skull_spritesheet_128x128_28: -544462554573897400
+      09_fossil_dragon_skull_spritesheet_128x128_29: -754623654418560502
+      09_fossil_dragon_skull_spritesheet_128x128_3: -5662582615670147713
+      09_fossil_dragon_skull_spritesheet_128x128_30: 5183549387118818766
+      09_fossil_dragon_skull_spritesheet_128x128_31: -775213037291817969
+      09_fossil_dragon_skull_spritesheet_128x128_32: -3802151972441173708
+      09_fossil_dragon_skull_spritesheet_128x128_33: 92777447809913971
+      09_fossil_dragon_skull_spritesheet_128x128_34: 8592405809380902043
+      09_fossil_dragon_skull_spritesheet_128x128_35: -3118582144422790303
+      09_fossil_dragon_skull_spritesheet_128x128_36: 4985452762275467522
+      09_fossil_dragon_skull_spritesheet_128x128_37: -532725399713304194
+      09_fossil_dragon_skull_spritesheet_128x128_38: 2808020421205280581
+      09_fossil_dragon_skull_spritesheet_128x128_39: 4895340787376151687
+      09_fossil_dragon_skull_spritesheet_128x128_4: 441873402489716158
+      09_fossil_dragon_skull_spritesheet_128x128_40: 2354580174866618735
+      09_fossil_dragon_skull_spritesheet_128x128_41: -1178168069515248716
+      09_fossil_dragon_skull_spritesheet_128x128_42: 2933285481708298841
+      09_fossil_dragon_skull_spritesheet_128x128_43: 3587659475009147154
+      09_fossil_dragon_skull_spritesheet_128x128_44: -4055346481848845390
+      09_fossil_dragon_skull_spritesheet_128x128_45: 5700072705870299534
+      09_fossil_dragon_skull_spritesheet_128x128_46: -6846066294128774571
+      09_fossil_dragon_skull_spritesheet_128x128_47: -5362752072784578609
+      09_fossil_dragon_skull_spritesheet_128x128_48: 4551118235894190993
+      09_fossil_dragon_skull_spritesheet_128x128_49: 6977306748463553177
+      09_fossil_dragon_skull_spritesheet_128x128_5: 5073223126709602595
+      09_fossil_dragon_skull_spritesheet_128x128_50: 6544185039630377176
+      09_fossil_dragon_skull_spritesheet_128x128_51: -3601159327019761016
+      09_fossil_dragon_skull_spritesheet_128x128_52: 1651835512207542833
+      09_fossil_dragon_skull_spritesheet_128x128_53: 7755113811984708966
+      09_fossil_dragon_skull_spritesheet_128x128_54: 2144039479633868546
+      09_fossil_dragon_skull_spritesheet_128x128_55: -3445061010768356322
+      09_fossil_dragon_skull_spritesheet_128x128_56: -1482892264925694591
+      09_fossil_dragon_skull_spritesheet_128x128_57: 257677516408837473
+      09_fossil_dragon_skull_spritesheet_128x128_58: 1883870398508678354
+      09_fossil_dragon_skull_spritesheet_128x128_59: -990269972949740194
+      09_fossil_dragon_skull_spritesheet_128x128_6: -4124396052904240011
+      09_fossil_dragon_skull_spritesheet_128x128_60: 3233656092985236699
+      09_fossil_dragon_skull_spritesheet_128x128_61: -5691489387566951107
+      09_fossil_dragon_skull_spritesheet_128x128_62: 3828323076390864975
+      09_fossil_dragon_skull_spritesheet_128x128_63: 4487427103078872196
+      09_fossil_dragon_skull_spritesheet_128x128_64: -6348534199588982369
+      09_fossil_dragon_skull_spritesheet_128x128_65: -4485917932930072898
+      09_fossil_dragon_skull_spritesheet_128x128_66: -6413367498542693939
+      09_fossil_dragon_skull_spritesheet_128x128_67: 6742316614333151573
+      09_fossil_dragon_skull_spritesheet_128x128_68: -2408779391822536296
+      09_fossil_dragon_skull_spritesheet_128x128_69: 2694814620384032612
+      09_fossil_dragon_skull_spritesheet_128x128_7: 2778397914673312096
+      09_fossil_dragon_skull_spritesheet_128x128_70: 2744423676003045917
+      09_fossil_dragon_skull_spritesheet_128x128_71: 6717475611106940312
+      09_fossil_dragon_skull_spritesheet_128x128_72: 1785666436472134645
+      09_fossil_dragon_skull_spritesheet_128x128_73: 7017385710086658582
+      09_fossil_dragon_skull_spritesheet_128x128_74: -6725375604684650975
+      09_fossil_dragon_skull_spritesheet_128x128_75: -7000100087093392563
+      09_fossil_dragon_skull_spritesheet_128x128_76: -7230388513171205766
+      09_fossil_dragon_skull_spritesheet_128x128_77: 8977714878232371717
+      09_fossil_dragon_skull_spritesheet_128x128_78: -6325066532032103089
+      09_fossil_dragon_skull_spritesheet_128x128_79: 6031774609156992076
+      09_fossil_dragon_skull_spritesheet_128x128_8: -6557796709630987048
+      09_fossil_dragon_skull_spritesheet_128x128_80: 8736452713723370773
+      09_fossil_dragon_skull_spritesheet_128x128_81: -5140629626737043829
+      09_fossil_dragon_skull_spritesheet_128x128_82: 7334800049128973825
+      09_fossil_dragon_skull_spritesheet_128x128_83: 6305134031282592492
+      09_fossil_dragon_skull_spritesheet_128x128_84: 8256645419016565913
+      09_fossil_dragon_skull_spritesheet_128x128_85: -7577009752833384236
+      09_fossil_dragon_skull_spritesheet_128x128_86: 4259313526796554118
+      09_fossil_dragon_skull_spritesheet_128x128_87: -84656102389943792
+      09_fossil_dragon_skull_spritesheet_128x128_88: -3113523112537930795
+      09_fossil_dragon_skull_spritesheet_128x128_89: 2000504245578101045
+      09_fossil_dragon_skull_spritesheet_128x128_9: -1503837544887065993
+      09_fossil_dragon_skull_spritesheet_128x128_90: -4820841416486690810
+      09_fossil_dragon_skull_spritesheet_128x128_91: 2562273362712073608
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

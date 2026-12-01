@@ -1,0 +1,1276 @@
+fileFormatVersion: 2
+guid: c2e9c338abb4c4f4fab582ec1ded56c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7086351115049135696
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_0
+  - first:
+      213: 7840071696373139023
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_1
+  - first:
+      213: 3272588644247372863
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_2
+  - first:
+      213: -684467740727062093
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_3
+  - first:
+      213: -2896190302400223477
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_4
+  - first:
+      213: 835680925054510781
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_5
+  - first:
+      213: -4638656341411945899
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_6
+  - first:
+      213: -483774042460416622
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_7
+  - first:
+      213: 5352493164544944911
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_8
+  - first:
+      213: -2563646997960293383
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_9
+  - first:
+      213: 3273097240997345154
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_10
+  - first:
+      213: 6797345260397418828
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_11
+  - first:
+      213: -1594137503267441359
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_12
+  - first:
+      213: 7423700573376763159
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_13
+  - first:
+      213: 680398150732702702
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_14
+  - first:
+      213: -395536976611741720
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_15
+  - first:
+      213: 7033744190235211825
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_16
+  - first:
+      213: -4766023169422837864
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_17
+  - first:
+      213: -6736779261342428581
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_18
+  - first:
+      213: 8325666433065171114
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_19
+  - first:
+      213: -8628567338837711491
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_20
+  - first:
+      213: 3035690096834010168
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_21
+  - first:
+      213: -2841268593771495394
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_22
+  - first:
+      213: -2649179247077217666
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_23
+  - first:
+      213: -4511865483737652004
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_24
+  - first:
+      213: -3612118744039923930
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_25
+  - first:
+      213: 3516600878913106029
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_26
+  - first:
+      213: 2534813921079089430
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_27
+  - first:
+      213: 4949958679476298629
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_28
+  - first:
+      213: -2144505029180959610
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_29
+  - first:
+      213: -7517746856414622853
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_30
+  - first:
+      213: -8639139291243204540
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_31
+  - first:
+      213: 8947480940915308906
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_32
+  - first:
+      213: -2015817632105999237
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_33
+  - first:
+      213: 3303436443901591182
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_34
+  - first:
+      213: 7379282404674506658
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_35
+  - first:
+      213: 7260129388944410290
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_36
+  - first:
+      213: -5743058695157057512
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_37
+  - first:
+      213: -1243379429751166813
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_38
+  - first:
+      213: 1082879206341956652
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_39
+  - first:
+      213: 7013602809863393799
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_40
+  - first:
+      213: 6414530832921002916
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_41
+  - first:
+      213: 7684787105344794876
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_42
+  - first:
+      213: -8139866933047935924
+    second: 05_jungle_archaeopteryx_spritesheet_48x48_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 351
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b19dc9b43938ad90800000000000000
+      internalID: -7086351115049135696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 352
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f464aeb5ba78dcc60800000000000000
+      internalID: 7840071696373139023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 353
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34875478029a6d20800000000000000
+      internalID: 3272588644247372863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 350
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1dfbd57384086f0800000000000000
+      internalID: -684467740727062093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 347
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07e08fb34aaec7d0800000000000000
+      internalID: -2896190302400223477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 351
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6a17baf5fe89b00800000000000000
+      internalID: 835680925054510781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 351
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 552270752ae20afb0800000000000000
+      internalID: -4638656341411945899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 350
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295979f421a4949f0800000000000000
+      internalID: -483774042460416622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 303
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b6867ac20e74a40800000000000000
+      internalID: 5352493164544944911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 304
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3841d53a81c6cd0800000000000000
+      internalID: -2563646997960293383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 305
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28735fc59906c6d20800000000000000
+      internalID: 3273097240997345154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 302
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c495cad1085055e50800000000000000
+      internalID: 6797345260397418828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 299
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 135bd9a036c70e9e0800000000000000
+      internalID: -1594137503267441359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 303
+        width: 37
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7155cfac658460760800000000000000
+      internalID: 7423700573376763159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 303
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee361406382417900800000000000000
+      internalID: 680398150732702702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 302
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef66852735c28af0800000000000000
+      internalID: -395536976611741720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 256
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 138ffeb1311ec9160800000000000000
+      internalID: 7033744190235211825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 257
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897354bcd2fabddb0800000000000000
+      internalID: -4766023169422837864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 256
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b52577d64f62282a0800000000000000
+      internalID: -6736779261342428581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 255
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa83e357285ba8370800000000000000
+      internalID: 8325666433065171114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 208
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d756a00b8bb214880800000000000000
+      internalID: -8628567338837711491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 209
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c56fd2f00f02a20800000000000000
+      internalID: 3035690096834010168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 208
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e10c6c48449c198d0800000000000000
+      internalID: -2841268593771495394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 207
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a20afb2893c3bd0800000000000000
+      internalID: -2649179247077217666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 163
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4a8775f32a261c0800000000000000
+      internalID: -4511865483737652004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 164
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f58fed32d2fddc0800000000000000
+      internalID: -3612118744039923930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 159
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60317c1ed97dc030800000000000000
+      internalID: 3516600878913106029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 156
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61952a9c4d77d2320800000000000000
+      internalID: 2534813921079089430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 154
+        width: 38
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583eb076139c1b440800000000000000
+      internalID: 4949958679476298629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 159
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68451acb9003d32e0800000000000000
+      internalID: -2144505029180959610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 115
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7bc81890199ba790800000000000000
+      internalID: -7517746856414622853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 116
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4403454369c9b1880800000000000000
+      internalID: -8639139291243204540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 111
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69b5dd8286db2c70800000000000000
+      internalID: 8947480940915308906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 108
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b745a5a3b806604e0800000000000000
+      internalID: -2015817632105999237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 106
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e75d081f928dd20800000000000000
+      internalID: 3303436443901591182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 111
+        width: 37
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af0aebff3a786660800000000000000
+      internalID: 7379282404674506658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 61
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6c763a63921c460800000000000000
+      internalID: 7260129388944410290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 57
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818f1f67b8e8c40b0800000000000000
+      internalID: -5743058695157057512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 53
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a867a01ff0aebee0800000000000000
+      internalID: -1243379429751166813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 6
+        width: 133
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c245bac96e8270f00800000000000000
+      internalID: 1082879206341956652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 13
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702d69d8892555160800000000000000
+      internalID: 7013602809863393799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 9
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a30c019ecdf40950800000000000000
+      internalID: 6414530832921002916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 5
+        width: 37
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf034941829d5aa60800000000000000
+      internalID: 7684787105344794876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_jungle_archaeopteryx_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1
+        width: 54
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cbab8b622690f80800000000000000
+      internalID: -8139866933047935924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      05_jungle_archaeopteryx_spritesheet_48x48_0: -7086351115049135696
+      05_jungle_archaeopteryx_spritesheet_48x48_1: 7840071696373139023
+      05_jungle_archaeopteryx_spritesheet_48x48_10: 3273097240997345154
+      05_jungle_archaeopteryx_spritesheet_48x48_11: 6797345260397418828
+      05_jungle_archaeopteryx_spritesheet_48x48_12: -1594137503267441359
+      05_jungle_archaeopteryx_spritesheet_48x48_13: 7423700573376763159
+      05_jungle_archaeopteryx_spritesheet_48x48_14: 680398150732702702
+      05_jungle_archaeopteryx_spritesheet_48x48_15: -395536976611741720
+      05_jungle_archaeopteryx_spritesheet_48x48_16: 7033744190235211825
+      05_jungle_archaeopteryx_spritesheet_48x48_17: -4766023169422837864
+      05_jungle_archaeopteryx_spritesheet_48x48_18: -6736779261342428581
+      05_jungle_archaeopteryx_spritesheet_48x48_19: 8325666433065171114
+      05_jungle_archaeopteryx_spritesheet_48x48_2: 3272588644247372863
+      05_jungle_archaeopteryx_spritesheet_48x48_20: -8628567338837711491
+      05_jungle_archaeopteryx_spritesheet_48x48_21: 3035690096834010168
+      05_jungle_archaeopteryx_spritesheet_48x48_22: -2841268593771495394
+      05_jungle_archaeopteryx_spritesheet_48x48_23: -2649179247077217666
+      05_jungle_archaeopteryx_spritesheet_48x48_24: -4511865483737652004
+      05_jungle_archaeopteryx_spritesheet_48x48_25: -3612118744039923930
+      05_jungle_archaeopteryx_spritesheet_48x48_26: 3516600878913106029
+      05_jungle_archaeopteryx_spritesheet_48x48_27: 2534813921079089430
+      05_jungle_archaeopteryx_spritesheet_48x48_28: 4949958679476298629
+      05_jungle_archaeopteryx_spritesheet_48x48_29: -2144505029180959610
+      05_jungle_archaeopteryx_spritesheet_48x48_3: -684467740727062093
+      05_jungle_archaeopteryx_spritesheet_48x48_30: -7517746856414622853
+      05_jungle_archaeopteryx_spritesheet_48x48_31: -8639139291243204540
+      05_jungle_archaeopteryx_spritesheet_48x48_32: 8947480940915308906
+      05_jungle_archaeopteryx_spritesheet_48x48_33: -2015817632105999237
+      05_jungle_archaeopteryx_spritesheet_48x48_34: 3303436443901591182
+      05_jungle_archaeopteryx_spritesheet_48x48_35: 7379282404674506658
+      05_jungle_archaeopteryx_spritesheet_48x48_36: 7260129388944410290
+      05_jungle_archaeopteryx_spritesheet_48x48_37: -5743058695157057512
+      05_jungle_archaeopteryx_spritesheet_48x48_38: -1243379429751166813
+      05_jungle_archaeopteryx_spritesheet_48x48_39: 1082879206341956652
+      05_jungle_archaeopteryx_spritesheet_48x48_4: -2896190302400223477
+      05_jungle_archaeopteryx_spritesheet_48x48_40: 7013602809863393799
+      05_jungle_archaeopteryx_spritesheet_48x48_41: 6414530832921002916
+      05_jungle_archaeopteryx_spritesheet_48x48_42: 7684787105344794876
+      05_jungle_archaeopteryx_spritesheet_48x48_43: -8139866933047935924
+      05_jungle_archaeopteryx_spritesheet_48x48_5: 835680925054510781
+      05_jungle_archaeopteryx_spritesheet_48x48_6: -4638656341411945899
+      05_jungle_archaeopteryx_spritesheet_48x48_7: -483774042460416622
+      05_jungle_archaeopteryx_spritesheet_48x48_8: 5352493164544944911
+      05_jungle_archaeopteryx_spritesheet_48x48_9: -2563646997960293383
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

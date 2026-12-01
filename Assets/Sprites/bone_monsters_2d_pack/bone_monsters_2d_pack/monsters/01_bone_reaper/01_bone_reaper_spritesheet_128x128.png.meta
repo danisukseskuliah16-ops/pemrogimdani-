@@ -1,0 +1,1588 @@
+fileFormatVersion: 2
+guid: ed1d6a83200b078428bfdd878ee57750
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2662668203387688642
+    second: 01_bone_reaper_spritesheet_128x128_0
+  - first:
+      213: 8570267099200513000
+    second: 01_bone_reaper_spritesheet_128x128_1
+  - first:
+      213: 2410180894289402560
+    second: 01_bone_reaper_spritesheet_128x128_2
+  - first:
+      213: -891406446411199560
+    second: 01_bone_reaper_spritesheet_128x128_3
+  - first:
+      213: 7193105195072421640
+    second: 01_bone_reaper_spritesheet_128x128_4
+  - first:
+      213: 595988739707330569
+    second: 01_bone_reaper_spritesheet_128x128_5
+  - first:
+      213: -8837376231379428515
+    second: 01_bone_reaper_spritesheet_128x128_6
+  - first:
+      213: -3556385421718216255
+    second: 01_bone_reaper_spritesheet_128x128_7
+  - first:
+      213: -6818134417815897763
+    second: 01_bone_reaper_spritesheet_128x128_8
+  - first:
+      213: -5305248448060188992
+    second: 01_bone_reaper_spritesheet_128x128_9
+  - first:
+      213: 5797727375133511964
+    second: 01_bone_reaper_spritesheet_128x128_10
+  - first:
+      213: 7598373762211328680
+    second: 01_bone_reaper_spritesheet_128x128_11
+  - first:
+      213: -8229662945009792065
+    second: 01_bone_reaper_spritesheet_128x128_12
+  - first:
+      213: 702220122790181843
+    second: 01_bone_reaper_spritesheet_128x128_13
+  - first:
+      213: 7868797446331572593
+    second: 01_bone_reaper_spritesheet_128x128_14
+  - first:
+      213: 6903740219656733011
+    second: 01_bone_reaper_spritesheet_128x128_15
+  - first:
+      213: 8196755059372887288
+    second: 01_bone_reaper_spritesheet_128x128_16
+  - first:
+      213: -8067231603245373955
+    second: 01_bone_reaper_spritesheet_128x128_17
+  - first:
+      213: -2845794907768766462
+    second: 01_bone_reaper_spritesheet_128x128_18
+  - first:
+      213: 2529835140789972545
+    second: 01_bone_reaper_spritesheet_128x128_19
+  - first:
+      213: -8910831920771910572
+    second: 01_bone_reaper_spritesheet_128x128_20
+  - first:
+      213: -1480771288395281673
+    second: 01_bone_reaper_spritesheet_128x128_21
+  - first:
+      213: 2847931114366834294
+    second: 01_bone_reaper_spritesheet_128x128_22
+  - first:
+      213: 3625310573532330969
+    second: 01_bone_reaper_spritesheet_128x128_23
+  - first:
+      213: 185705351108739007
+    second: 01_bone_reaper_spritesheet_128x128_24
+  - first:
+      213: -3290888438271164310
+    second: 01_bone_reaper_spritesheet_128x128_25
+  - first:
+      213: -252196911823901212
+    second: 01_bone_reaper_spritesheet_128x128_26
+  - first:
+      213: 5048156263605258877
+    second: 01_bone_reaper_spritesheet_128x128_27
+  - first:
+      213: -2845871765317947863
+    second: 01_bone_reaper_spritesheet_128x128_28
+  - first:
+      213: -949357714985471454
+    second: 01_bone_reaper_spritesheet_128x128_29
+  - first:
+      213: 3681224114561198077
+    second: 01_bone_reaper_spritesheet_128x128_30
+  - first:
+      213: 7079151251035152475
+    second: 01_bone_reaper_spritesheet_128x128_31
+  - first:
+      213: -7417103999624289490
+    second: 01_bone_reaper_spritesheet_128x128_32
+  - first:
+      213: -5914456512545763613
+    second: 01_bone_reaper_spritesheet_128x128_33
+  - first:
+      213: -2421888646286402405
+    second: 01_bone_reaper_spritesheet_128x128_34
+  - first:
+      213: -6145161641477669086
+    second: 01_bone_reaper_spritesheet_128x128_35
+  - first:
+      213: -413679510175324675
+    second: 01_bone_reaper_spritesheet_128x128_36
+  - first:
+      213: 2541693110885132926
+    second: 01_bone_reaper_spritesheet_128x128_37
+  - first:
+      213: 8048117500614318049
+    second: 01_bone_reaper_spritesheet_128x128_38
+  - first:
+      213: -4659145707341176997
+    second: 01_bone_reaper_spritesheet_128x128_39
+  - first:
+      213: -1025622971611788645
+    second: 01_bone_reaper_spritesheet_128x128_40
+  - first:
+      213: -2668963317357226865
+    second: 01_bone_reaper_spritesheet_128x128_41
+  - first:
+      213: -779303544343658484
+    second: 01_bone_reaper_spritesheet_128x128_42
+  - first:
+      213: -8323489057050164122
+    second: 01_bone_reaper_spritesheet_128x128_43
+  - first:
+      213: 8690726349894222048
+    second: 01_bone_reaper_spritesheet_128x128_44
+  - first:
+      213: 2766052196382785427
+    second: 01_bone_reaper_spritesheet_128x128_45
+  - first:
+      213: -538370009029771446
+    second: 01_bone_reaper_spritesheet_128x128_46
+  - first:
+      213: 4997862082274729093
+    second: 01_bone_reaper_spritesheet_128x128_47
+  - first:
+      213: 7333107253386003152
+    second: 01_bone_reaper_spritesheet_128x128_48
+  - first:
+      213: -3784156086837850516
+    second: 01_bone_reaper_spritesheet_128x128_49
+  - first:
+      213: 4232415287005512590
+    second: 01_bone_reaper_spritesheet_128x128_50
+  - first:
+      213: 1476616810332325208
+    second: 01_bone_reaper_spritesheet_128x128_51
+  - first:
+      213: 518450834593394219
+    second: 01_bone_reaper_spritesheet_128x128_52
+  - first:
+      213: -8538196472870104144
+    second: 01_bone_reaper_spritesheet_128x128_53
+  - first:
+      213: -8512745491105647094
+    second: 01_bone_reaper_spritesheet_128x128_54
+  - first:
+      213: 7503041096814274852
+    second: 01_bone_reaper_spritesheet_128x128_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 1164
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39695e506d4c0bd0800000000000000
+      internalID: -2662668203387688642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1164
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3601ef484bfe670800000000000000
+      internalID: 8570267099200513000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1164
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca9d80f0cea27120800000000000000
+      internalID: 2410180894289402560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1164
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bbca235f8611a3f0800000000000000
+      internalID: -891406446411199560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 1036
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ffe40701b03d360800000000000000
+      internalID: 7193105195072421640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1036
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9006360e990654800800000000000000
+      internalID: 595988739707330569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1036
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b1626d3255b5580800000000000000
+      internalID: -8837376231379428515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 1036
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c1ab1e2d4e25aec0800000000000000
+      internalID: -3556385421718216255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 908
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59f73bfede1161a0800000000000000
+      internalID: -6818134417815897763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 908
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c61e2815a8ff56b0800000000000000
+      internalID: -5305248448060188992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 908
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11146b745aa57050800000000000000
+      internalID: 5797727375133511964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 908
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a23147cda8d27960800000000000000
+      internalID: 7598373762211328680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 908
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb0f75772d5acd80800000000000000
+      internalID: -8229662945009792065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 908
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db3a0d2b79ceb900800000000000000
+      internalID: 702220122790181843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 780
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17128163695933d60800000000000000
+      internalID: 7868797446331572593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 780
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3518736f6230fcf50800000000000000
+      internalID: 6903740219656733011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 780
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc8ec85c49b0c170800000000000000
+      internalID: 8196755059372887288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 780
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df521cf499f6b0090800000000000000
+      internalID: -8067231603245373955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 780
+        width: 66
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200c3daeb94b188d0800000000000000
+      internalID: -2845794907768766462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 780
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e261b28a7cb1320800000000000000
+      internalID: 2529835140789972545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 652
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454bd25649d565480800000000000000
+      internalID: -8910831920771910572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 652
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa0a91db5e337be0800000000000000
+      internalID: -1480771288395281673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 652
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6761e907242e58720800000000000000
+      internalID: 2847931114366834294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 652
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dbbcd742c0bf4230800000000000000
+      internalID: 3625310573532330969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 652
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfb9bd6802c39200800000000000000
+      internalID: 185705351108739007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 652
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a604869b66a6452d0800000000000000
+      internalID: -3290888438271164310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 524
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed2941be34008cf0800000000000000
+      internalID: -252196911823901212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 524
+        width: 66
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7acade1067ae0640800000000000000
+      internalID: 5048156263605258877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 524
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ee8ef15be6188d0800000000000000
+      internalID: -2845871765317947863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 524
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222b389203433d2f0800000000000000
+      internalID: -949357714985471454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 524
+        width: 66
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7a50704d5561330800000000000000
+      internalID: 3681224114561198077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 524
+        width: 66
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50663d4e823e3260800000000000000
+      internalID: 7079151251035152475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 396
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23e348b537211990800000000000000
+      internalID: -7417103999624289490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 396
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eec6325321abeda0800000000000000
+      internalID: -5914456512545763613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 396
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9c1c80ab19b36ed0800000000000000
+      internalID: -2421888646286402405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 396
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ffd58ab0008baa0800000000000000
+      internalID: -6145161641477669086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 396
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df564216da0524af0800000000000000
+      internalID: -413679510175324675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 396
+        width: 90
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7aad5afa68e54320800000000000000
+      internalID: 2541693110885132926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 268
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e798bed938a0bf60800000000000000
+      internalID: 8048117500614318049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 268
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f94251aa3675fb0800000000000000
+      internalID: -4659145707341176997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 268
+        width: 90
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a499f575144c1f0800000000000000
+      internalID: -1025622971611788645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 268
+        width: 79
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84df5ee000f5fad0800000000000000
+      internalID: -2668963317357226865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 268
+        width: 95
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c00813b2e8b5f25f0800000000000000
+      internalID: -779303544343658484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 268
+        width: 90
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6648ca66dc60d7c80800000000000000
+      internalID: -8323489057050164122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 140
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0829dd199ab9870800000000000000
+      internalID: 8690726349894222048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 140
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fb59341ddf26620800000000000000
+      internalID: 2766052196382785427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 140
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f7e0644535788f0800000000000000
+      internalID: -538370009029771446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c11628519fb5540800000000000000
+      internalID: 4997862082274729093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2c9e9c13e64c560800000000000000
+      internalID: 7333107253386003152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 140
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ec56d961afb7bc0800000000000000
+      internalID: -3784156086837850516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 12
+        width: 69
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8385eb774f8cba30800000000000000
+      internalID: 4232415287005512590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 12
+        width: 69
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8558a316a2ffd7410800000000000000
+      internalID: 1476616810332325208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 12
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2ea1758948e13700800000000000000
+      internalID: 518450834593394219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b395149b8b328980800000000000000
+      internalID: -8538196472870104144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06f65b0417acd980800000000000000
+      internalID: -8512745491105647094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_bone_reaper_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 12
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 429a5ceef18202860800000000000000
+      internalID: 7503041096814274852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_bone_reaper_spritesheet_128x128_0: -2662668203387688642
+      01_bone_reaper_spritesheet_128x128_1: 8570267099200513000
+      01_bone_reaper_spritesheet_128x128_10: 5797727375133511964
+      01_bone_reaper_spritesheet_128x128_11: 7598373762211328680
+      01_bone_reaper_spritesheet_128x128_12: -8229662945009792065
+      01_bone_reaper_spritesheet_128x128_13: 702220122790181843
+      01_bone_reaper_spritesheet_128x128_14: 7868797446331572593
+      01_bone_reaper_spritesheet_128x128_15: 6903740219656733011
+      01_bone_reaper_spritesheet_128x128_16: 8196755059372887288
+      01_bone_reaper_spritesheet_128x128_17: -8067231603245373955
+      01_bone_reaper_spritesheet_128x128_18: -2845794907768766462
+      01_bone_reaper_spritesheet_128x128_19: 2529835140789972545
+      01_bone_reaper_spritesheet_128x128_2: 2410180894289402560
+      01_bone_reaper_spritesheet_128x128_20: -8910831920771910572
+      01_bone_reaper_spritesheet_128x128_21: -1480771288395281673
+      01_bone_reaper_spritesheet_128x128_22: 2847931114366834294
+      01_bone_reaper_spritesheet_128x128_23: 3625310573532330969
+      01_bone_reaper_spritesheet_128x128_24: 185705351108739007
+      01_bone_reaper_spritesheet_128x128_25: -3290888438271164310
+      01_bone_reaper_spritesheet_128x128_26: -252196911823901212
+      01_bone_reaper_spritesheet_128x128_27: 5048156263605258877
+      01_bone_reaper_spritesheet_128x128_28: -2845871765317947863
+      01_bone_reaper_spritesheet_128x128_29: -949357714985471454
+      01_bone_reaper_spritesheet_128x128_3: -891406446411199560
+      01_bone_reaper_spritesheet_128x128_30: 3681224114561198077
+      01_bone_reaper_spritesheet_128x128_31: 7079151251035152475
+      01_bone_reaper_spritesheet_128x128_32: -7417103999624289490
+      01_bone_reaper_spritesheet_128x128_33: -5914456512545763613
+      01_bone_reaper_spritesheet_128x128_34: -2421888646286402405
+      01_bone_reaper_spritesheet_128x128_35: -6145161641477669086
+      01_bone_reaper_spritesheet_128x128_36: -413679510175324675
+      01_bone_reaper_spritesheet_128x128_37: 2541693110885132926
+      01_bone_reaper_spritesheet_128x128_38: 8048117500614318049
+      01_bone_reaper_spritesheet_128x128_39: -4659145707341176997
+      01_bone_reaper_spritesheet_128x128_4: 7193105195072421640
+      01_bone_reaper_spritesheet_128x128_40: -1025622971611788645
+      01_bone_reaper_spritesheet_128x128_41: -2668963317357226865
+      01_bone_reaper_spritesheet_128x128_42: -779303544343658484
+      01_bone_reaper_spritesheet_128x128_43: -8323489057050164122
+      01_bone_reaper_spritesheet_128x128_44: 8690726349894222048
+      01_bone_reaper_spritesheet_128x128_45: 2766052196382785427
+      01_bone_reaper_spritesheet_128x128_46: -538370009029771446
+      01_bone_reaper_spritesheet_128x128_47: 4997862082274729093
+      01_bone_reaper_spritesheet_128x128_48: 7333107253386003152
+      01_bone_reaper_spritesheet_128x128_49: -3784156086837850516
+      01_bone_reaper_spritesheet_128x128_5: 595988739707330569
+      01_bone_reaper_spritesheet_128x128_50: 4232415287005512590
+      01_bone_reaper_spritesheet_128x128_51: 1476616810332325208
+      01_bone_reaper_spritesheet_128x128_52: 518450834593394219
+      01_bone_reaper_spritesheet_128x128_53: -8538196472870104144
+      01_bone_reaper_spritesheet_128x128_54: -8512745491105647094
+      01_bone_reaper_spritesheet_128x128_55: 7503041096814274852
+      01_bone_reaper_spritesheet_128x128_6: -8837376231379428515
+      01_bone_reaper_spritesheet_128x128_7: -3556385421718216255
+      01_bone_reaper_spritesheet_128x128_8: -6818134417815897763
+      01_bone_reaper_spritesheet_128x128_9: -5305248448060188992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

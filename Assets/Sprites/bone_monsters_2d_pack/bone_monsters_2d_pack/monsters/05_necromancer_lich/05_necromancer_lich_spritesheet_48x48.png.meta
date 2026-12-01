@@ -1,0 +1,1848 @@
+fileFormatVersion: 2
+guid: 04328373dc3ddcf42b4b3eb18749b95d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1737698449553537313
+    second: 05_necromancer_lich_spritesheet_48x48_0
+  - first:
+      213: -9049128769820554707
+    second: 05_necromancer_lich_spritesheet_48x48_1
+  - first:
+      213: -4718659733178934194
+    second: 05_necromancer_lich_spritesheet_48x48_2
+  - first:
+      213: -8598466547972468317
+    second: 05_necromancer_lich_spritesheet_48x48_3
+  - first:
+      213: -1139519555579494752
+    second: 05_necromancer_lich_spritesheet_48x48_4
+  - first:
+      213: -7639365194938207939
+    second: 05_necromancer_lich_spritesheet_48x48_5
+  - first:
+      213: -9172607693506496803
+    second: 05_necromancer_lich_spritesheet_48x48_6
+  - first:
+      213: -1920797671092095503
+    second: 05_necromancer_lich_spritesheet_48x48_7
+  - first:
+      213: 215692435520226101
+    second: 05_necromancer_lich_spritesheet_48x48_8
+  - first:
+      213: -8123593585342434670
+    second: 05_necromancer_lich_spritesheet_48x48_9
+  - first:
+      213: 5022256884455085915
+    second: 05_necromancer_lich_spritesheet_48x48_10
+  - first:
+      213: -5845565084703039586
+    second: 05_necromancer_lich_spritesheet_48x48_11
+  - first:
+      213: -2904903679313273005
+    second: 05_necromancer_lich_spritesheet_48x48_12
+  - first:
+      213: 205093514572105671
+    second: 05_necromancer_lich_spritesheet_48x48_13
+  - first:
+      213: 5232099612626206961
+    second: 05_necromancer_lich_spritesheet_48x48_14
+  - first:
+      213: 6370290720702600305
+    second: 05_necromancer_lich_spritesheet_48x48_15
+  - first:
+      213: -4439287744538512460
+    second: 05_necromancer_lich_spritesheet_48x48_16
+  - first:
+      213: -1979310817392192825
+    second: 05_necromancer_lich_spritesheet_48x48_17
+  - first:
+      213: 2148401363493911726
+    second: 05_necromancer_lich_spritesheet_48x48_18
+  - first:
+      213: -7475902383416854790
+    second: 05_necromancer_lich_spritesheet_48x48_19
+  - first:
+      213: -3297932091528049531
+    second: 05_necromancer_lich_spritesheet_48x48_20
+  - first:
+      213: -3560016183177707932
+    second: 05_necromancer_lich_spritesheet_48x48_21
+  - first:
+      213: -222843773157905107
+    second: 05_necromancer_lich_spritesheet_48x48_22
+  - first:
+      213: -906453952159077119
+    second: 05_necromancer_lich_spritesheet_48x48_23
+  - first:
+      213: 8039283809173938084
+    second: 05_necromancer_lich_spritesheet_48x48_24
+  - first:
+      213: -7858887764108705603
+    second: 05_necromancer_lich_spritesheet_48x48_25
+  - first:
+      213: -4580896582469075293
+    second: 05_necromancer_lich_spritesheet_48x48_26
+  - first:
+      213: 7700537427088721330
+    second: 05_necromancer_lich_spritesheet_48x48_27
+  - first:
+      213: -6876650987180894589
+    second: 05_necromancer_lich_spritesheet_48x48_28
+  - first:
+      213: 9203114626463135976
+    second: 05_necromancer_lich_spritesheet_48x48_29
+  - first:
+      213: 8146565241638068620
+    second: 05_necromancer_lich_spritesheet_48x48_30
+  - first:
+      213: -8236726766440332408
+    second: 05_necromancer_lich_spritesheet_48x48_31
+  - first:
+      213: -6679167734416462515
+    second: 05_necromancer_lich_spritesheet_48x48_32
+  - first:
+      213: 616044023329492233
+    second: 05_necromancer_lich_spritesheet_48x48_33
+  - first:
+      213: 3208045631376025176
+    second: 05_necromancer_lich_spritesheet_48x48_34
+  - first:
+      213: 1946167955681537752
+    second: 05_necromancer_lich_spritesheet_48x48_35
+  - first:
+      213: 346383725346468152
+    second: 05_necromancer_lich_spritesheet_48x48_36
+  - first:
+      213: 689893344495410780
+    second: 05_necromancer_lich_spritesheet_48x48_37
+  - first:
+      213: 6436918909701106044
+    second: 05_necromancer_lich_spritesheet_48x48_38
+  - first:
+      213: -3408526164969936406
+    second: 05_necromancer_lich_spritesheet_48x48_39
+  - first:
+      213: -6172571544818846179
+    second: 05_necromancer_lich_spritesheet_48x48_40
+  - first:
+      213: -8788058728488883636
+    second: 05_necromancer_lich_spritesheet_48x48_41
+  - first:
+      213: -2419930121843927489
+    second: 05_necromancer_lich_spritesheet_48x48_42
+  - first:
+      213: -3167986585309358841
+    second: 05_necromancer_lich_spritesheet_48x48_43
+  - first:
+      213: -2336501632708183792
+    second: 05_necromancer_lich_spritesheet_48x48_44
+  - first:
+      213: -4204612123889395758
+    second: 05_necromancer_lich_spritesheet_48x48_45
+  - first:
+      213: -623766442876185289
+    second: 05_necromancer_lich_spritesheet_48x48_46
+  - first:
+      213: -5215960369244371104
+    second: 05_necromancer_lich_spritesheet_48x48_47
+  - first:
+      213: 2594537810680492806
+    second: 05_necromancer_lich_spritesheet_48x48_48
+  - first:
+      213: -9162017346842005108
+    second: 05_necromancer_lich_spritesheet_48x48_49
+  - first:
+      213: 403392391381225613
+    second: 05_necromancer_lich_spritesheet_48x48_50
+  - first:
+      213: 381452096035984086
+    second: 05_necromancer_lich_spritesheet_48x48_51
+  - first:
+      213: -171540202611621014
+    second: 05_necromancer_lich_spritesheet_48x48_52
+  - first:
+      213: -1572483409004248866
+    second: 05_necromancer_lich_spritesheet_48x48_53
+  - first:
+      213: -1875400548268265032
+    second: 05_necromancer_lich_spritesheet_48x48_54
+  - first:
+      213: 3332393750779796955
+    second: 05_necromancer_lich_spritesheet_48x48_55
+  - first:
+      213: -8648001817039285322
+    second: 05_necromancer_lich_spritesheet_48x48_56
+  - first:
+      213: 255485038418972954
+    second: 05_necromancer_lich_spritesheet_48x48_57
+  - first:
+      213: -7199964458125440205
+    second: 05_necromancer_lich_spritesheet_48x48_58
+  - first:
+      213: 6397967241865327520
+    second: 05_necromancer_lich_spritesheet_48x48_59
+  - first:
+      213: -1788995085967612509
+    second: 05_necromancer_lich_spritesheet_48x48_60
+  - first:
+      213: -6496715486346718671
+    second: 05_necromancer_lich_spritesheet_48x48_61
+  - first:
+      213: 8585720684249983210
+    second: 05_necromancer_lich_spritesheet_48x48_62
+  - first:
+      213: -6166489048464312548
+    second: 05_necromancer_lich_spritesheet_48x48_63
+  - first:
+      213: 4238549500566917776
+    second: 05_necromancer_lich_spritesheet_48x48_64
+  - first:
+      213: -8809227491170707711
+    second: 05_necromancer_lich_spritesheet_48x48_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 436
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd64d93877472e7e0800000000000000
+      internalID: -1737698449553537313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 436
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2a041404590b6280800000000000000
+      internalID: -9049128769820554707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 436
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c1ee329f3f38eb0800000000000000
+      internalID: -4718659733178934194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 436
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a195033b3c1ca880800000000000000
+      internalID: -8598466547972468317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 388
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aeb21b600d9f20f0800000000000000
+      internalID: -1139519555579494752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 388
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31b93e84d58bf590800000000000000
+      internalID: -7639365194938207939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 388
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6b78cb6e954b080800000000000000
+      internalID: -9172607693506496803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 388
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f57829e1b4f755e0800000000000000
+      internalID: -1920797671092095503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 340
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5330ce7902b4ef200800000000000000
+      internalID: 215692435520226101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 340
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292b50ebca2334f80800000000000000
+      internalID: -8123593585342434670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 340
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5794b00704a2b540800000000000000
+      internalID: 5022256884455085915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 340
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f59dec68160eea0800000000000000
+      internalID: -5845565084703039586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 340
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f9ec79e75bfa7d0800000000000000
+      internalID: -2904903679313273005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 340
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c78ec10773a8d200800000000000000
+      internalID: 205093514572105671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 292
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f04b0870e62c9840800000000000000
+      internalID: 5232099612626206961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 292
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1741273c8a1d76850800000000000000
+      internalID: 6370290720702600305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 292
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b37903115b7462c0800000000000000
+      internalID: -4439287744538512460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 292
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c210456c431884e0800000000000000
+      internalID: -1979310817392192825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 292
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacf40a48a7a0dd10800000000000000
+      internalID: 2148401363493911726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 292
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af631fc2462404890800000000000000
+      internalID: -7475902383416854790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 244
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c0c176c346b32d0800000000000000
+      internalID: -3297932091528049531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 244
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46efc07a428489ec0800000000000000
+      internalID: -3560016183177707932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 244
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2de38cd4cc48ecf0800000000000000
+      internalID: -222843773157905107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 252
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10d2f40eee0ab63f0800000000000000
+      internalID: -906453952159077119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 244
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4af9c5ec706419f60800000000000000
+      internalID: 8039283809173938084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 252
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db003aa773f9fe290800000000000000
+      internalID: -7858887764108705603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 244
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae312134d26d60c0800000000000000
+      internalID: -4580896582469075293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 252
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b54931adfdcdda60800000000000000
+      internalID: 7700537427088721330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 244
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3865eb87c5a3190a0800000000000000
+      internalID: -6876650987180894589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 196
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e879891ef708bf70800000000000000
+      internalID: 9203114626463135976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 196
+        width: 21
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81a167cce96e0170800000000000000
+      internalID: 8146565241638068620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 204
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8834f5e55a441bd80800000000000000
+      internalID: -8236726766440332408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 196
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d2bd25554de43a0800000000000000
+      internalID: -6679167734416462515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 204
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d8e8876c0ac8800800000000000000
+      internalID: 616044023329492233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 196
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85669693184458c20800000000000000
+      internalID: 3208045631376025176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 204
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de65a7c17d220b10800000000000000
+      internalID: 1946167955681537752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 196
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831b049b92a9ec400800000000000000
+      internalID: 346383725346468152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 196
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e1e83775ef29900800000000000000
+      internalID: 689893344495410780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 148
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79aab4e4a7845950800000000000000
+      internalID: 6436918909701106044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 148
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9a759138b72b0d0800000000000000
+      internalID: -3408526164969936406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 148
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d16736832ee965aa0800000000000000
+      internalID: -6172571544818846179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 148
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a2627c52b8a0680800000000000000
+      internalID: -8788058728488883636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 160
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f369932206eaa6ed0800000000000000
+      internalID: -2419930121843927489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 148
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705de614cfc0904d0800000000000000
+      internalID: -3167986585309358841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 160
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019fe45f424139fd0800000000000000
+      internalID: -2336501632708183792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 148
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d79541ec8736a5c0800000000000000
+      internalID: -4204612123889395758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 100
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7355e8d99bfe757f0800000000000000
+      internalID: -623766442876185289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 100
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0678ca4fdaf2d97b0800000000000000
+      internalID: -5215960369244371104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 100
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6033ee17466a10420800000000000000
+      internalID: 2594537810680492806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 112
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81f387f3c9f9d080800000000000000
+      internalID: -9162017346842005108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 100
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d809f512e33299500800000000000000
+      internalID: 403392391381225613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 112
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d29d0b09a03b4500800000000000000
+      internalID: 381452096035984086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 100
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63c2a638119e9df0800000000000000
+      internalID: -171540202611621014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 100
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed04b1fbbaa6d2ae0800000000000000
+      internalID: -1572483409004248866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 52
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1b5ec332d39f5e0800000000000000
+      internalID: -1875400548268265032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 52
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd16f6e57a0f3e20800000000000000
+      internalID: 3332393750779796955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_56
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 52
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3d07e9a202cf780800000000000000
+      internalID: -8648001817039285322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_57
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11d360f94aab8300800000000000000
+      internalID: 255485038418972954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_58
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bcefde876941c90800000000000000
+      internalID: -7199964458125440205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_59
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 52
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3f7fffe452ac850800000000000000
+      internalID: 6397967241865327520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_60
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 4
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a52bf3a2763c27e0800000000000000
+      internalID: -1788995085967612509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_61
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 4
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132568dafa707d5a0800000000000000
+      internalID: -6496715486346718671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_62
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 4
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8a175297b962770800000000000000
+      internalID: 8585720684249983210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_63
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17b2f2c1ea3c6aa0800000000000000
+      internalID: -6166489048464312548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_64
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0925330605a52da30800000000000000
+      internalID: 4238549500566917776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_necromancer_lich_spritesheet_48x48_65
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 4
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1071a2325465fb580800000000000000
+      internalID: -8809227491170707711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      05_necromancer_lich_spritesheet_48x48_0: -1737698449553537313
+      05_necromancer_lich_spritesheet_48x48_1: -9049128769820554707
+      05_necromancer_lich_spritesheet_48x48_10: 5022256884455085915
+      05_necromancer_lich_spritesheet_48x48_11: -5845565084703039586
+      05_necromancer_lich_spritesheet_48x48_12: -2904903679313273005
+      05_necromancer_lich_spritesheet_48x48_13: 205093514572105671
+      05_necromancer_lich_spritesheet_48x48_14: 5232099612626206961
+      05_necromancer_lich_spritesheet_48x48_15: 6370290720702600305
+      05_necromancer_lich_spritesheet_48x48_16: -4439287744538512460
+      05_necromancer_lich_spritesheet_48x48_17: -1979310817392192825
+      05_necromancer_lich_spritesheet_48x48_18: 2148401363493911726
+      05_necromancer_lich_spritesheet_48x48_19: -7475902383416854790
+      05_necromancer_lich_spritesheet_48x48_2: -4718659733178934194
+      05_necromancer_lich_spritesheet_48x48_20: -3297932091528049531
+      05_necromancer_lich_spritesheet_48x48_21: -3560016183177707932
+      05_necromancer_lich_spritesheet_48x48_22: -222843773157905107
+      05_necromancer_lich_spritesheet_48x48_23: -906453952159077119
+      05_necromancer_lich_spritesheet_48x48_24: 8039283809173938084
+      05_necromancer_lich_spritesheet_48x48_25: -7858887764108705603
+      05_necromancer_lich_spritesheet_48x48_26: -4580896582469075293
+      05_necromancer_lich_spritesheet_48x48_27: 7700537427088721330
+      05_necromancer_lich_spritesheet_48x48_28: -6876650987180894589
+      05_necromancer_lich_spritesheet_48x48_29: 9203114626463135976
+      05_necromancer_lich_spritesheet_48x48_3: -8598466547972468317
+      05_necromancer_lich_spritesheet_48x48_30: 8146565241638068620
+      05_necromancer_lich_spritesheet_48x48_31: -8236726766440332408
+      05_necromancer_lich_spritesheet_48x48_32: -6679167734416462515
+      05_necromancer_lich_spritesheet_48x48_33: 616044023329492233
+      05_necromancer_lich_spritesheet_48x48_34: 3208045631376025176
+      05_necromancer_lich_spritesheet_48x48_35: 1946167955681537752
+      05_necromancer_lich_spritesheet_48x48_36: 346383725346468152
+      05_necromancer_lich_spritesheet_48x48_37: 689893344495410780
+      05_necromancer_lich_spritesheet_48x48_38: 6436918909701106044
+      05_necromancer_lich_spritesheet_48x48_39: -3408526164969936406
+      05_necromancer_lich_spritesheet_48x48_4: -1139519555579494752
+      05_necromancer_lich_spritesheet_48x48_40: -6172571544818846179
+      05_necromancer_lich_spritesheet_48x48_41: -8788058728488883636
+      05_necromancer_lich_spritesheet_48x48_42: -2419930121843927489
+      05_necromancer_lich_spritesheet_48x48_43: -3167986585309358841
+      05_necromancer_lich_spritesheet_48x48_44: -2336501632708183792
+      05_necromancer_lich_spritesheet_48x48_45: -4204612123889395758
+      05_necromancer_lich_spritesheet_48x48_46: -623766442876185289
+      05_necromancer_lich_spritesheet_48x48_47: -5215960369244371104
+      05_necromancer_lich_spritesheet_48x48_48: 2594537810680492806
+      05_necromancer_lich_spritesheet_48x48_49: -9162017346842005108
+      05_necromancer_lich_spritesheet_48x48_5: -7639365194938207939
+      05_necromancer_lich_spritesheet_48x48_50: 403392391381225613
+      05_necromancer_lich_spritesheet_48x48_51: 381452096035984086
+      05_necromancer_lich_spritesheet_48x48_52: -171540202611621014
+      05_necromancer_lich_spritesheet_48x48_53: -1572483409004248866
+      05_necromancer_lich_spritesheet_48x48_54: -1875400548268265032
+      05_necromancer_lich_spritesheet_48x48_55: 3332393750779796955
+      05_necromancer_lich_spritesheet_48x48_56: -8648001817039285322
+      05_necromancer_lich_spritesheet_48x48_57: 255485038418972954
+      05_necromancer_lich_spritesheet_48x48_58: -7199964458125440205
+      05_necromancer_lich_spritesheet_48x48_59: 6397967241865327520
+      05_necromancer_lich_spritesheet_48x48_6: -9172607693506496803
+      05_necromancer_lich_spritesheet_48x48_60: -1788995085967612509
+      05_necromancer_lich_spritesheet_48x48_61: -6496715486346718671
+      05_necromancer_lich_spritesheet_48x48_62: 8585720684249983210
+      05_necromancer_lich_spritesheet_48x48_63: -6166489048464312548
+      05_necromancer_lich_spritesheet_48x48_64: 4238549500566917776
+      05_necromancer_lich_spritesheet_48x48_65: -8809227491170707711
+      05_necromancer_lich_spritesheet_48x48_7: -1920797671092095503
+      05_necromancer_lich_spritesheet_48x48_8: 215692435520226101
+      05_necromancer_lich_spritesheet_48x48_9: -8123593585342434670
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

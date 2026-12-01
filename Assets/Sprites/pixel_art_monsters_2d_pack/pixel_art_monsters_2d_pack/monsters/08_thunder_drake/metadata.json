@@ -1,0 +1,169 @@
+{
+  "id": "08_thunder_drake",
+  "name": "Volt Wyvern",
+  "role": "Boss / Elite Elemental Dragon",
+  "description": "Naga wyvern petir bersayap dengan cakaran tajam dan skill semburan halilintar.",
+  "native_frame_size": [
+    32,
+    32
+  ],
+  "upscaled_frame_size": [
+    128,
+    128
+  ],
+  "pivot": {
+    "x": 0.5,
+    "y": 0.85
+  },
+  "animations": {
+    "idle": {
+      "row_index_in_spritesheet": 0,
+      "frame_count": 4,
+      "fps": 6,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/idle/08_thunder_drake_idle_frame_01.png",
+        "frames_128x128/idle/08_thunder_drake_idle_frame_02.png",
+        "frames_128x128/idle/08_thunder_drake_idle_frame_03.png",
+        "frames_128x128/idle/08_thunder_drake_idle_frame_04.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/idle/08_thunder_drake_idle_frame_01.png",
+        "frames_32x32_native/idle/08_thunder_drake_idle_frame_02.png",
+        "frames_32x32_native/idle/08_thunder_drake_idle_frame_03.png",
+        "frames_32x32_native/idle/08_thunder_drake_idle_frame_04.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_idle.gif"
+    },
+    "walk_right": {
+      "row_index_in_spritesheet": 1,
+      "frame_count": 6,
+      "fps": 10,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/walk_right/08_thunder_drake_walk_right_frame_01.png",
+        "frames_128x128/walk_right/08_thunder_drake_walk_right_frame_02.png",
+        "frames_128x128/walk_right/08_thunder_drake_walk_right_frame_03.png",
+        "frames_128x128/walk_right/08_thunder_drake_walk_right_frame_04.png",
+        "frames_128x128/walk_right/08_thunder_drake_walk_right_frame_05.png",
+        "frames_128x128/walk_right/08_thunder_drake_walk_right_frame_06.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/walk_right/08_thunder_drake_walk_right_frame_01.png",
+        "frames_32x32_native/walk_right/08_thunder_drake_walk_right_frame_02.png",
+        "frames_32x32_native/walk_right/08_thunder_drake_walk_right_frame_03.png",
+        "frames_32x32_native/walk_right/08_thunder_drake_walk_right_frame_04.png",
+        "frames_32x32_native/walk_right/08_thunder_drake_walk_right_frame_05.png",
+        "frames_32x32_native/walk_right/08_thunder_drake_walk_right_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_walk_right.gif"
+    },
+    "walk_left": {
+      "row_index_in_spritesheet": 2,
+      "frame_count": 6,
+      "fps": 10,
+      "loop": true,
+      "frames_128x128": [
+        "frames_128x128/walk_left/08_thunder_drake_walk_left_frame_01.png",
+        "frames_128x128/walk_left/08_thunder_drake_walk_left_frame_02.png",
+        "frames_128x128/walk_left/08_thunder_drake_walk_left_frame_03.png",
+        "frames_128x128/walk_left/08_thunder_drake_walk_left_frame_04.png",
+        "frames_128x128/walk_left/08_thunder_drake_walk_left_frame_05.png",
+        "frames_128x128/walk_left/08_thunder_drake_walk_left_frame_06.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/walk_left/08_thunder_drake_walk_left_frame_01.png",
+        "frames_32x32_native/walk_left/08_thunder_drake_walk_left_frame_02.png",
+        "frames_32x32_native/walk_left/08_thunder_drake_walk_left_frame_03.png",
+        "frames_32x32_native/walk_left/08_thunder_drake_walk_left_frame_04.png",
+        "frames_32x32_native/walk_left/08_thunder_drake_walk_left_frame_05.png",
+        "frames_32x32_native/walk_left/08_thunder_drake_walk_left_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_walk_left.gif"
+    },
+    "attack": {
+      "row_index_in_spritesheet": 3,
+      "frame_count": 5,
+      "fps": 12,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/attack/08_thunder_drake_attack_frame_01.png",
+        "frames_128x128/attack/08_thunder_drake_attack_frame_02.png",
+        "frames_128x128/attack/08_thunder_drake_attack_frame_03.png",
+        "frames_128x128/attack/08_thunder_drake_attack_frame_04.png",
+        "frames_128x128/attack/08_thunder_drake_attack_frame_05.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/attack/08_thunder_drake_attack_frame_01.png",
+        "frames_32x32_native/attack/08_thunder_drake_attack_frame_02.png",
+        "frames_32x32_native/attack/08_thunder_drake_attack_frame_03.png",
+        "frames_32x32_native/attack/08_thunder_drake_attack_frame_04.png",
+        "frames_32x32_native/attack/08_thunder_drake_attack_frame_05.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_attack.gif"
+    },
+    "skill": {
+      "row_index_in_spritesheet": 4,
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/skill/08_thunder_drake_skill_frame_01.png",
+        "frames_128x128/skill/08_thunder_drake_skill_frame_02.png",
+        "frames_128x128/skill/08_thunder_drake_skill_frame_03.png",
+        "frames_128x128/skill/08_thunder_drake_skill_frame_04.png",
+        "frames_128x128/skill/08_thunder_drake_skill_frame_05.png",
+        "frames_128x128/skill/08_thunder_drake_skill_frame_06.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/skill/08_thunder_drake_skill_frame_01.png",
+        "frames_32x32_native/skill/08_thunder_drake_skill_frame_02.png",
+        "frames_32x32_native/skill/08_thunder_drake_skill_frame_03.png",
+        "frames_32x32_native/skill/08_thunder_drake_skill_frame_04.png",
+        "frames_32x32_native/skill/08_thunder_drake_skill_frame_05.png",
+        "frames_32x32_native/skill/08_thunder_drake_skill_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_skill.gif"
+    },
+    "hurt": {
+      "row_index_in_spritesheet": 5,
+      "frame_count": 3,
+      "fps": 8,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/hurt/08_thunder_drake_hurt_frame_01.png",
+        "frames_128x128/hurt/08_thunder_drake_hurt_frame_02.png",
+        "frames_128x128/hurt/08_thunder_drake_hurt_frame_03.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/hurt/08_thunder_drake_hurt_frame_01.png",
+        "frames_32x32_native/hurt/08_thunder_drake_hurt_frame_02.png",
+        "frames_32x32_native/hurt/08_thunder_drake_hurt_frame_03.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_hurt.gif"
+    },
+    "death": {
+      "row_index_in_spritesheet": 6,
+      "frame_count": 6,
+      "fps": 8,
+      "loop": false,
+      "frames_128x128": [
+        "frames_128x128/death/08_thunder_drake_death_frame_01.png",
+        "frames_128x128/death/08_thunder_drake_death_frame_02.png",
+        "frames_128x128/death/08_thunder_drake_death_frame_03.png",
+        "frames_128x128/death/08_thunder_drake_death_frame_04.png",
+        "frames_128x128/death/08_thunder_drake_death_frame_05.png",
+        "frames_128x128/death/08_thunder_drake_death_frame_06.png"
+      ],
+      "frames_32x32": [
+        "frames_32x32_native/death/08_thunder_drake_death_frame_01.png",
+        "frames_32x32_native/death/08_thunder_drake_death_frame_02.png",
+        "frames_32x32_native/death/08_thunder_drake_death_frame_03.png",
+        "frames_32x32_native/death/08_thunder_drake_death_frame_04.png",
+        "frames_32x32_native/death/08_thunder_drake_death_frame_05.png",
+        "frames_32x32_native/death/08_thunder_drake_death_frame_06.png"
+      ],
+      "gif_preview": "animations_gif/08_thunder_drake_death.gif"
+    }
+  }
+}

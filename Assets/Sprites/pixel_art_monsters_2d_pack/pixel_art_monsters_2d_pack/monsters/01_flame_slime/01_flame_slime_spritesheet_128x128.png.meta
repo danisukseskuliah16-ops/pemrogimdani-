@@ -1,0 +1,2212 @@
+fileFormatVersion: 2
+guid: f5eb7ad9442e9c340980ca609626a192
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3559973834736805814
+    second: 01_flame_slime_spritesheet_128x128_0
+  - first:
+      213: 8613718853336115275
+    second: 01_flame_slime_spritesheet_128x128_1
+  - first:
+      213: 4059207788957781313
+    second: 01_flame_slime_spritesheet_128x128_2
+  - first:
+      213: -8006164039298898747
+    second: 01_flame_slime_spritesheet_128x128_3
+  - first:
+      213: 4524484778552050893
+    second: 01_flame_slime_spritesheet_128x128_4
+  - first:
+      213: -5704928840559194335
+    second: 01_flame_slime_spritesheet_128x128_5
+  - first:
+      213: 510643341511197548
+    second: 01_flame_slime_spritesheet_128x128_6
+  - first:
+      213: 2893136237032016248
+    second: 01_flame_slime_spritesheet_128x128_7
+  - first:
+      213: 6220122332361974238
+    second: 01_flame_slime_spritesheet_128x128_8
+  - first:
+      213: -706330399938626776
+    second: 01_flame_slime_spritesheet_128x128_9
+  - first:
+      213: -432649818258920007
+    second: 01_flame_slime_spritesheet_128x128_10
+  - first:
+      213: 2817319989248213224
+    second: 01_flame_slime_spritesheet_128x128_11
+  - first:
+      213: 8282095903758281207
+    second: 01_flame_slime_spritesheet_128x128_12
+  - first:
+      213: 8294167689849029388
+    second: 01_flame_slime_spritesheet_128x128_13
+  - first:
+      213: 9835416482819120
+    second: 01_flame_slime_spritesheet_128x128_14
+  - first:
+      213: -2967386203239911373
+    second: 01_flame_slime_spritesheet_128x128_15
+  - first:
+      213: -3358279457987731328
+    second: 01_flame_slime_spritesheet_128x128_16
+  - first:
+      213: 1122500820100657561
+    second: 01_flame_slime_spritesheet_128x128_17
+  - first:
+      213: 1540690602111109610
+    second: 01_flame_slime_spritesheet_128x128_18
+  - first:
+      213: -7532027968540805908
+    second: 01_flame_slime_spritesheet_128x128_19
+  - first:
+      213: 8222715053243515438
+    second: 01_flame_slime_spritesheet_128x128_20
+  - first:
+      213: -4753859764560671042
+    second: 01_flame_slime_spritesheet_128x128_21
+  - first:
+      213: -1407097435890356792
+    second: 01_flame_slime_spritesheet_128x128_22
+  - first:
+      213: -293066346890175378
+    second: 01_flame_slime_spritesheet_128x128_23
+  - first:
+      213: -2952666780866169985
+    second: 01_flame_slime_spritesheet_128x128_24
+  - first:
+      213: -2889288198790954616
+    second: 01_flame_slime_spritesheet_128x128_25
+  - first:
+      213: 8724261500834379266
+    second: 01_flame_slime_spritesheet_128x128_26
+  - first:
+      213: 8610718678987658657
+    second: 01_flame_slime_spritesheet_128x128_27
+  - first:
+      213: -183023160673950345
+    second: 01_flame_slime_spritesheet_128x128_28
+  - first:
+      213: -470769760818734950
+    second: 01_flame_slime_spritesheet_128x128_29
+  - first:
+      213: 6282964141171152044
+    second: 01_flame_slime_spritesheet_128x128_30
+  - first:
+      213: 8036116602242556999
+    second: 01_flame_slime_spritesheet_128x128_31
+  - first:
+      213: 4552514839400984907
+    second: 01_flame_slime_spritesheet_128x128_32
+  - first:
+      213: -7434356486593522541
+    second: 01_flame_slime_spritesheet_128x128_33
+  - first:
+      213: 6601017156839959787
+    second: 01_flame_slime_spritesheet_128x128_34
+  - first:
+      213: -6687723167849414180
+    second: 01_flame_slime_spritesheet_128x128_35
+  - first:
+      213: 3670407522591989287
+    second: 01_flame_slime_spritesheet_128x128_36
+  - first:
+      213: 3319885662021782119
+    second: 01_flame_slime_spritesheet_128x128_37
+  - first:
+      213: -4247928398122775275
+    second: 01_flame_slime_spritesheet_128x128_38
+  - first:
+      213: -4185075822810156458
+    second: 01_flame_slime_spritesheet_128x128_39
+  - first:
+      213: -8446303688556544317
+    second: 01_flame_slime_spritesheet_128x128_40
+  - first:
+      213: -8551759259365018204
+    second: 01_flame_slime_spritesheet_128x128_41
+  - first:
+      213: -3547283376441034902
+    second: 01_flame_slime_spritesheet_128x128_42
+  - first:
+      213: -1506197841972756627
+    second: 01_flame_slime_spritesheet_128x128_43
+  - first:
+      213: 3552878168166015392
+    second: 01_flame_slime_spritesheet_128x128_44
+  - first:
+      213: 8784924301343948474
+    second: 01_flame_slime_spritesheet_128x128_45
+  - first:
+      213: 371986268245968620
+    second: 01_flame_slime_spritesheet_128x128_46
+  - first:
+      213: 38696816054286831
+    second: 01_flame_slime_spritesheet_128x128_47
+  - first:
+      213: -4909269044815506853
+    second: 01_flame_slime_spritesheet_128x128_48
+  - first:
+      213: -9024915234145820816
+    second: 01_flame_slime_spritesheet_128x128_49
+  - first:
+      213: 3979343040263795254
+    second: 01_flame_slime_spritesheet_128x128_50
+  - first:
+      213: 3059010264296478300
+    second: 01_flame_slime_spritesheet_128x128_51
+  - first:
+      213: 6224723296078918064
+    second: 01_flame_slime_spritesheet_128x128_52
+  - first:
+      213: -1689323582289162272
+    second: 01_flame_slime_spritesheet_128x128_53
+  - first:
+      213: -8388762978346866132
+    second: 01_flame_slime_spritesheet_128x128_54
+  - first:
+      213: 131306092523576002
+    second: 01_flame_slime_spritesheet_128x128_55
+  - first:
+      213: -640084789932613026
+    second: 01_flame_slime_spritesheet_128x128_56
+  - first:
+      213: -8730711255988400429
+    second: 01_flame_slime_spritesheet_128x128_57
+  - first:
+      213: -1994731622640481333
+    second: 01_flame_slime_spritesheet_128x128_58
+  - first:
+      213: -7092479317717955051
+    second: 01_flame_slime_spritesheet_128x128_59
+  - first:
+      213: -269005226490530316
+    second: 01_flame_slime_spritesheet_128x128_60
+  - first:
+      213: 3861669669447077725
+    second: 01_flame_slime_spritesheet_128x128_61
+  - first:
+      213: 8725154907112757108
+    second: 01_flame_slime_spritesheet_128x128_62
+  - first:
+      213: 6222543765911567957
+    second: 01_flame_slime_spritesheet_128x128_63
+  - first:
+      213: 4494786925061393968
+    second: 01_flame_slime_spritesheet_128x128_64
+  - first:
+      213: -7823303329204576434
+    second: 01_flame_slime_spritesheet_128x128_65
+  - first:
+      213: -3021663537021274640
+    second: 01_flame_slime_spritesheet_128x128_66
+  - first:
+      213: 2930991418002219820
+    second: 01_flame_slime_spritesheet_128x128_67
+  - first:
+      213: -1149063414397741563
+    second: 01_flame_slime_spritesheet_128x128_68
+  - first:
+      213: 6476306612698643013
+    second: 01_flame_slime_spritesheet_128x128_69
+  - first:
+      213: -7610691761854208120
+    second: 01_flame_slime_spritesheet_128x128_70
+  - first:
+      213: 5298222005370875844
+    second: 01_flame_slime_spritesheet_128x128_71
+  - first:
+      213: -4627252030150453168
+    second: 01_flame_slime_spritesheet_128x128_72
+  - first:
+      213: 7388735833508685264
+    second: 01_flame_slime_spritesheet_128x128_73
+  - first:
+      213: -7268979004319008459
+    second: 01_flame_slime_spritesheet_128x128_74
+  - first:
+      213: -8714688049767663882
+    second: 01_flame_slime_spritesheet_128x128_75
+  - first:
+      213: 8285839076761239552
+    second: 01_flame_slime_spritesheet_128x128_76
+  - first:
+      213: -7863715609375555344
+    second: 01_flame_slime_spritesheet_128x128_77
+  - first:
+      213: 8987176559581683218
+    second: 01_flame_slime_spritesheet_128x128_78
+  - first:
+      213: -2117459118412445065
+    second: 01_flame_slime_spritesheet_128x128_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 779
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48d3daa8ae689ec0800000000000000
+      internalID: -3559973834736805814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 779
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b482f20e8a31a8770800000000000000
+      internalID: 8613718853336115275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 779
+        width: 70
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dc35a3af3355830800000000000000
+      internalID: 4059207788957781313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 779
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c42518893464e090800000000000000
+      internalID: -8006164039298898747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 651
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4c1413fe23ace30800000000000000
+      internalID: 4524484778552050893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 663
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12f869d027504d0b0800000000000000
+      internalID: -5704928840559194335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 651
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6381b1e96b261700800000000000000
+      internalID: 510643341511197548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 651
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8798a1f341c762820800000000000000
+      internalID: 2893136237032016248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 663
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1e8ef3e40525650800000000000000
+      internalID: 6220122332361974238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 651
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b39995e3c9236f0800000000000000
+      internalID: -706330399938626776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd2a86584beef9f0800000000000000
+      internalID: -432649818258920007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 651
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e04fb97a91291720800000000000000
+      internalID: 2817319989248213224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 523
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9ea33185aefe270800000000000000
+      internalID: 8282095903758281207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 535
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0349fcc19dca1370800000000000000
+      internalID: 8294167689849029388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 523
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c2da95241f22000800000000000000
+      internalID: 9835416482819120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 523
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3307d7458f9b1d6d0800000000000000
+      internalID: -2967386203239911373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 535
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080662a30aef461d0800000000000000
+      internalID: -3358279457987731328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 523
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9913f227c8ce39f00800000000000000
+      internalID: 1122500820100657561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae98d9f80f1a16510800000000000000
+      internalID: 1540690602111109610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 523
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce471d0187cd87790800000000000000
+      internalID: -7532027968540805908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 395
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2246dd66c3fc1270800000000000000
+      internalID: 8222715053243515438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 395
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebec65d2bb5e60eb0800000000000000
+      internalID: -4753859764560671042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 395
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd6461565cf87ce0800000000000000
+      internalID: -1407097435890356792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 395
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c5df1d5b1deebf0800000000000000
+      internalID: -293066346890175378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 395
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73306ae4350607d0800000000000000
+      internalID: -2952666780866169985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8814659f0bf27e7d0800000000000000
+      internalID: -2889288198790954616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20679d4ac9dc21970800000000000000
+      internalID: 8724261500834379266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 347
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a551e9540b6f7770800000000000000
+      internalID: 8610718678987658657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 267
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7752c52b765c57df0800000000000000
+      internalID: -183023160673950345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a985763956d7779f0800000000000000
+      internalID: -470769760818734950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 279
+        width: 78
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4160b0992913750800000000000000
+      internalID: 6282964141171152044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 279
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744694af875068f60800000000000000
+      internalID: 8036116602242556999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 279
+        width: 62
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41b03d4028cd2f30800000000000000
+      internalID: 4552514839400984907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 339
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394d8f21a2cd3d890800000000000000
+      internalID: -7434356486593522541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 343
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bec64b561268b9b50800000000000000
+      internalID: 6601017156839959787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 267
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd18f20463f6033a0800000000000000
+      internalID: -6687723167849414180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 335
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e5405f138efe230800000000000000
+      internalID: 3670407522591989287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 267
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a88bb8b6a921e20800000000000000
+      internalID: 3319885662021782119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51d099ed0a35c05c0800000000000000
+      internalID: -4247928398122775275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652335f66bf9be5c0800000000000000
+      internalID: -4185075822810156458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cef382bb83b8ca80800000000000000
+      internalID: -8446303688556544317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5f3e4434c025980800000000000000
+      internalID: -8551759259365018204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67759d309485cec0800000000000000
+      internalID: -3547283376441034902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 299
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ff0cbfa09e81be0800000000000000
+      internalID: -1506197841972756627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1a6c7bedb5e4130800000000000000
+      internalID: 3552878168166015392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 327
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe7d488b125ae970800000000000000
+      internalID: 8784924301343948474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 323
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6cf144a8f892500800000000000000
+      internalID: 371986268245968620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 315
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9bad69c8a798000800000000000000
+      internalID: 38696816054286831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5253fc60d5cedbb0800000000000000
+      internalID: -4909269044815506853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 319
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f1abc196f01c280800000000000000
+      internalID: -9024915234145820816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632b8526967793730800000000000000
+      internalID: 3979343040263795254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c565aa7c0a9c37a20800000000000000
+      internalID: 3059010264296478300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b1f1e79bd8a26650800000000000000
+      internalID: 6224723296078918064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0efc6fef6215e88e0800000000000000
+      internalID: -1689323582289162272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 307
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2aefaa4480259b80800000000000000
+      internalID: -8388762978346866132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 311
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca56b9023e72d100800000000000000
+      internalID: 131306092523576002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 299
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52afed5646fd17f0800000000000000
+      internalID: -640084789932613026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de8e46be5846d680800000000000000
+      internalID: -8730711255988400429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_58
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb8642682a4154e0800000000000000
+      internalID: -1994731622640481333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_59
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 303
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51ecd9a53a3729d90800000000000000
+      internalID: -7092479317717955051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_60
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5fe48fb2d444cf0800000000000000
+      internalID: -269005226490530316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_61
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f0b47ba18679530800000000000000
+      internalID: 3861669669447077725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_62
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 295
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47756b0092af51970800000000000000
+      internalID: 8725154907112757108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_63
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55efa7e269aea5650800000000000000
+      internalID: 6222543765911567957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_64
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 287
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03eca59d4e0b06e30800000000000000
+      internalID: 4494786925061393968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_65
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f51ac521b0e6390800000000000000
+      internalID: -7823303329204576434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_66
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f5b815c505e016d0800000000000000
+      internalID: -3021663537021274640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_67
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 267
+        width: 62
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c23adb56a29fca820800000000000000
+      internalID: 2930991418002219820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_68
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 139
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506dc60a9e4bd00f0800000000000000
+      internalID: -1149063414397741563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_69
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 139
+        width: 62
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a7a622d8670e950800000000000000
+      internalID: 6476306612698643013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_70
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 139
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88720bf6a24616690800000000000000
+      internalID: -7610691761854208120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_71
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 11
+        width: 62
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfe94bb7d0178940800000000000000
+      internalID: 5298222005370875844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_72
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 7
+        width: 78
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0585da87bc2b8cfb0800000000000000
+      internalID: -4627252030150453168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_73
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 0
+        width: 86
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d52c77e7101a8660800000000000000
+      internalID: 7388735833508685264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_74
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 0
+        width: 94
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539fac7bb166f1b90800000000000000
+      internalID: -7268979004319008459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_75
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6b14124653f0780800000000000000
+      internalID: -8714688049767663882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_76
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00087647db63df270800000000000000
+      internalID: 8285839076761239552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_77
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 11
+        width: 54
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0c97821587ed290800000000000000
+      internalID: -7863715609375555344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_78
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 11
+        width: 38
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e559ff67dd8bc70800000000000000
+      internalID: 8987176559581683218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 01_flame_slime_spritesheet_128x128_79
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 23
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a4d9c86264d92e0800000000000000
+      internalID: -2117459118412445065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      01_flame_slime_spritesheet_128x128_0: -3559973834736805814
+      01_flame_slime_spritesheet_128x128_1: 8613718853336115275
+      01_flame_slime_spritesheet_128x128_10: -432649818258920007
+      01_flame_slime_spritesheet_128x128_11: 2817319989248213224
+      01_flame_slime_spritesheet_128x128_12: 8282095903758281207
+      01_flame_slime_spritesheet_128x128_13: 8294167689849029388
+      01_flame_slime_spritesheet_128x128_14: 9835416482819120
+      01_flame_slime_spritesheet_128x128_15: -2967386203239911373
+      01_flame_slime_spritesheet_128x128_16: -3358279457987731328
+      01_flame_slime_spritesheet_128x128_17: 1122500820100657561
+      01_flame_slime_spritesheet_128x128_18: 1540690602111109610
+      01_flame_slime_spritesheet_128x128_19: -7532027968540805908
+      01_flame_slime_spritesheet_128x128_2: 4059207788957781313
+      01_flame_slime_spritesheet_128x128_20: 8222715053243515438
+      01_flame_slime_spritesheet_128x128_21: -4753859764560671042
+      01_flame_slime_spritesheet_128x128_22: -1407097435890356792
+      01_flame_slime_spritesheet_128x128_23: -293066346890175378
+      01_flame_slime_spritesheet_128x128_24: -2952666780866169985
+      01_flame_slime_spritesheet_128x128_25: -2889288198790954616
+      01_flame_slime_spritesheet_128x128_26: 8724261500834379266
+      01_flame_slime_spritesheet_128x128_27: 8610718678987658657
+      01_flame_slime_spritesheet_128x128_28: -183023160673950345
+      01_flame_slime_spritesheet_128x128_29: -470769760818734950
+      01_flame_slime_spritesheet_128x128_3: -8006164039298898747
+      01_flame_slime_spritesheet_128x128_30: 6282964141171152044
+      01_flame_slime_spritesheet_128x128_31: 8036116602242556999
+      01_flame_slime_spritesheet_128x128_32: 4552514839400984907
+      01_flame_slime_spritesheet_128x128_33: -7434356486593522541
+      01_flame_slime_spritesheet_128x128_34: 6601017156839959787
+      01_flame_slime_spritesheet_128x128_35: -6687723167849414180
+      01_flame_slime_spritesheet_128x128_36: 3670407522591989287
+      01_flame_slime_spritesheet_128x128_37: 3319885662021782119
+      01_flame_slime_spritesheet_128x128_38: -4247928398122775275
+      01_flame_slime_spritesheet_128x128_39: -4185075822810156458
+      01_flame_slime_spritesheet_128x128_4: 4524484778552050893
+      01_flame_slime_spritesheet_128x128_40: -8446303688556544317
+      01_flame_slime_spritesheet_128x128_41: -8551759259365018204
+      01_flame_slime_spritesheet_128x128_42: -3547283376441034902
+      01_flame_slime_spritesheet_128x128_43: -1506197841972756627
+      01_flame_slime_spritesheet_128x128_44: 3552878168166015392
+      01_flame_slime_spritesheet_128x128_45: 8784924301343948474
+      01_flame_slime_spritesheet_128x128_46: 371986268245968620
+      01_flame_slime_spritesheet_128x128_47: 38696816054286831
+      01_flame_slime_spritesheet_128x128_48: -4909269044815506853
+      01_flame_slime_spritesheet_128x128_49: -9024915234145820816
+      01_flame_slime_spritesheet_128x128_5: -5704928840559194335
+      01_flame_slime_spritesheet_128x128_50: 3979343040263795254
+      01_flame_slime_spritesheet_128x128_51: 3059010264296478300
+      01_flame_slime_spritesheet_128x128_52: 6224723296078918064
+      01_flame_slime_spritesheet_128x128_53: -1689323582289162272
+      01_flame_slime_spritesheet_128x128_54: -8388762978346866132
+      01_flame_slime_spritesheet_128x128_55: 131306092523576002
+      01_flame_slime_spritesheet_128x128_56: -640084789932613026
+      01_flame_slime_spritesheet_128x128_57: -8730711255988400429
+      01_flame_slime_spritesheet_128x128_58: -1994731622640481333
+      01_flame_slime_spritesheet_128x128_59: -7092479317717955051
+      01_flame_slime_spritesheet_128x128_6: 510643341511197548
+      01_flame_slime_spritesheet_128x128_60: -269005226490530316
+      01_flame_slime_spritesheet_128x128_61: 3861669669447077725
+      01_flame_slime_spritesheet_128x128_62: 8725154907112757108
+      01_flame_slime_spritesheet_128x128_63: 6222543765911567957
+      01_flame_slime_spritesheet_128x128_64: 4494786925061393968
+      01_flame_slime_spritesheet_128x128_65: -7823303329204576434
+      01_flame_slime_spritesheet_128x128_66: -3021663537021274640
+      01_flame_slime_spritesheet_128x128_67: 2930991418002219820
+      01_flame_slime_spritesheet_128x128_68: -1149063414397741563
+      01_flame_slime_spritesheet_128x128_69: 6476306612698643013
+      01_flame_slime_spritesheet_128x128_7: 2893136237032016248
+      01_flame_slime_spritesheet_128x128_70: -7610691761854208120
+      01_flame_slime_spritesheet_128x128_71: 5298222005370875844
+      01_flame_slime_spritesheet_128x128_72: -4627252030150453168
+      01_flame_slime_spritesheet_128x128_73: 7388735833508685264
+      01_flame_slime_spritesheet_128x128_74: -7268979004319008459
+      01_flame_slime_spritesheet_128x128_75: -8714688049767663882
+      01_flame_slime_spritesheet_128x128_76: 8285839076761239552
+      01_flame_slime_spritesheet_128x128_77: -7863715609375555344
+      01_flame_slime_spritesheet_128x128_78: 8987176559581683218
+      01_flame_slime_spritesheet_128x128_79: -2117459118412445065
+      01_flame_slime_spritesheet_128x128_8: 6220122332361974238
+      01_flame_slime_spritesheet_128x128_9: -706330399938626776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,286 @@
+{
+  "package_name": "2D Pixel Art Forest Tilesets (4 Themes) & Red Dragon Boss Pack",
+  "resolutions_included": [
+    "32x32 px (Native Pixel Art)",
+    "64x64 px (HD Nearest-Neighbor Upscaled)"
+  ],
+  "sheet_grid": {
+    "columns": 8,
+    "rows": 4,
+    "total_tiles_per_theme": 32
+  },
+  "themes": [
+    "01_Emerald_Forest",
+    "02_Mystic_Night_Forest",
+    "03_Autumn_Ruins_Forest",
+    "04_Volcanic_Boss_Arena"
+  ],
+  "tiles": [
+    {
+      "id": 1,
+      "row": 0,
+      "col": 0,
+      "name": "ground_top_left",
+      "type": "solid_9slice",
+      "desc": "Sudut kiri atas tanah utama"
+    },
+    {
+      "id": 2,
+      "row": 0,
+      "col": 1,
+      "name": "ground_top_mid_1",
+      "type": "solid_9slice",
+      "desc": "Permukaan atas tanah utama (Varian A)"
+    },
+    {
+      "id": 3,
+      "row": 0,
+      "col": 2,
+      "name": "ground_top_mid_2",
+      "type": "solid_9slice",
+      "desc": "Permukaan atas tanah utama (Varian B)"
+    },
+    {
+      "id": 4,
+      "row": 0,
+      "col": 3,
+      "name": "ground_top_right",
+      "type": "solid_9slice",
+      "desc": "Sudut kanan atas tanah utama"
+    },
+    {
+      "id": 5,
+      "row": 0,
+      "col": 4,
+      "name": "platform_left",
+      "type": "one_way_platform",
+      "desc": "Ujung kiri platform melayang"
+    },
+    {
+      "id": 6,
+      "row": 0,
+      "col": 5,
+      "name": "platform_mid",
+      "type": "one_way_platform",
+      "desc": "Bagian tengah platform melayang"
+    },
+    {
+      "id": 7,
+      "row": 0,
+      "col": 6,
+      "name": "platform_right",
+      "type": "one_way_platform",
+      "desc": "Ujung kanan platform melayang"
+    },
+    {
+      "id": 8,
+      "row": 0,
+      "col": 7,
+      "name": "platform_single",
+      "type": "one_way_platform",
+      "desc": "Platform pijakan melayang tunggal (1 blok)"
+    },
+    {
+      "id": 9,
+      "row": 1,
+      "col": 0,
+      "name": "ground_mid_left",
+      "type": "solid_9slice",
+      "desc": "Dinding tanah sebelah kiri"
+    },
+    {
+      "id": 10,
+      "row": 1,
+      "col": 1,
+      "name": "ground_center_1",
+      "type": "solid_9slice",
+      "desc": "Isian tengah tanah / batu (Varian A)"
+    },
+    {
+      "id": 11,
+      "row": 1,
+      "col": 2,
+      "name": "ground_center_2",
+      "type": "solid_9slice",
+      "desc": "Isian tengah tanah dengan batu/inti magma (Varian B)"
+    },
+    {
+      "id": 12,
+      "row": 1,
+      "col": 3,
+      "name": "ground_mid_right",
+      "type": "solid_9slice",
+      "desc": "Dinding tanah sebelah kanan"
+    },
+    {
+      "id": 13,
+      "row": 1,
+      "col": 4,
+      "name": "slope_up_left",
+      "type": "slope_45_up",
+      "desc": "Tanjakan miring 45 derajat naik ke kanan"
+    },
+    {
+      "id": 14,
+      "row": 1,
+      "col": 5,
+      "name": "slope_down_right",
+      "type": "slope_45_down",
+      "desc": "Turunan miring 45 derajat turun ke kanan"
+    },
+    {
+      "id": 15,
+      "row": 1,
+      "col": 6,
+      "name": "slope_fill_left",
+      "type": "solid_slope_sub",
+      "desc": "Isian sambungan bawah tanjakan kiri"
+    },
+    {
+      "id": 16,
+      "row": 1,
+      "col": 7,
+      "name": "slope_fill_right",
+      "type": "solid_slope_sub",
+      "desc": "Isian sambungan bawah turunan kanan"
+    },
+    {
+      "id": 17,
+      "row": 2,
+      "col": 0,
+      "name": "ground_bot_left",
+      "type": "solid_9slice",
+      "desc": "Sudut bawah kiri langit-langit tanah"
+    },
+    {
+      "id": 18,
+      "row": 2,
+      "col": 1,
+      "name": "ground_bot_mid",
+      "type": "solid_9slice",
+      "desc": "Bagian bawah langit-langit tanah"
+    },
+    {
+      "id": 19,
+      "row": 2,
+      "col": 2,
+      "name": "ground_bot_right",
+      "type": "solid_9slice",
+      "desc": "Sudut bawah kanan langit-langit tanah"
+    },
+    {
+      "id": 20,
+      "row": 2,
+      "col": 3,
+      "name": "inner_corner_tl",
+      "type": "solid_inner_corner",
+      "desc": "Sudut dalam (inner corner) kiri atas"
+    },
+    {
+      "id": 21,
+      "row": 2,
+      "col": 4,
+      "name": "inner_corner_tr",
+      "type": "solid_inner_corner",
+      "desc": "Sudut dalam (inner corner) kanan atas"
+    },
+    {
+      "id": 22,
+      "row": 2,
+      "col": 5,
+      "name": "stone_brick_block",
+      "type": "solid_block",
+      "desc": "Blok batu kuno / obsidian solid"
+    },
+    {
+      "id": 23,
+      "row": 2,
+      "col": 6,
+      "name": "pillar_top",
+      "type": "background_pillar",
+      "desc": "Kepala pilar batu kuno / batang pohon"
+    },
+    {
+      "id": 24,
+      "row": 2,
+      "col": 7,
+      "name": "pillar_mid",
+      "type": "background_pillar",
+      "desc": "Batang pilar batu kuno (bisa ditumpuk vertikal)"
+    },
+    {
+      "id": 25,
+      "row": 3,
+      "col": 0,
+      "name": "liquid_surface_1",
+      "type": "hazard_liquid_anim",
+      "desc": "Permukaan air / rawa bercahaya / lava (Frame 1)"
+    },
+    {
+      "id": 26,
+      "row": 3,
+      "col": 1,
+      "name": "liquid_surface_2",
+      "type": "hazard_liquid_anim",
+      "desc": "Permukaan air / rawa bercahaya / lava (Frame 2)"
+    },
+    {
+      "id": 27,
+      "row": 3,
+      "col": 2,
+      "name": "liquid_deep",
+      "type": "hazard_liquid_fill",
+      "desc": "Isian air dalam / magma bawah permukaan"
+    },
+    {
+      "id": 28,
+      "row": 3,
+      "col": 3,
+      "name": "hazard_spikes",
+      "type": "hazard_damage",
+      "desc": "Jebakan duri tajam (thorns / kristal / obsidian)"
+    },
+    {
+      "id": 29,
+      "row": 3,
+      "col": 4,
+      "name": "prop_deco_1",
+      "type": "decoration_prop",
+      "desc": "Rumpun jamur bercahaya / jamur hutan / bara api"
+    },
+    {
+      "id": 30,
+      "row": 3,
+      "col": 5,
+      "name": "prop_deco_2",
+      "type": "decoration_prop",
+      "desc": "Batu Rune Kuno / Totem Bercahaya / Obelisk"
+    },
+    {
+      "id": 31,
+      "row": 3,
+      "col": 6,
+      "name": "prop_deco_3",
+      "type": "decoration_prop",
+      "desc": "Kristal Energi / Mercusuar Api / Semburan Magma"
+    },
+    {
+      "id": 32,
+      "row": 3,
+      "col": 7,
+      "name": "bridge_tile",
+      "type": "one_way_bridge",
+      "desc": "Segmen jembatan gantung (bisa disambung horizontal)"
+    }
+  ],
+  "dragon_boss_animations": {
+    "01_Idle": 4,
+    "02_Enraged": 12,
+    "03_Walking": 10,
+    "04_Stomp_Attack": 8,
+    "05_Fire_Breath": 17,
+    "06_Hurt": 4,
+    "07_Death": 6,
+    "total_frames": 61
+  }
+}

@@ -1,0 +1,2420 @@
+fileFormatVersion: 2
+guid: b7b1b58cc5248da42b5392010a502ecc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4077241366337274399
+    second: 07_bone_pterodactyl_spritesheet_48x48_0
+  - first:
+      213: -1509366072265442672
+    second: 07_bone_pterodactyl_spritesheet_48x48_1
+  - first:
+      213: 4279594571026376170
+    second: 07_bone_pterodactyl_spritesheet_48x48_2
+  - first:
+      213: -2127945706364785369
+    second: 07_bone_pterodactyl_spritesheet_48x48_3
+  - first:
+      213: 4645009270223092598
+    second: 07_bone_pterodactyl_spritesheet_48x48_4
+  - first:
+      213: -8958357873001997893
+    second: 07_bone_pterodactyl_spritesheet_48x48_5
+  - first:
+      213: -3212966824687741774
+    second: 07_bone_pterodactyl_spritesheet_48x48_6
+  - first:
+      213: 1760239716014717727
+    second: 07_bone_pterodactyl_spritesheet_48x48_7
+  - first:
+      213: 8639132844711861541
+    second: 07_bone_pterodactyl_spritesheet_48x48_8
+  - first:
+      213: -3222410634710093436
+    second: 07_bone_pterodactyl_spritesheet_48x48_9
+  - first:
+      213: 7070824925815999079
+    second: 07_bone_pterodactyl_spritesheet_48x48_10
+  - first:
+      213: -6905824979960435515
+    second: 07_bone_pterodactyl_spritesheet_48x48_11
+  - first:
+      213: 3486143933471080143
+    second: 07_bone_pterodactyl_spritesheet_48x48_12
+  - first:
+      213: -7860950442628883519
+    second: 07_bone_pterodactyl_spritesheet_48x48_13
+  - first:
+      213: 8484480731620552975
+    second: 07_bone_pterodactyl_spritesheet_48x48_14
+  - first:
+      213: -5221177612257697355
+    second: 07_bone_pterodactyl_spritesheet_48x48_15
+  - first:
+      213: 8628254430160543724
+    second: 07_bone_pterodactyl_spritesheet_48x48_16
+  - first:
+      213: 8555687316253767302
+    second: 07_bone_pterodactyl_spritesheet_48x48_17
+  - first:
+      213: 3437625671686305076
+    second: 07_bone_pterodactyl_spritesheet_48x48_18
+  - first:
+      213: 6273679845802143395
+    second: 07_bone_pterodactyl_spritesheet_48x48_19
+  - first:
+      213: 4172713394618619065
+    second: 07_bone_pterodactyl_spritesheet_48x48_20
+  - first:
+      213: -6541715735235279048
+    second: 07_bone_pterodactyl_spritesheet_48x48_21
+  - first:
+      213: 7660968078593748970
+    second: 07_bone_pterodactyl_spritesheet_48x48_22
+  - first:
+      213: 2511893820136056235
+    second: 07_bone_pterodactyl_spritesheet_48x48_23
+  - first:
+      213: 8085968202930844100
+    second: 07_bone_pterodactyl_spritesheet_48x48_24
+  - first:
+      213: -7662035496173170745
+    second: 07_bone_pterodactyl_spritesheet_48x48_25
+  - first:
+      213: 6137709873570288752
+    second: 07_bone_pterodactyl_spritesheet_48x48_26
+  - first:
+      213: 2937967717695957675
+    second: 07_bone_pterodactyl_spritesheet_48x48_27
+  - first:
+      213: -2516547127413055692
+    second: 07_bone_pterodactyl_spritesheet_48x48_28
+  - first:
+      213: 4252440038842877340
+    second: 07_bone_pterodactyl_spritesheet_48x48_29
+  - first:
+      213: 2657579952103149944
+    second: 07_bone_pterodactyl_spritesheet_48x48_30
+  - first:
+      213: 8593095555693843992
+    second: 07_bone_pterodactyl_spritesheet_48x48_31
+  - first:
+      213: -209906162337453588
+    second: 07_bone_pterodactyl_spritesheet_48x48_32
+  - first:
+      213: -1615815962181389971
+    second: 07_bone_pterodactyl_spritesheet_48x48_33
+  - first:
+      213: -7431800853553647841
+    second: 07_bone_pterodactyl_spritesheet_48x48_34
+  - first:
+      213: -4330672460521581912
+    second: 07_bone_pterodactyl_spritesheet_48x48_35
+  - first:
+      213: -7368522147633153152
+    second: 07_bone_pterodactyl_spritesheet_48x48_36
+  - first:
+      213: 2786808807969363890
+    second: 07_bone_pterodactyl_spritesheet_48x48_37
+  - first:
+      213: -1033255254879644400
+    second: 07_bone_pterodactyl_spritesheet_48x48_38
+  - first:
+      213: 7592840114517058405
+    second: 07_bone_pterodactyl_spritesheet_48x48_39
+  - first:
+      213: -5666351521037788961
+    second: 07_bone_pterodactyl_spritesheet_48x48_40
+  - first:
+      213: 4843181219522428987
+    second: 07_bone_pterodactyl_spritesheet_48x48_41
+  - first:
+      213: 9200313948322957816
+    second: 07_bone_pterodactyl_spritesheet_48x48_42
+  - first:
+      213: 6424399571714950533
+    second: 07_bone_pterodactyl_spritesheet_48x48_43
+  - first:
+      213: 4107732361408646671
+    second: 07_bone_pterodactyl_spritesheet_48x48_44
+  - first:
+      213: -7615215113671060934
+    second: 07_bone_pterodactyl_spritesheet_48x48_45
+  - first:
+      213: 2012566796979206534
+    second: 07_bone_pterodactyl_spritesheet_48x48_46
+  - first:
+      213: -4949444746131856765
+    second: 07_bone_pterodactyl_spritesheet_48x48_47
+  - first:
+      213: 3264979126880315598
+    second: 07_bone_pterodactyl_spritesheet_48x48_48
+  - first:
+      213: 3418657176093511662
+    second: 07_bone_pterodactyl_spritesheet_48x48_49
+  - first:
+      213: -4872352415225326077
+    second: 07_bone_pterodactyl_spritesheet_48x48_50
+  - first:
+      213: 5848823746494386770
+    second: 07_bone_pterodactyl_spritesheet_48x48_51
+  - first:
+      213: -7426718035538843826
+    second: 07_bone_pterodactyl_spritesheet_48x48_52
+  - first:
+      213: 333728601364731834
+    second: 07_bone_pterodactyl_spritesheet_48x48_53
+  - first:
+      213: 3617469250098962489
+    second: 07_bone_pterodactyl_spritesheet_48x48_54
+  - first:
+      213: 1939730554300403435
+    second: 07_bone_pterodactyl_spritesheet_48x48_55
+  - first:
+      213: -5710310986995841279
+    second: 07_bone_pterodactyl_spritesheet_48x48_56
+  - first:
+      213: -3756825702538785817
+    second: 07_bone_pterodactyl_spritesheet_48x48_57
+  - first:
+      213: 2544392207340012772
+    second: 07_bone_pterodactyl_spritesheet_48x48_58
+  - first:
+      213: -7186470352214172762
+    second: 07_bone_pterodactyl_spritesheet_48x48_59
+  - first:
+      213: 4064211296355124251
+    second: 07_bone_pterodactyl_spritesheet_48x48_60
+  - first:
+      213: -8862000526226402512
+    second: 07_bone_pterodactyl_spritesheet_48x48_61
+  - first:
+      213: 7601206621314717224
+    second: 07_bone_pterodactyl_spritesheet_48x48_62
+  - first:
+      213: 8439933333296036510
+    second: 07_bone_pterodactyl_spritesheet_48x48_63
+  - first:
+      213: 6772597935687054650
+    second: 07_bone_pterodactyl_spritesheet_48x48_64
+  - first:
+      213: -1480386423664563461
+    second: 07_bone_pterodactyl_spritesheet_48x48_65
+  - first:
+      213: 768567306210931640
+    second: 07_bone_pterodactyl_spritesheet_48x48_66
+  - first:
+      213: 9023895884780121257
+    second: 07_bone_pterodactyl_spritesheet_48x48_67
+  - first:
+      213: 7454034680465142240
+    second: 07_bone_pterodactyl_spritesheet_48x48_68
+  - first:
+      213: 3555169314782052849
+    second: 07_bone_pterodactyl_spritesheet_48x48_69
+  - first:
+      213: -3464414079289042666
+    second: 07_bone_pterodactyl_spritesheet_48x48_70
+  - first:
+      213: 8896551366158607994
+    second: 07_bone_pterodactyl_spritesheet_48x48_71
+  - first:
+      213: -3971548090587245515
+    second: 07_bone_pterodactyl_spritesheet_48x48_72
+  - first:
+      213: -2865612307152279444
+    second: 07_bone_pterodactyl_spritesheet_48x48_73
+  - first:
+      213: -1402710674655922485
+    second: 07_bone_pterodactyl_spritesheet_48x48_74
+  - first:
+      213: -7353176313128060637
+    second: 07_bone_pterodactyl_spritesheet_48x48_75
+  - first:
+      213: 3450636342914989944
+    second: 07_bone_pterodactyl_spritesheet_48x48_76
+  - first:
+      213: 7583318970970903202
+    second: 07_bone_pterodactyl_spritesheet_48x48_77
+  - first:
+      213: -9084500585333553840
+    second: 07_bone_pterodactyl_spritesheet_48x48_78
+  - first:
+      213: 9156785151552947289
+    second: 07_bone_pterodactyl_spritesheet_48x48_79
+  - first:
+      213: 7405479140707214426
+    second: 07_bone_pterodactyl_spritesheet_48x48_80
+  - first:
+      213: -8698428774379463953
+    second: 07_bone_pterodactyl_spritesheet_48x48_81
+  - first:
+      213: -5953006803983258172
+    second: 07_bone_pterodactyl_spritesheet_48x48_82
+  - first:
+      213: 8368858643191741310
+    second: 07_bone_pterodactyl_spritesheet_48x48_83
+  - first:
+      213: 8017299749710237019
+    second: 07_bone_pterodactyl_spritesheet_48x48_84
+  - first:
+      213: 6121036360596443696
+    second: 07_bone_pterodactyl_spritesheet_48x48_85
+  - first:
+      213: 6099706476054372612
+    second: 07_bone_pterodactyl_spritesheet_48x48_86
+  - first:
+      213: -5736634677444546913
+    second: 07_bone_pterodactyl_spritesheet_48x48_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 353
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed30f7549aba67c0800000000000000
+      internalID: -4077241366337274399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 351
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a7792ed87ad0be0800000000000000
+      internalID: -1509366072265442672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 356
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5a7bc869c246b30800000000000000
+      internalID: 4279594571026376170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 352
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d2fc687a40872e0800000000000000
+      internalID: -2127945706364785369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 355
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b3b0a2253667040800000000000000
+      internalID: 4645009270223092598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 352
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb954e85af48da380800000000000000
+      internalID: -8958357873001997893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 358
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b45f5b22bf3963d0800000000000000
+      internalID: -3212966824687741774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 349
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b779012b0ad6810800000000000000
+      internalID: 1760239716014717727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 355
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52dd578dc8d54e770800000000000000
+      internalID: 8639132844711861541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 346
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481f9adc992b743d0800000000000000
+      internalID: -3222410634710093436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 356
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76a8d34aecd902260800000000000000
+      internalID: 7070824925815999079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 349
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc6074f4c49920a0800000000000000
+      internalID: -6905824979960435515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 353
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce3d66ef65416030800000000000000
+      internalID: 3486143933471080143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 351
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cbd726b83b48e290800000000000000
+      internalID: -7860950442628883519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 354
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f01b3efc54eeeb570800000000000000
+      internalID: 8484480731620552975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 350
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b16828ef96aa87b0800000000000000
+      internalID: -5221177612257697355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 303
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefd86590b7bdb770800000000000000
+      internalID: 8628254430160543724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 305
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686fe9eb848ebb670800000000000000
+      internalID: 8555687316253767302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 304
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43530a7c556e4bf20800000000000000
+      internalID: 3437625671686305076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 308
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae60939496901750800000000000000
+      internalID: 6273679845802143395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 304
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4d1c379b478e930800000000000000
+      internalID: 4172713394618619065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 307
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837c7b3c2382735a0800000000000000
+      internalID: -6541715735235279048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 301
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aefef20c0e9315a60800000000000000
+      internalID: 7660968078593748970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 310
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba565beee1a0cd220800000000000000
+      internalID: 2511893820136056235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 298
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1fbc04d31273070800000000000000
+      internalID: 8085968202930844100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 307
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf0a2abf4bfaa590800000000000000
+      internalID: -7662035496173170745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 301
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074909c6c968d2550800000000000000
+      internalID: 6137709873570288752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 308
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa25deb212c5c820800000000000000
+      internalID: 2937967717695957675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 303
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fd30a88bd631dd0800000000000000
+      internalID: -2516547127413055692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 305
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95c0e75fa3b30b30800000000000000
+      internalID: 4252440038842877340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 302
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871de4fc2ee91e420800000000000000
+      internalID: 2657579952103149944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 306
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8169e1631eec04770800000000000000
+      internalID: 8593095555693843992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 258
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9e5bd1573461df0800000000000000
+      internalID: -209906162337453588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 256
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61b5cf71f77399e0800000000000000
+      internalID: -1615815962181389971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 261
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f6d72cf70fcd890800000000000000
+      internalID: -7431800853553647841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 257
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a25b00975c56e3c0800000000000000
+      internalID: -4330672460521581912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 258
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b3ab69520cdb990800000000000000
+      internalID: -7368522147633153152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 256
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b791ff78dbbca620800000000000000
+      internalID: 2786808807969363890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 259
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015d792f1d329a1f0800000000000000
+      internalID: -1033255254879644400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 255
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56320260bdf2f5960800000000000000
+      internalID: 7592840114517058405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 208
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd85c0030531d51b0800000000000000
+      internalID: -5666351521037788961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 210
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b304a7ca8af663340800000000000000
+      internalID: 4843181219522428987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 209
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f98cd76ac41eaf70800000000000000
+      internalID: 9200313948322957816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 213
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585cd3f5f5d082950800000000000000
+      internalID: 6424399571714950533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 208
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e832aa1d8910930800000000000000
+      internalID: 4107732361408646671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 210
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3253758332515690800000000000000
+      internalID: -7615215113671060934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 207
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689f0bcb6d21eeb10800000000000000
+      internalID: 2012566796979206534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 211
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38223670a3a005bb0800000000000000
+      internalID: -4949444746131856765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 165
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec824c0a7398f4d20800000000000000
+      internalID: 3264979126880315598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 163
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefc4edb692817f20800000000000000
+      internalID: 3418657176093511662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 168
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3065afd0b4de16cb0800000000000000
+      internalID: -4872352415225326077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 164
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252daa385323b2150800000000000000
+      internalID: 5848823746494386770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 162
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4768bc8b4ffee890800000000000000
+      internalID: -7426718035538843826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 160
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab79bbf0564a1a400800000000000000
+      internalID: 333728601364731834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 161
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9302c06ed15d33230800000000000000
+      internalID: 3617469250098962489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 156
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee0c0979ae4bea10800000000000000
+      internalID: 1939730554300403435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_56
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 152
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1074a1f6966e0c0b0800000000000000
+      internalID: -5710310986995841279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_57
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 163
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb4e159de21ddbc0800000000000000
+      internalID: -3756825702538785817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_58
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 159
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e406c75b3f7f4320800000000000000
+      internalID: 2544392207340012772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_59
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 158
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abd56b4a47844c90800000000000000
+      internalID: -7186470352214172762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_60
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 115
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14806314aaf66830800000000000000
+      internalID: 4064211296355124251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_61
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 117
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03353fa6979d30580800000000000000
+      internalID: -8862000526226402512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_62
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 116
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8269fcf2629ec7960800000000000000
+      internalID: 7601206621314717224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_63
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 120
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ab61366aaa02570800000000000000
+      internalID: 8439933333296036510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_64
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 112
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35bb2390f91dfd50800000000000000
+      internalID: 6772597935687054650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_65
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 114
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfaa92f146c947be0800000000000000
+      internalID: -1480386423664563461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_66
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 108
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b37ea894ef7aaa00800000000000000
+      internalID: 768567306210931640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_67
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 113
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acad6e1f715b3d70800000000000000
+      internalID: 9023895884780121257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_68
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 104
+        width: 30
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e131987c0d027760800000000000000
+      internalID: 7454034680465142240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_69
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 111
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f104fbd7af765130800000000000000
+      internalID: 3555169314782052849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_70
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 115
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6195d1900cdebefc0800000000000000
+      internalID: -3464414079289042666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_71
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 110
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7666e1e456e67b70800000000000000
+      internalID: 8896551366158607994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_72
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 66
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5349a24cd0a32e8c0800000000000000
+      internalID: -3971548090587245515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_73
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 60
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6863301acc4b38d0800000000000000
+      internalID: -2865612307152279444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_74
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 65
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc63c72c212988ce0800000000000000
+      internalID: -1402710674655922485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_75
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 56
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3297f2d1a1544f990800000000000000
+      internalID: -7353176313128060637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_76
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 60
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f308cb87f13ef20800000000000000
+      internalID: 3450636342914989944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_77
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 52
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2933b0d6c5d3960800000000000000
+      internalID: 7583318970970903202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_78
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 59
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0558d5179de5de180800000000000000
+      internalID: -9084500585333553840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_79
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 6
+        width: 125
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95482e2a49f631f70800000000000000
+      internalID: 9156785151552947289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_80
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 12
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a542b65ea0c85c660800000000000000
+      internalID: 7405479140707214426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_81
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea531fad19f84780800000000000000
+      internalID: -8698428774379463953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_82
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 8
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd28172adba26da0800000000000000
+      internalID: -5953006803983258172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_83
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7bb6ea8898242470800000000000000
+      internalID: 8368858643191741310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_84
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 4
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d8e4715ab234f60800000000000000
+      internalID: 8017299749710237019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_85
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 12
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032d99aa32a42f450800000000000000
+      internalID: 6121036360596443696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_86
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 0
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401ee5be8b286a450800000000000000
+      internalID: 6099706476054372612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 07_bone_pterodactyl_spritesheet_48x48_87
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 9
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eeab4a7216360b0800000000000000
+      internalID: -5736634677444546913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      07_bone_pterodactyl_spritesheet_48x48_0: -4077241366337274399
+      07_bone_pterodactyl_spritesheet_48x48_1: -1509366072265442672
+      07_bone_pterodactyl_spritesheet_48x48_10: 7070824925815999079
+      07_bone_pterodactyl_spritesheet_48x48_11: -6905824979960435515
+      07_bone_pterodactyl_spritesheet_48x48_12: 3486143933471080143
+      07_bone_pterodactyl_spritesheet_48x48_13: -7860950442628883519
+      07_bone_pterodactyl_spritesheet_48x48_14: 8484480731620552975
+      07_bone_pterodactyl_spritesheet_48x48_15: -5221177612257697355
+      07_bone_pterodactyl_spritesheet_48x48_16: 8628254430160543724
+      07_bone_pterodactyl_spritesheet_48x48_17: 8555687316253767302
+      07_bone_pterodactyl_spritesheet_48x48_18: 3437625671686305076
+      07_bone_pterodactyl_spritesheet_48x48_19: 6273679845802143395
+      07_bone_pterodactyl_spritesheet_48x48_2: 4279594571026376170
+      07_bone_pterodactyl_spritesheet_48x48_20: 4172713394618619065
+      07_bone_pterodactyl_spritesheet_48x48_21: -6541715735235279048
+      07_bone_pterodactyl_spritesheet_48x48_22: 7660968078593748970
+      07_bone_pterodactyl_spritesheet_48x48_23: 2511893820136056235
+      07_bone_pterodactyl_spritesheet_48x48_24: 8085968202930844100
+      07_bone_pterodactyl_spritesheet_48x48_25: -7662035496173170745
+      07_bone_pterodactyl_spritesheet_48x48_26: 6137709873570288752
+      07_bone_pterodactyl_spritesheet_48x48_27: 2937967717695957675
+      07_bone_pterodactyl_spritesheet_48x48_28: -2516547127413055692
+      07_bone_pterodactyl_spritesheet_48x48_29: 4252440038842877340
+      07_bone_pterodactyl_spritesheet_48x48_3: -2127945706364785369
+      07_bone_pterodactyl_spritesheet_48x48_30: 2657579952103149944
+      07_bone_pterodactyl_spritesheet_48x48_31: 8593095555693843992
+      07_bone_pterodactyl_spritesheet_48x48_32: -209906162337453588
+      07_bone_pterodactyl_spritesheet_48x48_33: -1615815962181389971
+      07_bone_pterodactyl_spritesheet_48x48_34: -7431800853553647841
+      07_bone_pterodactyl_spritesheet_48x48_35: -4330672460521581912
+      07_bone_pterodactyl_spritesheet_48x48_36: -7368522147633153152
+      07_bone_pterodactyl_spritesheet_48x48_37: 2786808807969363890
+      07_bone_pterodactyl_spritesheet_48x48_38: -1033255254879644400
+      07_bone_pterodactyl_spritesheet_48x48_39: 7592840114517058405
+      07_bone_pterodactyl_spritesheet_48x48_4: 4645009270223092598
+      07_bone_pterodactyl_spritesheet_48x48_40: -5666351521037788961
+      07_bone_pterodactyl_spritesheet_48x48_41: 4843181219522428987
+      07_bone_pterodactyl_spritesheet_48x48_42: 9200313948322957816
+      07_bone_pterodactyl_spritesheet_48x48_43: 6424399571714950533
+      07_bone_pterodactyl_spritesheet_48x48_44: 4107732361408646671
+      07_bone_pterodactyl_spritesheet_48x48_45: -7615215113671060934
+      07_bone_pterodactyl_spritesheet_48x48_46: 2012566796979206534
+      07_bone_pterodactyl_spritesheet_48x48_47: -4949444746131856765
+      07_bone_pterodactyl_spritesheet_48x48_48: 3264979126880315598
+      07_bone_pterodactyl_spritesheet_48x48_49: 3418657176093511662
+      07_bone_pterodactyl_spritesheet_48x48_5: -8958357873001997893
+      07_bone_pterodactyl_spritesheet_48x48_50: -4872352415225326077
+      07_bone_pterodactyl_spritesheet_48x48_51: 5848823746494386770
+      07_bone_pterodactyl_spritesheet_48x48_52: -7426718035538843826
+      07_bone_pterodactyl_spritesheet_48x48_53: 333728601364731834
+      07_bone_pterodactyl_spritesheet_48x48_54: 3617469250098962489
+      07_bone_pterodactyl_spritesheet_48x48_55: 1939730554300403435
+      07_bone_pterodactyl_spritesheet_48x48_56: -5710310986995841279
+      07_bone_pterodactyl_spritesheet_48x48_57: -3756825702538785817
+      07_bone_pterodactyl_spritesheet_48x48_58: 2544392207340012772
+      07_bone_pterodactyl_spritesheet_48x48_59: -7186470352214172762
+      07_bone_pterodactyl_spritesheet_48x48_6: -3212966824687741774
+      07_bone_pterodactyl_spritesheet_48x48_60: 4064211296355124251
+      07_bone_pterodactyl_spritesheet_48x48_61: -8862000526226402512
+      07_bone_pterodactyl_spritesheet_48x48_62: 7601206621314717224
+      07_bone_pterodactyl_spritesheet_48x48_63: 8439933333296036510
+      07_bone_pterodactyl_spritesheet_48x48_64: 6772597935687054650
+      07_bone_pterodactyl_spritesheet_48x48_65: -1480386423664563461
+      07_bone_pterodactyl_spritesheet_48x48_66: 768567306210931640
+      07_bone_pterodactyl_spritesheet_48x48_67: 9023895884780121257
+      07_bone_pterodactyl_spritesheet_48x48_68: 7454034680465142240
+      07_bone_pterodactyl_spritesheet_48x48_69: 3555169314782052849
+      07_bone_pterodactyl_spritesheet_48x48_7: 1760239716014717727
+      07_bone_pterodactyl_spritesheet_48x48_70: -3464414079289042666
+      07_bone_pterodactyl_spritesheet_48x48_71: 8896551366158607994
+      07_bone_pterodactyl_spritesheet_48x48_72: -3971548090587245515
+      07_bone_pterodactyl_spritesheet_48x48_73: -2865612307152279444
+      07_bone_pterodactyl_spritesheet_48x48_74: -1402710674655922485
+      07_bone_pterodactyl_spritesheet_48x48_75: -7353176313128060637
+      07_bone_pterodactyl_spritesheet_48x48_76: 3450636342914989944
+      07_bone_pterodactyl_spritesheet_48x48_77: 7583318970970903202
+      07_bone_pterodactyl_spritesheet_48x48_78: -9084500585333553840
+      07_bone_pterodactyl_spritesheet_48x48_79: 9156785151552947289
+      07_bone_pterodactyl_spritesheet_48x48_8: 8639132844711861541
+      07_bone_pterodactyl_spritesheet_48x48_80: 7405479140707214426
+      07_bone_pterodactyl_spritesheet_48x48_81: -8698428774379463953
+      07_bone_pterodactyl_spritesheet_48x48_82: -5953006803983258172
+      07_bone_pterodactyl_spritesheet_48x48_83: 8368858643191741310
+      07_bone_pterodactyl_spritesheet_48x48_84: 8017299749710237019
+      07_bone_pterodactyl_spritesheet_48x48_85: 6121036360596443696
+      07_bone_pterodactyl_spritesheet_48x48_86: 6099706476054372612
+      07_bone_pterodactyl_spritesheet_48x48_87: -5736634677444546913
+      07_bone_pterodactyl_spritesheet_48x48_9: -3222410634710093436
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

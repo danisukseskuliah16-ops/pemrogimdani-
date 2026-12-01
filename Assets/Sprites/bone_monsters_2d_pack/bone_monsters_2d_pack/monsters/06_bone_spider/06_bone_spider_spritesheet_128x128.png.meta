@@ -1,0 +1,1640 @@
+fileFormatVersion: 2
+guid: 4e169bad85c7c444084627b06f5447c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -238272167258813861
+    second: 06_bone_spider_spritesheet_128x128_0
+  - first:
+      213: -4286447800840542311
+    second: 06_bone_spider_spritesheet_128x128_1
+  - first:
+      213: 9147262599747125865
+    second: 06_bone_spider_spritesheet_128x128_2
+  - first:
+      213: -1283864332452659561
+    second: 06_bone_spider_spritesheet_128x128_3
+  - first:
+      213: 6162882719659519259
+    second: 06_bone_spider_spritesheet_128x128_4
+  - first:
+      213: -6002110353636542457
+    second: 06_bone_spider_spritesheet_128x128_5
+  - first:
+      213: 475881632210033082
+    second: 06_bone_spider_spritesheet_128x128_6
+  - first:
+      213: 1080855060689424795
+    second: 06_bone_spider_spritesheet_128x128_7
+  - first:
+      213: -5256264918124536875
+    second: 06_bone_spider_spritesheet_128x128_8
+  - first:
+      213: 3594538965271012118
+    second: 06_bone_spider_spritesheet_128x128_9
+  - first:
+      213: 5814982987131250287
+    second: 06_bone_spider_spritesheet_128x128_10
+  - first:
+      213: -6758461555294331686
+    second: 06_bone_spider_spritesheet_128x128_11
+  - first:
+      213: -9198810001075512422
+    second: 06_bone_spider_spritesheet_128x128_12
+  - first:
+      213: 6172290952319493350
+    second: 06_bone_spider_spritesheet_128x128_13
+  - first:
+      213: -2372154632122728658
+    second: 06_bone_spider_spritesheet_128x128_14
+  - first:
+      213: -6558639982144624962
+    second: 06_bone_spider_spritesheet_128x128_15
+  - first:
+      213: -999483323163684818
+    second: 06_bone_spider_spritesheet_128x128_16
+  - first:
+      213: -5690187248521102254
+    second: 06_bone_spider_spritesheet_128x128_17
+  - first:
+      213: -1406459824187265825
+    second: 06_bone_spider_spritesheet_128x128_18
+  - first:
+      213: 7924163003204859481
+    second: 06_bone_spider_spritesheet_128x128_19
+  - first:
+      213: -6165198908206795120
+    second: 06_bone_spider_spritesheet_128x128_20
+  - first:
+      213: -8011093571661391188
+    second: 06_bone_spider_spritesheet_128x128_21
+  - first:
+      213: 4416298174882840941
+    second: 06_bone_spider_spritesheet_128x128_22
+  - first:
+      213: 6146629400289471717
+    second: 06_bone_spider_spritesheet_128x128_23
+  - first:
+      213: 7825750922392694247
+    second: 06_bone_spider_spritesheet_128x128_24
+  - first:
+      213: -2644127106282309981
+    second: 06_bone_spider_spritesheet_128x128_25
+  - first:
+      213: 6263743375364445339
+    second: 06_bone_spider_spritesheet_128x128_26
+  - first:
+      213: 3346050016626046879
+    second: 06_bone_spider_spritesheet_128x128_27
+  - first:
+      213: 6430243150381276158
+    second: 06_bone_spider_spritesheet_128x128_28
+  - first:
+      213: 1926798171565967534
+    second: 06_bone_spider_spritesheet_128x128_29
+  - first:
+      213: -402451276004107430
+    second: 06_bone_spider_spritesheet_128x128_30
+  - first:
+      213: -5921843469613847482
+    second: 06_bone_spider_spritesheet_128x128_31
+  - first:
+      213: -3914846036374120451
+    second: 06_bone_spider_spritesheet_128x128_32
+  - first:
+      213: -8558224222052552811
+    second: 06_bone_spider_spritesheet_128x128_33
+  - first:
+      213: -2706432376500880569
+    second: 06_bone_spider_spritesheet_128x128_34
+  - first:
+      213: 5278787700697649449
+    second: 06_bone_spider_spritesheet_128x128_35
+  - first:
+      213: 8757622549863435676
+    second: 06_bone_spider_spritesheet_128x128_36
+  - first:
+      213: 4890840682055703125
+    second: 06_bone_spider_spritesheet_128x128_37
+  - first:
+      213: 6484215269315587849
+    second: 06_bone_spider_spritesheet_128x128_38
+  - first:
+      213: 2076540178572380799
+    second: 06_bone_spider_spritesheet_128x128_39
+  - first:
+      213: -705746254053563599
+    second: 06_bone_spider_spritesheet_128x128_40
+  - first:
+      213: 7884247545947212946
+    second: 06_bone_spider_spritesheet_128x128_41
+  - first:
+      213: 5698066060331935270
+    second: 06_bone_spider_spritesheet_128x128_42
+  - first:
+      213: 2042572919805841929
+    second: 06_bone_spider_spritesheet_128x128_43
+  - first:
+      213: 1191029916784811423
+    second: 06_bone_spider_spritesheet_128x128_44
+  - first:
+      213: 5044475417655139537
+    second: 06_bone_spider_spritesheet_128x128_45
+  - first:
+      213: -3017988494063922538
+    second: 06_bone_spider_spritesheet_128x128_46
+  - first:
+      213: 2680531945382713698
+    second: 06_bone_spider_spritesheet_128x128_47
+  - first:
+      213: -1347222798099915088
+    second: 06_bone_spider_spritesheet_128x128_48
+  - first:
+      213: -4330921573134322017
+    second: 06_bone_spider_spritesheet_128x128_49
+  - first:
+      213: 1932394958263664089
+    second: 06_bone_spider_spritesheet_128x128_50
+  - first:
+      213: 3406984413651831026
+    second: 06_bone_spider_spritesheet_128x128_51
+  - first:
+      213: 3942835650018340620
+    second: 06_bone_spider_spritesheet_128x128_52
+  - first:
+      213: -6658376392801490452
+    second: 06_bone_spider_spritesheet_128x128_53
+  - first:
+      213: 4509859963992581967
+    second: 06_bone_spider_spritesheet_128x128_54
+  - first:
+      213: -3494976915481030481
+    second: 06_bone_spider_spritesheet_128x128_55
+  - first:
+      213: 6024561209780363351
+    second: 06_bone_spider_spritesheet_128x128_56
+  - first:
+      213: -265883581082529636
+    second: 06_bone_spider_spritesheet_128x128_57
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1164
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a0daee9bc71bcf0800000000000000
+      internalID: -238272167258813861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1164
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99725aa8f6a7384c0800000000000000
+      internalID: -4286447800840542311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_2
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1164
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962c425ceda91fe70800000000000000
+      internalID: 9147262599747125865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_3
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1164
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e7d5c113cce2ee0800000000000000
+      internalID: -1283864332452659561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_4
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1036
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1de2b16e25f68550800000000000000
+      internalID: 6162882719659519259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_5
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1036
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708bcc41f6834bca0800000000000000
+      internalID: -6002110353636542457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1036
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9130bb2dbaa9600800000000000000
+      internalID: 475881632210033082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_7
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 1036
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91931a73f7fffe00800000000000000
+      internalID: 1080855060689424795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_8
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 908
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbd6d5e7eefd07b0800000000000000
+      internalID: -5256264918124536875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_9
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 908
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613674ce42e52e130800000000000000
+      internalID: 3594538965271012118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_10
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 908
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66e5eab738f2b050800000000000000
+      internalID: 5814982987131250287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_11
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 908
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc1c88f50f1532a0800000000000000
+      internalID: -6758461555294331686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_12
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 908
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b55999a03475080800000000000000
+      internalID: -9198810001075512422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_13
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 908
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e46c5f3be168a550800000000000000
+      internalID: 6172290952319493350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 780
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ff6082ee9641fd0800000000000000
+      internalID: -2372154632122728658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_15
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 780
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb668967fa70bf4a0800000000000000
+      internalID: -6558639982144624962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_16
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 780
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20d6eb863f1122f0800000000000000
+      internalID: -999483323163684818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 780
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c317a68d46801b0800000000000000
+      internalID: -5690187248521102254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_18
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 780
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdca57cdd304b7ce0800000000000000
+      internalID: -1406459824187265825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_19
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 780
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9567154744848fd60800000000000000
+      internalID: 7924163003204859481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_20
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 652
+        width: 68
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09635b2f140d07aa0800000000000000
+      internalID: -6165198908206795120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_21
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 652
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caa15b657d0e2d090800000000000000
+      internalID: -8011093571661391188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_22
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 652
+        width: 77
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d610910aac7d94d30800000000000000
+      internalID: 4416298174882840941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_23
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 652
+        width: 80
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ece9329fd63d4550800000000000000
+      internalID: 6146629400289471717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_24
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 652
+        width: 77
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ede6e55007aa9c60800000000000000
+      internalID: 7825750922392694247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_25
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 652
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6bf01f76c2e4bd0800000000000000
+      internalID: -2644127106282309981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_26
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 524
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b94ddc4c9694de650800000000000000
+      internalID: 6263743375364445339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_27
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 524
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f977fa113ce8f6e20800000000000000
+      internalID: 3346050016626046879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_28
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 524
+        width: 77
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb5ddd8310dc3950800000000000000
+      internalID: 6430243150381276158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_29
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 524
+        width: 79
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8cf0a7abc5dba10800000000000000
+      internalID: 1926798171565967534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_30
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 524
+        width: 76
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b5f5e52b43a6af0800000000000000
+      internalID: -402451276004107430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_31
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 524
+        width: 69
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64c233a5db261dda0800000000000000
+      internalID: -5921843469613847482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_32
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 396
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7139b854caba9c0800000000000000
+      internalID: -3914846036374120451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_33
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 396
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59fe968d9641b3980800000000000000
+      internalID: -8558224222052552811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 396
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b7c06c712d07ad0800000000000000
+      internalID: -2706432376500880569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_35
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 396
+        width: 87
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921d8c01275024940800000000000000
+      internalID: 5278787700697649449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_36
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 396
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9d8f892f43598970800000000000000
+      internalID: 8757622549863435676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_37
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 428
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a95f200b1cfd340800000000000000
+      internalID: 4890840682055703125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_38
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 396
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90f28bebe6f8cf950800000000000000
+      internalID: 6484215269315587849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_39
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 268
+        width: 69
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a02a95a4a51dc10800000000000000
+      internalID: 2076540178572380799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_40
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 268
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1332399658fa436f0800000000000000
+      internalID: -705746254053563599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_41
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 268
+        width: 90
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ccd69de597a6d60800000000000000
+      internalID: 7884247545947212946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_42
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 268
+        width: 87
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6266bc864e8931f40800000000000000
+      internalID: 5698066060331935270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_43
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 300
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9021cd0af3da85c10800000000000000
+      internalID: 2042572919805841929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_44
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 268
+        width: 77
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d52d22663678010800000000000000
+      internalID: 1191029916784811423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_45
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 268
+        width: 90
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc56836aa3910640800000000000000
+      internalID: 5044475417655139537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_46
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 140
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6929a136473fd16d0800000000000000
+      internalID: -3017988494063922538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_47
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 140
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2699f9d2a99233520800000000000000
+      internalID: 2680531945382713698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_48
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 140
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be52f5c004bd4de0800000000000000
+      internalID: -1347222798099915088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_49
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96b04386c975e3c0800000000000000
+      internalID: -4330921573134322017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_50
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 140
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddbf0de9fe31da10800000000000000
+      internalID: 1932394958263664089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_51
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 140
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f88203f54a084f20800000000000000
+      internalID: 3406984413651831026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_52
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 12
+        width: 69
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0fe6173224c7b630800000000000000
+      internalID: 3942835650018340620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_53
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 12
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce96836c2f1b893a0800000000000000
+      internalID: -6658376392801490452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_54
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 12
+        width: 53
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47a8843ebd369e30800000000000000
+      internalID: 4509859963992581967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_55
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0109633095f7fc0800000000000000
+      internalID: -3494976915481030481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_56
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 12
+        width: 53
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7506e84308a8b9350800000000000000
+      internalID: 6024561209780363351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 06_bone_spider_spritesheet_128x128_57
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 12
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9097fdaa446f4cf0800000000000000
+      internalID: -265883581082529636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      06_bone_spider_spritesheet_128x128_0: -238272167258813861
+      06_bone_spider_spritesheet_128x128_1: -4286447800840542311
+      06_bone_spider_spritesheet_128x128_10: 5814982987131250287
+      06_bone_spider_spritesheet_128x128_11: -6758461555294331686
+      06_bone_spider_spritesheet_128x128_12: -9198810001075512422
+      06_bone_spider_spritesheet_128x128_13: 6172290952319493350
+      06_bone_spider_spritesheet_128x128_14: -2372154632122728658
+      06_bone_spider_spritesheet_128x128_15: -6558639982144624962
+      06_bone_spider_spritesheet_128x128_16: -999483323163684818
+      06_bone_spider_spritesheet_128x128_17: -5690187248521102254
+      06_bone_spider_spritesheet_128x128_18: -1406459824187265825
+      06_bone_spider_spritesheet_128x128_19: 7924163003204859481
+      06_bone_spider_spritesheet_128x128_2: 9147262599747125865
+      06_bone_spider_spritesheet_128x128_20: -6165198908206795120
+      06_bone_spider_spritesheet_128x128_21: -8011093571661391188
+      06_bone_spider_spritesheet_128x128_22: 4416298174882840941
+      06_bone_spider_spritesheet_128x128_23: 6146629400289471717
+      06_bone_spider_spritesheet_128x128_24: 7825750922392694247
+      06_bone_spider_spritesheet_128x128_25: -2644127106282309981
+      06_bone_spider_spritesheet_128x128_26: 6263743375364445339
+      06_bone_spider_spritesheet_128x128_27: 3346050016626046879
+      06_bone_spider_spritesheet_128x128_28: 6430243150381276158
+      06_bone_spider_spritesheet_128x128_29: 1926798171565967534
+      06_bone_spider_spritesheet_128x128_3: -1283864332452659561
+      06_bone_spider_spritesheet_128x128_30: -402451276004107430
+      06_bone_spider_spritesheet_128x128_31: -5921843469613847482
+      06_bone_spider_spritesheet_128x128_32: -3914846036374120451
+      06_bone_spider_spritesheet_128x128_33: -8558224222052552811
+      06_bone_spider_spritesheet_128x128_34: -2706432376500880569
+      06_bone_spider_spritesheet_128x128_35: 5278787700697649449
+      06_bone_spider_spritesheet_128x128_36: 8757622549863435676
+      06_bone_spider_spritesheet_128x128_37: 4890840682055703125
+      06_bone_spider_spritesheet_128x128_38: 6484215269315587849
+      06_bone_spider_spritesheet_128x128_39: 2076540178572380799
+      06_bone_spider_spritesheet_128x128_4: 6162882719659519259
+      06_bone_spider_spritesheet_128x128_40: -705746254053563599
+      06_bone_spider_spritesheet_128x128_41: 7884247545947212946
+      06_bone_spider_spritesheet_128x128_42: 5698066060331935270
+      06_bone_spider_spritesheet_128x128_43: 2042572919805841929
+      06_bone_spider_spritesheet_128x128_44: 1191029916784811423
+      06_bone_spider_spritesheet_128x128_45: 5044475417655139537
+      06_bone_spider_spritesheet_128x128_46: -3017988494063922538
+      06_bone_spider_spritesheet_128x128_47: 2680531945382713698
+      06_bone_spider_spritesheet_128x128_48: -1347222798099915088
+      06_bone_spider_spritesheet_128x128_49: -4330921573134322017
+      06_bone_spider_spritesheet_128x128_5: -6002110353636542457
+      06_bone_spider_spritesheet_128x128_50: 1932394958263664089
+      06_bone_spider_spritesheet_128x128_51: 3406984413651831026
+      06_bone_spider_spritesheet_128x128_52: 3942835650018340620
+      06_bone_spider_spritesheet_128x128_53: -6658376392801490452
+      06_bone_spider_spritesheet_128x128_54: 4509859963992581967
+      06_bone_spider_spritesheet_128x128_55: -3494976915481030481
+      06_bone_spider_spritesheet_128x128_56: 6024561209780363351
+      06_bone_spider_spritesheet_128x128_57: -265883581082529636
+      06_bone_spider_spritesheet_128x128_6: 475881632210033082
+      06_bone_spider_spritesheet_128x128_7: 1080855060689424795
+      06_bone_spider_spritesheet_128x128_8: -5256264918124536875
+      06_bone_spider_spritesheet_128x128_9: 3594538965271012118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

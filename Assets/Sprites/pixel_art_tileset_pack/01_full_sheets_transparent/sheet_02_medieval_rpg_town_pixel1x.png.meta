@@ -1,0 +1,3720 @@
+fileFormatVersion: 2
+guid: 97087705554c49e4bb508afab7ab8086
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6325444445645224998
+    second: sheet_02_medieval_rpg_town_pixel1x_0
+  - first:
+      213: -3269742976446334853
+    second: sheet_02_medieval_rpg_town_pixel1x_1
+  - first:
+      213: -1377995203536094725
+    second: sheet_02_medieval_rpg_town_pixel1x_2
+  - first:
+      213: 6494844560097670510
+    second: sheet_02_medieval_rpg_town_pixel1x_3
+  - first:
+      213: -9112068790123579620
+    second: sheet_02_medieval_rpg_town_pixel1x_4
+  - first:
+      213: 680356132816046873
+    second: sheet_02_medieval_rpg_town_pixel1x_5
+  - first:
+      213: 1077667035294343960
+    second: sheet_02_medieval_rpg_town_pixel1x_6
+  - first:
+      213: -1593804081780317818
+    second: sheet_02_medieval_rpg_town_pixel1x_7
+  - first:
+      213: -5756731665165852768
+    second: sheet_02_medieval_rpg_town_pixel1x_8
+  - first:
+      213: -7956538235882621776
+    second: sheet_02_medieval_rpg_town_pixel1x_9
+  - first:
+      213: 35179316879054328
+    second: sheet_02_medieval_rpg_town_pixel1x_10
+  - first:
+      213: -6757142360561512978
+    second: sheet_02_medieval_rpg_town_pixel1x_11
+  - first:
+      213: 9094358176352191848
+    second: sheet_02_medieval_rpg_town_pixel1x_12
+  - first:
+      213: 3917225284134674202
+    second: sheet_02_medieval_rpg_town_pixel1x_13
+  - first:
+      213: 8227160173936556338
+    second: sheet_02_medieval_rpg_town_pixel1x_14
+  - first:
+      213: -4908584979874643797
+    second: sheet_02_medieval_rpg_town_pixel1x_15
+  - first:
+      213: 6494672015952783128
+    second: sheet_02_medieval_rpg_town_pixel1x_16
+  - first:
+      213: -2557835772946400661
+    second: sheet_02_medieval_rpg_town_pixel1x_17
+  - first:
+      213: -960672437180937482
+    second: sheet_02_medieval_rpg_town_pixel1x_18
+  - first:
+      213: -5952598544466345979
+    second: sheet_02_medieval_rpg_town_pixel1x_19
+  - first:
+      213: 3757223309046810208
+    second: sheet_02_medieval_rpg_town_pixel1x_20
+  - first:
+      213: 3944713338594794028
+    second: sheet_02_medieval_rpg_town_pixel1x_21
+  - first:
+      213: 7274188599908951204
+    second: sheet_02_medieval_rpg_town_pixel1x_22
+  - first:
+      213: 1677486067770244692
+    second: sheet_02_medieval_rpg_town_pixel1x_23
+  - first:
+      213: 7106175736472603128
+    second: sheet_02_medieval_rpg_town_pixel1x_24
+  - first:
+      213: -4311004925334745298
+    second: sheet_02_medieval_rpg_town_pixel1x_25
+  - first:
+      213: -4683684889348005987
+    second: sheet_02_medieval_rpg_town_pixel1x_26
+  - first:
+      213: -2559355643681082464
+    second: sheet_02_medieval_rpg_town_pixel1x_27
+  - first:
+      213: -5789575857630346880
+    second: sheet_02_medieval_rpg_town_pixel1x_28
+  - first:
+      213: 4684232024427473009
+    second: sheet_02_medieval_rpg_town_pixel1x_29
+  - first:
+      213: 2543803828843313938
+    second: sheet_02_medieval_rpg_town_pixel1x_30
+  - first:
+      213: -3627699896433344243
+    second: sheet_02_medieval_rpg_town_pixel1x_31
+  - first:
+      213: -970860123803866166
+    second: sheet_02_medieval_rpg_town_pixel1x_32
+  - first:
+      213: -7920701609175918060
+    second: sheet_02_medieval_rpg_town_pixel1x_33
+  - first:
+      213: 6438753021517632598
+    second: sheet_02_medieval_rpg_town_pixel1x_34
+  - first:
+      213: -4718716596617647211
+    second: sheet_02_medieval_rpg_town_pixel1x_35
+  - first:
+      213: 6030065390786701377
+    second: sheet_02_medieval_rpg_town_pixel1x_36
+  - first:
+      213: 2216812275939846628
+    second: sheet_02_medieval_rpg_town_pixel1x_37
+  - first:
+      213: -5344481003718644527
+    second: sheet_02_medieval_rpg_town_pixel1x_38
+  - first:
+      213: 8832340171071473971
+    second: sheet_02_medieval_rpg_town_pixel1x_39
+  - first:
+      213: -2877134469083084164
+    second: sheet_02_medieval_rpg_town_pixel1x_40
+  - first:
+      213: -6865382174550211224
+    second: sheet_02_medieval_rpg_town_pixel1x_41
+  - first:
+      213: 7341900400223119044
+    second: sheet_02_medieval_rpg_town_pixel1x_42
+  - first:
+      213: 2285176194901487171
+    second: sheet_02_medieval_rpg_town_pixel1x_43
+  - first:
+      213: 2824071246393927070
+    second: sheet_02_medieval_rpg_town_pixel1x_44
+  - first:
+      213: -6236650443613119226
+    second: sheet_02_medieval_rpg_town_pixel1x_45
+  - first:
+      213: 1176992425760764827
+    second: sheet_02_medieval_rpg_town_pixel1x_46
+  - first:
+      213: -7477599099177347814
+    second: sheet_02_medieval_rpg_town_pixel1x_47
+  - first:
+      213: 6378072951684812584
+    second: sheet_02_medieval_rpg_town_pixel1x_48
+  - first:
+      213: 8155878430172255150
+    second: sheet_02_medieval_rpg_town_pixel1x_49
+  - first:
+      213: -4637990881093410021
+    second: sheet_02_medieval_rpg_town_pixel1x_50
+  - first:
+      213: -3783973406436063572
+    second: sheet_02_medieval_rpg_town_pixel1x_51
+  - first:
+      213: 6454231232983023981
+    second: sheet_02_medieval_rpg_town_pixel1x_52
+  - first:
+      213: -6267458839048885434
+    second: sheet_02_medieval_rpg_town_pixel1x_53
+  - first:
+      213: -6286033700123603806
+    second: sheet_02_medieval_rpg_town_pixel1x_54
+  - first:
+      213: -7377139428437898882
+    second: sheet_02_medieval_rpg_town_pixel1x_55
+  - first:
+      213: -1533356344759509697
+    second: sheet_02_medieval_rpg_town_pixel1x_56
+  - first:
+      213: 65730925692954644
+    second: sheet_02_medieval_rpg_town_pixel1x_57
+  - first:
+      213: -727964619940082113
+    second: sheet_02_medieval_rpg_town_pixel1x_58
+  - first:
+      213: -90463379771892867
+    second: sheet_02_medieval_rpg_town_pixel1x_59
+  - first:
+      213: 3820349878893926259
+    second: sheet_02_medieval_rpg_town_pixel1x_60
+  - first:
+      213: 8910697146076166254
+    second: sheet_02_medieval_rpg_town_pixel1x_61
+  - first:
+      213: 4672092151264118638
+    second: sheet_02_medieval_rpg_town_pixel1x_62
+  - first:
+      213: 6764417873623050783
+    second: sheet_02_medieval_rpg_town_pixel1x_63
+  - first:
+      213: -5415942728965576437
+    second: sheet_02_medieval_rpg_town_pixel1x_64
+  - first:
+      213: 9020098945303317554
+    second: sheet_02_medieval_rpg_town_pixel1x_65
+  - first:
+      213: 5386187141079622527
+    second: sheet_02_medieval_rpg_town_pixel1x_66
+  - first:
+      213: 1101648178780227753
+    second: sheet_02_medieval_rpg_town_pixel1x_67
+  - first:
+      213: -2689763486763083518
+    second: sheet_02_medieval_rpg_town_pixel1x_68
+  - first:
+      213: -8946393592807698105
+    second: sheet_02_medieval_rpg_town_pixel1x_69
+  - first:
+      213: -3749799541074178885
+    second: sheet_02_medieval_rpg_town_pixel1x_70
+  - first:
+      213: -3943724005319016134
+    second: sheet_02_medieval_rpg_town_pixel1x_71
+  - first:
+      213: -3759534954474657634
+    second: sheet_02_medieval_rpg_town_pixel1x_72
+  - first:
+      213: 11433901837830094
+    second: sheet_02_medieval_rpg_town_pixel1x_73
+  - first:
+      213: 969900459520409417
+    second: sheet_02_medieval_rpg_town_pixel1x_74
+  - first:
+      213: 6604386480911066093
+    second: sheet_02_medieval_rpg_town_pixel1x_75
+  - first:
+      213: -5408035144970789211
+    second: sheet_02_medieval_rpg_town_pixel1x_76
+  - first:
+      213: 5026270542300172847
+    second: sheet_02_medieval_rpg_town_pixel1x_77
+  - first:
+      213: -1921151099258742561
+    second: sheet_02_medieval_rpg_town_pixel1x_78
+  - first:
+      213: 1760000797145669878
+    second: sheet_02_medieval_rpg_town_pixel1x_79
+  - first:
+      213: 2806397709169934320
+    second: sheet_02_medieval_rpg_town_pixel1x_80
+  - first:
+      213: 5176148139892883608
+    second: sheet_02_medieval_rpg_town_pixel1x_81
+  - first:
+      213: 1616992022747197372
+    second: sheet_02_medieval_rpg_town_pixel1x_82
+  - first:
+      213: -7124959066757540149
+    second: sheet_02_medieval_rpg_town_pixel1x_83
+  - first:
+      213: 5686260201737603530
+    second: sheet_02_medieval_rpg_town_pixel1x_84
+  - first:
+      213: 2061618939233355802
+    second: sheet_02_medieval_rpg_town_pixel1x_85
+  - first:
+      213: -3727519945089759853
+    second: sheet_02_medieval_rpg_town_pixel1x_86
+  - first:
+      213: -5830974615411582099
+    second: sheet_02_medieval_rpg_town_pixel1x_87
+  - first:
+      213: -606732338039807515
+    second: sheet_02_medieval_rpg_town_pixel1x_88
+  - first:
+      213: 8461352249029456073
+    second: sheet_02_medieval_rpg_town_pixel1x_89
+  - first:
+      213: -626596404725279115
+    second: sheet_02_medieval_rpg_town_pixel1x_90
+  - first:
+      213: 3674182961132516986
+    second: sheet_02_medieval_rpg_town_pixel1x_91
+  - first:
+      213: -1933199200701440936
+    second: sheet_02_medieval_rpg_town_pixel1x_92
+  - first:
+      213: -8702998287659770701
+    second: sheet_02_medieval_rpg_town_pixel1x_93
+  - first:
+      213: -222865121188847756
+    second: sheet_02_medieval_rpg_town_pixel1x_94
+  - first:
+      213: -1126674278354422978
+    second: sheet_02_medieval_rpg_town_pixel1x_95
+  - first:
+      213: -2573036841011440337
+    second: sheet_02_medieval_rpg_town_pixel1x_96
+  - first:
+      213: -9063291928269048875
+    second: sheet_02_medieval_rpg_town_pixel1x_97
+  - first:
+      213: 5563841417775782721
+    second: sheet_02_medieval_rpg_town_pixel1x_98
+  - first:
+      213: -7706948646841280199
+    second: sheet_02_medieval_rpg_town_pixel1x_99
+  - first:
+      213: 4828365053606802247
+    second: sheet_02_medieval_rpg_town_pixel1x_100
+  - first:
+      213: 1943951903395624458
+    second: sheet_02_medieval_rpg_town_pixel1x_101
+  - first:
+      213: 2933251446491670815
+    second: sheet_02_medieval_rpg_town_pixel1x_102
+  - first:
+      213: -47583059812289732
+    second: sheet_02_medieval_rpg_town_pixel1x_103
+  - first:
+      213: -3012518647479258817
+    second: sheet_02_medieval_rpg_town_pixel1x_104
+  - first:
+      213: 7520994945150852433
+    second: sheet_02_medieval_rpg_town_pixel1x_105
+  - first:
+      213: 8113328499584265741
+    second: sheet_02_medieval_rpg_town_pixel1x_106
+  - first:
+      213: 4253177962716080678
+    second: sheet_02_medieval_rpg_town_pixel1x_107
+  - first:
+      213: 2918210068018939878
+    second: sheet_02_medieval_rpg_town_pixel1x_108
+  - first:
+      213: -8113594387085648542
+    second: sheet_02_medieval_rpg_town_pixel1x_109
+  - first:
+      213: -6411425213968811386
+    second: sheet_02_medieval_rpg_town_pixel1x_110
+  - first:
+      213: -9188069288508140133
+    second: sheet_02_medieval_rpg_town_pixel1x_111
+  - first:
+      213: 7801055077844270221
+    second: sheet_02_medieval_rpg_town_pixel1x_112
+  - first:
+      213: -5586111984716445873
+    second: sheet_02_medieval_rpg_town_pixel1x_113
+  - first:
+      213: 8932255311009456216
+    second: sheet_02_medieval_rpg_town_pixel1x_114
+  - first:
+      213: 3115656257987091185
+    second: sheet_02_medieval_rpg_town_pixel1x_115
+  - first:
+      213: 1279028289531599059
+    second: sheet_02_medieval_rpg_town_pixel1x_116
+  - first:
+      213: 7007240698724176490
+    second: sheet_02_medieval_rpg_town_pixel1x_117
+  - first:
+      213: -2606356614589671419
+    second: sheet_02_medieval_rpg_town_pixel1x_118
+  - first:
+      213: 4485026536736701644
+    second: sheet_02_medieval_rpg_town_pixel1x_119
+  - first:
+      213: -6889509722497737553
+    second: sheet_02_medieval_rpg_town_pixel1x_120
+  - first:
+      213: 8510099170175787704
+    second: sheet_02_medieval_rpg_town_pixel1x_121
+  - first:
+      213: -8343551263021097929
+    second: sheet_02_medieval_rpg_town_pixel1x_122
+  - first:
+      213: 5693708365695999081
+    second: sheet_02_medieval_rpg_town_pixel1x_123
+  - first:
+      213: 6961476066426282429
+    second: sheet_02_medieval_rpg_town_pixel1x_124
+  - first:
+      213: 7692910254487664544
+    second: sheet_02_medieval_rpg_town_pixel1x_125
+  - first:
+      213: -4129934999423408609
+    second: sheet_02_medieval_rpg_town_pixel1x_126
+  - first:
+      213: -1332467807570018532
+    second: sheet_02_medieval_rpg_town_pixel1x_127
+  - first:
+      213: 6779615008761297660
+    second: sheet_02_medieval_rpg_town_pixel1x_128
+  - first:
+      213: -3583128574363354975
+    second: sheet_02_medieval_rpg_town_pixel1x_129
+  - first:
+      213: 1522529973467183910
+    second: sheet_02_medieval_rpg_town_pixel1x_130
+  - first:
+      213: 474870865132104846
+    second: sheet_02_medieval_rpg_town_pixel1x_131
+  - first:
+      213: -5292907231391565837
+    second: sheet_02_medieval_rpg_town_pixel1x_132
+  - first:
+      213: 8464377301276535692
+    second: sheet_02_medieval_rpg_town_pixel1x_133
+  - first:
+      213: 8145721411037111817
+    second: sheet_02_medieval_rpg_town_pixel1x_134
+  - first:
+      213: 7333544273448875372
+    second: sheet_02_medieval_rpg_town_pixel1x_135
+  - first:
+      213: 6954985790245265755
+    second: sheet_02_medieval_rpg_town_pixel1x_136
+  - first:
+      213: -8946850454926013874
+    second: sheet_02_medieval_rpg_town_pixel1x_137
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 338
+        width: 39
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad349d25ac18738a0800000000000000
+      internalID: -6325444445645224998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 338
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b787616361a8f92d0800000000000000
+      internalID: -3269742976446334853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_2
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 338
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf9f90fc9a060ece0800000000000000
+      internalID: -1377995203536094725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_3
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 339
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65fffb57b2522a50800000000000000
+      internalID: 6494844560097670510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_4
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 339
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17b2c396bd6b8180800000000000000
+      internalID: -9112068790123579620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_5
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 339
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b42415c4c117900800000000000000
+      internalID: 680356132816046873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_6
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 339
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8132ed87574a4fe00800000000000000
+      internalID: 1077667035294343960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_7
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 339
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681aae7c1aba1e9e0800000000000000
+      internalID: -1593804081780317818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_8
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 339
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afdb8e0d0bfb10b0800000000000000
+      internalID: -5756731665165852768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_9
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 339
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4376841a2b49190800000000000000
+      internalID: -7956538235882621776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_10
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 339
+        width: 38
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5540ef66bfc7000800000000000000
+      internalID: 35179316879054328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_11
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 338
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed8cfde2dec932a0800000000000000
+      internalID: -6757142360561512978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_12
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 338
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86544a1d396a53e70800000000000000
+      internalID: 9094358176352191848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_13
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 338
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f960e34a7cc5630800000000000000
+      internalID: 3917225284134674202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_14
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 339
+        width: 19
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239babdb69ebc2270800000000000000
+      internalID: 8227160173936556338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_15
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 338
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba001c4b7f331ebb0800000000000000
+      internalID: -4908584979874643797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 298
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 817298bc9c5b12a50800000000000000
+      internalID: 6494672015952783128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_17
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 298
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a3ebf9aedb08cd0800000000000000
+      internalID: -2557835772946400661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_18
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 298
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fa425c12810ba2f0800000000000000
+      internalID: -960672437180937482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_19
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 298
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500839a792f146da0800000000000000
+      internalID: -5952598544466345979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_20
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 298
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0668d8561b6542430800000000000000
+      internalID: 3757223309046810208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_21
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 298
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a10b7a1ef6eb630800000000000000
+      internalID: 3944713338594794028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_22
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 298
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4e4c6cdfb13f460800000000000000
+      internalID: 7274188599908951204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_23
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 298
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ebc11e0b0a74710800000000000000
+      internalID: 1677486067770244692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_24
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 298
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f903f3ae253e9260800000000000000
+      internalID: 7106175736472603128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_25
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 298
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f86707cdb3c24c0800000000000000
+      internalID: -4311004925334745298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_26
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 298
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f1c8a8865300fb0800000000000000
+      internalID: -4683684889348005987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_27
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 298
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a37f742a975b7cd0800000000000000
+      internalID: -2559355643681082464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_28
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 298
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08104c59e6b47afa0800000000000000
+      internalID: -5789575857630346880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_29
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 298
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1782285453cb10140800000000000000
+      internalID: 4684232024427473009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_30
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 298
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21bfb7cca186d4320800000000000000
+      internalID: 2543803828843313938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_31
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 298
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d018e512a22d7adc0800000000000000
+      internalID: -3627699896433344243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_32
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 259
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb241a7cdfc682f0800000000000000
+      internalID: -970860123803866166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_33
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 264
+        width: 36
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a54352ad3041290800000000000000
+      internalID: -7920701609175918060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_34
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 259
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654180452cb0b5950800000000000000
+      internalID: 6438753021517632598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_35
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 258
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b6dd69140c38eb0800000000000000
+      internalID: -4718716596617647211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_36
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 258
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148e73636881fa350800000000000000
+      internalID: 6030065390786701377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_37
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 258
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9ae111503b3ce10800000000000000
+      internalID: 2216812275939846628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_38
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 258
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dce688e7d694d5b0800000000000000
+      internalID: -5344481003718644527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_39
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 258
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339c0200796c29a70800000000000000
+      internalID: 8832340171071473971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_40
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 258
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a454fa17d5218d0800000000000000
+      internalID: -2877134469083084164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_41
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 258
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865c2ae594349b0a0800000000000000
+      internalID: -6865382174550211224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_42
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 258
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c6e893d38ba3e560800000000000000
+      internalID: 7341900400223119044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_43
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 258
+        width: 37
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34e284254a396bf10800000000000000
+      internalID: 2285176194901487171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_44
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 258
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9564b506dd113720800000000000000
+      internalID: 2824071246393927070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_45
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 258
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d5828f677f279a0800000000000000
+      internalID: -6236650443613119226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_46
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 258
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93bbc01064855010800000000000000
+      internalID: 1176992425760764827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_47
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 258
+        width: 22
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15d0c0cc3b3a3890800000000000000
+      internalID: -7477599099177347814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_48
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 210
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f43bc9e87738850800000000000000
+      internalID: 6378072951684812584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_49
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 210
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea310b578308f2170800000000000000
+      internalID: 8155878430172255150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_50
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 210
+        width: 30
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b132de4eddb82afb0800000000000000
+      internalID: -4637990881093410021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_51
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 210
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca68ad53c30ac7bc0800000000000000
+      internalID: -3783973406436063572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_52
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 210
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d614f244c19029950800000000000000
+      internalID: 6454231232983023981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_53
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 217
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64beb1e64638509a0800000000000000
+      internalID: -6267458839048885434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_54
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 217
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac8ff197a583c8a0800000000000000
+      internalID: -6286033700123603806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_55
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 217
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e794e6d86c22f9990800000000000000
+      internalID: -7377139428437898882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_56
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 217
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d948c478c68bae0800000000000000
+      internalID: -1533356344759509697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_57
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 217
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418afacbde589e000800000000000000
+      internalID: 65730925692954644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_58
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 208
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e4b6bf800c5e5f0800000000000000
+      internalID: -727964619940082113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_59
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 208
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bd38f090c9ebef0800000000000000
+      internalID: -90463379771892867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_60
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 208
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377dd2949fb940530800000000000000
+      internalID: 3820349878893926259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_61
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 208
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e68f4fce7d729ab70800000000000000
+      internalID: 8910697146076166254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_62
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 207
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e670df9ce0b96d040800000000000000
+      internalID: 4672092151264118638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_63
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 150
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aea95773a00ed50800000000000000
+      internalID: 6764417873623050783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_64
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 150
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09a52c68c4b6d4b0800000000000000
+      internalID: -5415942728965576437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_65
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 150
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c0ea14334dd2d70800000000000000
+      internalID: 9020098945303317554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_66
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 150
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73e3d5eaa49fba40800000000000000
+      internalID: 5386187141079622527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_67
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 150
+        width: 40
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8c6ab8e27d94f00800000000000000
+      internalID: 1101648178780227753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_68
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 150
+        width: 39
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2099ba91c5a0caad0800000000000000
+      internalID: -2689763486763083518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_69
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 172
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741ddd76d6608d380800000000000000
+      internalID: -8946393592807698105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_70
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 172
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbcc9574f2906fbc0800000000000000
+      internalID: -3749799541074178885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_71
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 172
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3187c279e31549c0800000000000000
+      internalID: -3943724005319016134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_72
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 172
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98afd5b0e273dbc0800000000000000
+      internalID: -3759534954474657634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_73
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 144
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7c079b21f982000800000000000000
+      internalID: 11433901837830094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_74
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 144
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fb3354457c57d00800000000000000
+      internalID: 969900459520409417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_75
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 144
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3a81a438e77ab50800000000000000
+      internalID: 6604386480911066093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_76
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 144
+        width: 38
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae103b40bcc2f4b0800000000000000
+      internalID: -5408035144970789211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_77
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 144
+        width: 77
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22dfca8d66e0c540800000000000000
+      internalID: 5026270542300172847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_78
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 150
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8d4d00143b655e0800000000000000
+      internalID: -1921151099258742561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_79
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 150
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0a54e6667cc6810800000000000000
+      internalID: 1760000797145669878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_80
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 150
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff3b89f8d352f620800000000000000
+      internalID: 2806397709169934320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_81
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 150
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8904d1f0f4f55d740800000000000000
+      internalID: 5176148139892883608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_82
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 100
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfac707da5b07610800000000000000
+      internalID: 1616992022747197372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_83
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 100
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6d7ba7a7f0f1d90800000000000000
+      internalID: -7124959066757540149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_84
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 120
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac9c201c687a9ee40800000000000000
+      internalID: 5686260201737603530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_85
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 100
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18c83790875c9c10800000000000000
+      internalID: 2061618939233355802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_86
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 100
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395cdb3fb50354cc0800000000000000
+      internalID: -3727519945089759853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_87
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 120
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6b921a2b77341fa0800000000000000
+      internalID: -5830974615411582099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_88
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 120
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1256537247497f0800000000000000
+      internalID: -606732338039807515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_89
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 81
+        width: 51
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c07ad25a03cc6570800000000000000
+      internalID: 8461352249029456073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_90
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 78
+        width: 47
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57610d6c3e1ed47f0800000000000000
+      internalID: -626596404725279115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_91
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 104
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76b81ebfe15df230800000000000000
+      internalID: 3674182961132516986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_92
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 104
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85c1f1ac195eb25e0800000000000000
+      internalID: -1933199200701440936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_93
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 104
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bcd437fa2db83780800000000000000
+      internalID: -8702998287659770701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_94
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 81
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fd6b26a5938ecf0800000000000000
+      internalID: -222865121188847756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_95
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 78
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e337d1596bf3d50f0800000000000000
+      internalID: -1126674278354422978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_96
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 109
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25158920acba4cd0800000000000000
+      internalID: -2573036841011440337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_97
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 109
+        width: 38
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3bbd7b208b83280800000000000000
+      internalID: -9063291928269048875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_98
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 109
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b912d7a4cb63d40800000000000000
+      internalID: 5563841417775782721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_99
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 78
+        width: 22
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93919d2f90b6b0590800000000000000
+      internalID: -7706948646841280199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_100
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 78
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743b42a3f6cc10340800000000000000
+      internalID: 4828365053606802247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_101
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 78
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a063756e4fd4afa10800000000000000
+      internalID: 1943951903395624458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_102
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 78
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f19690946a005b820800000000000000
+      internalID: 2933251446491670815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_103
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 78
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33ff8e8573f65ff0800000000000000
+      internalID: -47583059812289732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_104
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 78
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3132c940426136d0800000000000000
+      internalID: -3012518647479258817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_105
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 100
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d993ffd01ff5860800000000000000
+      internalID: 7520994945150852433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_106
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 100
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ee5cbb845589070800000000000000
+      internalID: 8113328499584265741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_107
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 78
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a2632a2d2560b30800000000000000
+      internalID: 4253177962716080678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_108
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 76
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7cc3478909f7820800000000000000
+      internalID: 2918210068018939878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_109
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 76
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d182284e8b66f80800000000000000
+      internalID: -8113594387085648542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_110
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 76
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68af761bcba0607a0800000000000000
+      internalID: -6411425213968811386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_111
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 79
+        width: 44
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95dbce99ab6d7080800000000000000
+      internalID: -9188069288508140133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_112
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 78
+        width: 24
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c3a24f24ae24c60800000000000000
+      internalID: 7801055077844270221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_113
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 78
+        width: 22
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f478c631fb42a72b0800000000000000
+      internalID: -5586111984716445873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_114
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 78
+        width: 44
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850a0d751eeb5fb70800000000000000
+      internalID: 8932255311009456216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_115
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 78
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa1b83fbd80d3b20800000000000000
+      internalID: 3115656257987091185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_116
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 78
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8d437e37500c110800000000000000
+      internalID: 1279028289531599059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_117
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 6
+        width: 71
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a625d1f1a48be3160800000000000000
+      internalID: 7007240698724176490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_118
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 6
+        width: 60
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5089465d77c54dbd0800000000000000
+      internalID: -2606356614589671419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_119
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 6
+        width: 31
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc346a5fd30e3e30800000000000000
+      internalID: 4485026536736701644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_120
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 38
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac1ce9d86b8360a0800000000000000
+      internalID: -6889509722497737553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_121
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 6
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2aca95b12f91670800000000000000
+      internalID: 8510099170175787704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_122
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 6
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c9d521550c53c80800000000000000
+      internalID: -8343551263021097929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_123
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 6
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cdaff879d140f40800000000000000
+      internalID: 5693708365695999081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_124
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 6
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1e8b359912c9060800000000000000
+      internalID: 6961476066426282429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_125
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 6
+        width: 34
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a772bf1e15b2ca60800000000000000
+      internalID: 7692910254487664544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_126
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 38
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f162ae5dff58fa6c0800000000000000
+      internalID: -4129934999423408609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_127
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 38
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1f3527b69f128de0800000000000000
+      internalID: -1332467807570018532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_128
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 6
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfabf173ee7061e50800000000000000
+      internalID: 6779615008761297660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_129
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 38
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8358cbb8b264ec0800000000000000
+      internalID: -3583128574363354975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_130
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 38
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b7564b1fc112510800000000000000
+      internalID: 1522529973467183910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_131
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 38
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ca16e2984179600800000000000000
+      internalID: 474870865132104846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_132
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 38
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f73fc38ae0db86b0800000000000000
+      internalID: -5292907231391565837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_133
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 6
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ba77f2f42877570800000000000000
+      internalID: 8464377301276535692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_134
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 6
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9062928277a6b0170800000000000000
+      internalID: 8145721411037111817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_135
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 6
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65358379abf5c560800000000000000
+      internalID: 7333544273448875372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_136
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 6
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5165752ab2158060800000000000000
+      internalID: 6954985790245265755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_02_medieval_rpg_town_pixel1x_137
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 6
+        width: 60
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4ac797e9e666d380800000000000000
+      internalID: -8946850454926013874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sheet_02_medieval_rpg_town_pixel1x_0: -6325444445645224998
+      sheet_02_medieval_rpg_town_pixel1x_1: -3269742976446334853
+      sheet_02_medieval_rpg_town_pixel1x_10: 35179316879054328
+      sheet_02_medieval_rpg_town_pixel1x_100: 4828365053606802247
+      sheet_02_medieval_rpg_town_pixel1x_101: 1943951903395624458
+      sheet_02_medieval_rpg_town_pixel1x_102: 2933251446491670815
+      sheet_02_medieval_rpg_town_pixel1x_103: -47583059812289732
+      sheet_02_medieval_rpg_town_pixel1x_104: -3012518647479258817
+      sheet_02_medieval_rpg_town_pixel1x_105: 7520994945150852433
+      sheet_02_medieval_rpg_town_pixel1x_106: 8113328499584265741
+      sheet_02_medieval_rpg_town_pixel1x_107: 4253177962716080678
+      sheet_02_medieval_rpg_town_pixel1x_108: 2918210068018939878
+      sheet_02_medieval_rpg_town_pixel1x_109: -8113594387085648542
+      sheet_02_medieval_rpg_town_pixel1x_11: -6757142360561512978
+      sheet_02_medieval_rpg_town_pixel1x_110: -6411425213968811386
+      sheet_02_medieval_rpg_town_pixel1x_111: -9188069288508140133
+      sheet_02_medieval_rpg_town_pixel1x_112: 7801055077844270221
+      sheet_02_medieval_rpg_town_pixel1x_113: -5586111984716445873
+      sheet_02_medieval_rpg_town_pixel1x_114: 8932255311009456216
+      sheet_02_medieval_rpg_town_pixel1x_115: 3115656257987091185
+      sheet_02_medieval_rpg_town_pixel1x_116: 1279028289531599059
+      sheet_02_medieval_rpg_town_pixel1x_117: 7007240698724176490
+      sheet_02_medieval_rpg_town_pixel1x_118: -2606356614589671419
+      sheet_02_medieval_rpg_town_pixel1x_119: 4485026536736701644
+      sheet_02_medieval_rpg_town_pixel1x_12: 9094358176352191848
+      sheet_02_medieval_rpg_town_pixel1x_120: -6889509722497737553
+      sheet_02_medieval_rpg_town_pixel1x_121: 8510099170175787704
+      sheet_02_medieval_rpg_town_pixel1x_122: -8343551263021097929
+      sheet_02_medieval_rpg_town_pixel1x_123: 5693708365695999081
+      sheet_02_medieval_rpg_town_pixel1x_124: 6961476066426282429
+      sheet_02_medieval_rpg_town_pixel1x_125: 7692910254487664544
+      sheet_02_medieval_rpg_town_pixel1x_126: -4129934999423408609
+      sheet_02_medieval_rpg_town_pixel1x_127: -1332467807570018532
+      sheet_02_medieval_rpg_town_pixel1x_128: 6779615008761297660
+      sheet_02_medieval_rpg_town_pixel1x_129: -3583128574363354975
+      sheet_02_medieval_rpg_town_pixel1x_13: 3917225284134674202
+      sheet_02_medieval_rpg_town_pixel1x_130: 1522529973467183910
+      sheet_02_medieval_rpg_town_pixel1x_131: 474870865132104846
+      sheet_02_medieval_rpg_town_pixel1x_132: -5292907231391565837
+      sheet_02_medieval_rpg_town_pixel1x_133: 8464377301276535692
+      sheet_02_medieval_rpg_town_pixel1x_134: 8145721411037111817
+      sheet_02_medieval_rpg_town_pixel1x_135: 7333544273448875372
+      sheet_02_medieval_rpg_town_pixel1x_136: 6954985790245265755
+      sheet_02_medieval_rpg_town_pixel1x_137: -8946850454926013874
+      sheet_02_medieval_rpg_town_pixel1x_14: 8227160173936556338
+      sheet_02_medieval_rpg_town_pixel1x_15: -4908584979874643797
+      sheet_02_medieval_rpg_town_pixel1x_16: 6494672015952783128
+      sheet_02_medieval_rpg_town_pixel1x_17: -2557835772946400661
+      sheet_02_medieval_rpg_town_pixel1x_18: -960672437180937482
+      sheet_02_medieval_rpg_town_pixel1x_19: -5952598544466345979
+      sheet_02_medieval_rpg_town_pixel1x_2: -1377995203536094725
+      sheet_02_medieval_rpg_town_pixel1x_20: 3757223309046810208
+      sheet_02_medieval_rpg_town_pixel1x_21: 3944713338594794028
+      sheet_02_medieval_rpg_town_pixel1x_22: 7274188599908951204
+      sheet_02_medieval_rpg_town_pixel1x_23: 1677486067770244692
+      sheet_02_medieval_rpg_town_pixel1x_24: 7106175736472603128
+      sheet_02_medieval_rpg_town_pixel1x_25: -4311004925334745298
+      sheet_02_medieval_rpg_town_pixel1x_26: -4683684889348005987
+      sheet_02_medieval_rpg_town_pixel1x_27: -2559355643681082464
+      sheet_02_medieval_rpg_town_pixel1x_28: -5789575857630346880
+      sheet_02_medieval_rpg_town_pixel1x_29: 4684232024427473009
+      sheet_02_medieval_rpg_town_pixel1x_3: 6494844560097670510
+      sheet_02_medieval_rpg_town_pixel1x_30: 2543803828843313938
+      sheet_02_medieval_rpg_town_pixel1x_31: -3627699896433344243
+      sheet_02_medieval_rpg_town_pixel1x_32: -970860123803866166
+      sheet_02_medieval_rpg_town_pixel1x_33: -7920701609175918060
+      sheet_02_medieval_rpg_town_pixel1x_34: 6438753021517632598
+      sheet_02_medieval_rpg_town_pixel1x_35: -4718716596617647211
+      sheet_02_medieval_rpg_town_pixel1x_36: 6030065390786701377
+      sheet_02_medieval_rpg_town_pixel1x_37: 2216812275939846628
+      sheet_02_medieval_rpg_town_pixel1x_38: -5344481003718644527
+      sheet_02_medieval_rpg_town_pixel1x_39: 8832340171071473971
+      sheet_02_medieval_rpg_town_pixel1x_4: -9112068790123579620
+      sheet_02_medieval_rpg_town_pixel1x_40: -2877134469083084164
+      sheet_02_medieval_rpg_town_pixel1x_41: -6865382174550211224
+      sheet_02_medieval_rpg_town_pixel1x_42: 7341900400223119044
+      sheet_02_medieval_rpg_town_pixel1x_43: 2285176194901487171
+      sheet_02_medieval_rpg_town_pixel1x_44: 2824071246393927070
+      sheet_02_medieval_rpg_town_pixel1x_45: -6236650443613119226
+      sheet_02_medieval_rpg_town_pixel1x_46: 1176992425760764827
+      sheet_02_medieval_rpg_town_pixel1x_47: -7477599099177347814
+      sheet_02_medieval_rpg_town_pixel1x_48: 6378072951684812584
+      sheet_02_medieval_rpg_town_pixel1x_49: 8155878430172255150
+      sheet_02_medieval_rpg_town_pixel1x_5: 680356132816046873
+      sheet_02_medieval_rpg_town_pixel1x_50: -4637990881093410021
+      sheet_02_medieval_rpg_town_pixel1x_51: -3783973406436063572
+      sheet_02_medieval_rpg_town_pixel1x_52: 6454231232983023981
+      sheet_02_medieval_rpg_town_pixel1x_53: -6267458839048885434
+      sheet_02_medieval_rpg_town_pixel1x_54: -6286033700123603806
+      sheet_02_medieval_rpg_town_pixel1x_55: -7377139428437898882
+      sheet_02_medieval_rpg_town_pixel1x_56: -1533356344759509697
+      sheet_02_medieval_rpg_town_pixel1x_57: 65730925692954644
+      sheet_02_medieval_rpg_town_pixel1x_58: -727964619940082113
+      sheet_02_medieval_rpg_town_pixel1x_59: -90463379771892867
+      sheet_02_medieval_rpg_town_pixel1x_6: 1077667035294343960
+      sheet_02_medieval_rpg_town_pixel1x_60: 3820349878893926259
+      sheet_02_medieval_rpg_town_pixel1x_61: 8910697146076166254
+      sheet_02_medieval_rpg_town_pixel1x_62: 4672092151264118638
+      sheet_02_medieval_rpg_town_pixel1x_63: 6764417873623050783
+      sheet_02_medieval_rpg_town_pixel1x_64: -5415942728965576437
+      sheet_02_medieval_rpg_town_pixel1x_65: 9020098945303317554
+      sheet_02_medieval_rpg_town_pixel1x_66: 5386187141079622527
+      sheet_02_medieval_rpg_town_pixel1x_67: 1101648178780227753
+      sheet_02_medieval_rpg_town_pixel1x_68: -2689763486763083518
+      sheet_02_medieval_rpg_town_pixel1x_69: -8946393592807698105
+      sheet_02_medieval_rpg_town_pixel1x_7: -1593804081780317818
+      sheet_02_medieval_rpg_town_pixel1x_70: -3749799541074178885
+      sheet_02_medieval_rpg_town_pixel1x_71: -3943724005319016134
+      sheet_02_medieval_rpg_town_pixel1x_72: -3759534954474657634
+      sheet_02_medieval_rpg_town_pixel1x_73: 11433901837830094
+      sheet_02_medieval_rpg_town_pixel1x_74: 969900459520409417
+      sheet_02_medieval_rpg_town_pixel1x_75: 6604386480911066093
+      sheet_02_medieval_rpg_town_pixel1x_76: -5408035144970789211
+      sheet_02_medieval_rpg_town_pixel1x_77: 5026270542300172847
+      sheet_02_medieval_rpg_town_pixel1x_78: -1921151099258742561
+      sheet_02_medieval_rpg_town_pixel1x_79: 1760000797145669878
+      sheet_02_medieval_rpg_town_pixel1x_8: -5756731665165852768
+      sheet_02_medieval_rpg_town_pixel1x_80: 2806397709169934320
+      sheet_02_medieval_rpg_town_pixel1x_81: 5176148139892883608
+      sheet_02_medieval_rpg_town_pixel1x_82: 1616992022747197372
+      sheet_02_medieval_rpg_town_pixel1x_83: -7124959066757540149
+      sheet_02_medieval_rpg_town_pixel1x_84: 5686260201737603530
+      sheet_02_medieval_rpg_town_pixel1x_85: 2061618939233355802
+      sheet_02_medieval_rpg_town_pixel1x_86: -3727519945089759853
+      sheet_02_medieval_rpg_town_pixel1x_87: -5830974615411582099
+      sheet_02_medieval_rpg_town_pixel1x_88: -606732338039807515
+      sheet_02_medieval_rpg_town_pixel1x_89: 8461352249029456073
+      sheet_02_medieval_rpg_town_pixel1x_9: -7956538235882621776
+      sheet_02_medieval_rpg_town_pixel1x_90: -626596404725279115
+      sheet_02_medieval_rpg_town_pixel1x_91: 3674182961132516986
+      sheet_02_medieval_rpg_town_pixel1x_92: -1933199200701440936
+      sheet_02_medieval_rpg_town_pixel1x_93: -8702998287659770701
+      sheet_02_medieval_rpg_town_pixel1x_94: -222865121188847756
+      sheet_02_medieval_rpg_town_pixel1x_95: -1126674278354422978
+      sheet_02_medieval_rpg_town_pixel1x_96: -2573036841011440337
+      sheet_02_medieval_rpg_town_pixel1x_97: -9063291928269048875
+      sheet_02_medieval_rpg_town_pixel1x_98: 5563841417775782721
+      sheet_02_medieval_rpg_town_pixel1x_99: -7706948646841280199
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

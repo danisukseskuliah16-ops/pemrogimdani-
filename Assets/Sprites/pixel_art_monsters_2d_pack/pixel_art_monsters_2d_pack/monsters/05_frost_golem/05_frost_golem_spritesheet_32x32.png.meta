@@ -1,0 +1,1536 @@
+fileFormatVersion: 2
+guid: e9d31942fb7079a4297b717f65dd1c05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4191181542033301977
+    second: 05_frost_golem_spritesheet_32x32_0
+  - first:
+      213: -3591367531032758013
+    second: 05_frost_golem_spritesheet_32x32_1
+  - first:
+      213: 8579160016668266387
+    second: 05_frost_golem_spritesheet_32x32_2
+  - first:
+      213: 8583035312847293480
+    second: 05_frost_golem_spritesheet_32x32_3
+  - first:
+      213: -8475177890924517761
+    second: 05_frost_golem_spritesheet_32x32_4
+  - first:
+      213: -7234363833241492991
+    second: 05_frost_golem_spritesheet_32x32_5
+  - first:
+      213: -7549143724135959581
+    second: 05_frost_golem_spritesheet_32x32_6
+  - first:
+      213: 7856111890795585853
+    second: 05_frost_golem_spritesheet_32x32_7
+  - first:
+      213: -8803258824642192592
+    second: 05_frost_golem_spritesheet_32x32_8
+  - first:
+      213: -5693486310769405941
+    second: 05_frost_golem_spritesheet_32x32_9
+  - first:
+      213: -5642151533930444986
+    second: 05_frost_golem_spritesheet_32x32_10
+  - first:
+      213: -5698837428916976474
+    second: 05_frost_golem_spritesheet_32x32_11
+  - first:
+      213: 6680506930542826186
+    second: 05_frost_golem_spritesheet_32x32_12
+  - first:
+      213: 5794365864636995556
+    second: 05_frost_golem_spritesheet_32x32_13
+  - first:
+      213: 6104194498599223704
+    second: 05_frost_golem_spritesheet_32x32_14
+  - first:
+      213: -535435341218634643
+    second: 05_frost_golem_spritesheet_32x32_15
+  - first:
+      213: -1879436053243140302
+    second: 05_frost_golem_spritesheet_32x32_16
+  - first:
+      213: 3558133403746970622
+    second: 05_frost_golem_spritesheet_32x32_17
+  - first:
+      213: -5204151609808726810
+    second: 05_frost_golem_spritesheet_32x32_18
+  - first:
+      213: 7012627819641161191
+    second: 05_frost_golem_spritesheet_32x32_19
+  - first:
+      213: -4498231734039468488
+    second: 05_frost_golem_spritesheet_32x32_20
+  - first:
+      213: 6944257215690290729
+    second: 05_frost_golem_spritesheet_32x32_21
+  - first:
+      213: 9217090601447785962
+    second: 05_frost_golem_spritesheet_32x32_22
+  - first:
+      213: 3941678565289556462
+    second: 05_frost_golem_spritesheet_32x32_23
+  - first:
+      213: 3515103374473851835
+    second: 05_frost_golem_spritesheet_32x32_24
+  - first:
+      213: 435373965230430523
+    second: 05_frost_golem_spritesheet_32x32_25
+  - first:
+      213: -3270715732370595185
+    second: 05_frost_golem_spritesheet_32x32_26
+  - first:
+      213: 7163201209403928519
+    second: 05_frost_golem_spritesheet_32x32_27
+  - first:
+      213: 6811953100711729480
+    second: 05_frost_golem_spritesheet_32x32_28
+  - first:
+      213: 1228775530691096648
+    second: 05_frost_golem_spritesheet_32x32_29
+  - first:
+      213: -4651047489494978652
+    second: 05_frost_golem_spritesheet_32x32_30
+  - first:
+      213: -8149571939730797896
+    second: 05_frost_golem_spritesheet_32x32_31
+  - first:
+      213: -8652457732939430991
+    second: 05_frost_golem_spritesheet_32x32_32
+  - first:
+      213: 8652797384105538065
+    second: 05_frost_golem_spritesheet_32x32_33
+  - first:
+      213: -591643629400952690
+    second: 05_frost_golem_spritesheet_32x32_34
+  - first:
+      213: 5610307206634373274
+    second: 05_frost_golem_spritesheet_32x32_35
+  - first:
+      213: 3634407102272302432
+    second: 05_frost_golem_spritesheet_32x32_36
+  - first:
+      213: -2892610967526498992
+    second: 05_frost_golem_spritesheet_32x32_37
+  - first:
+      213: -8029807769419673053
+    second: 05_frost_golem_spritesheet_32x32_38
+  - first:
+      213: -3344589418027384421
+    second: 05_frost_golem_spritesheet_32x32_39
+  - first:
+      213: -7091413416894354105
+    second: 05_frost_golem_spritesheet_32x32_40
+  - first:
+      213: 3826451920900684359
+    second: 05_frost_golem_spritesheet_32x32_41
+  - first:
+      213: 7538359301724150169
+    second: 05_frost_golem_spritesheet_32x32_42
+  - first:
+      213: -1456218792335000325
+    second: 05_frost_golem_spritesheet_32x32_43
+  - first:
+      213: 2699092868112236858
+    second: 05_frost_golem_spritesheet_32x32_44
+  - first:
+      213: 92158843590791183
+    second: 05_frost_golem_spritesheet_32x32_45
+  - first:
+      213: 5445382249454316803
+    second: 05_frost_golem_spritesheet_32x32_46
+  - first:
+      213: 5869105722923730829
+    second: 05_frost_golem_spritesheet_32x32_47
+  - first:
+      213: 6683273590138093791
+    second: 05_frost_golem_spritesheet_32x32_48
+  - first:
+      213: -8532381969020105455
+    second: 05_frost_golem_spritesheet_32x32_49
+  - first:
+      213: -8526050885883113517
+    second: 05_frost_golem_spritesheet_32x32_50
+  - first:
+      213: -6390818885563116973
+    second: 05_frost_golem_spritesheet_32x32_51
+  - first:
+      213: 6007723320290088090
+    second: 05_frost_golem_spritesheet_32x32_52
+  - first:
+      213: 6879479728504319593
+    second: 05_frost_golem_spritesheet_32x32_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 194
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e5ee5e79ee5d5c0800000000000000
+      internalID: -4191181542033301977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_1
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 194
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309bbe62246e82ec0800000000000000
+      internalID: -3591367531032758013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 194
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f0fb0b49c4f0770800000000000000
+      internalID: 8579160016668266387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 194
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c85e464211d1770800000000000000
+      internalID: 8583035312847293480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 162
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7623339c9e126a80800000000000000
+      internalID: -8475177890924517761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_5
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 170
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10225b74c606a9b90800000000000000
+      internalID: -7234363833241492991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 162
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3b18ca7cd0c3790800000000000000
+      internalID: -7549143724135959581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_7
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d31e7962424860d60800000000000000
+      internalID: 7856111890795585853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_8
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 165
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03b116b9dba84d580800000000000000
+      internalID: -8803258824642192592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_9
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 162
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b005a01ad5cacf0b0800000000000000
+      internalID: -5693486310769405941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_10
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 162
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6478623c21d03b1b0800000000000000
+      internalID: -5642151533930444986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_11
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 170
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a404b85d89a9e0b0800000000000000
+      internalID: -5698837428916976474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_12
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 162
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac25a8298ade5bc50800000000000000
+      internalID: 6680506930542826186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e75654dd09b96050800000000000000
+      internalID: 5794365864636995556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_14
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 165
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89186e81e8476b450800000000000000
+      internalID: 6104194498599223704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_15
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 162
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64297ed460c198f0800000000000000
+      internalID: -535435341218634643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 130
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23761640ed6eae5e0800000000000000
+      internalID: -1879436053243140302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_17
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 138
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb2ac99a77016130800000000000000
+      internalID: 3558133403746970622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_18
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 130
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4d2140fa327c7b0800000000000000
+      internalID: -5204151609808726810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 133
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5cbb3f8dbd15160800000000000000
+      internalID: 7012627819641161191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_20
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 133
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836203f02121391c0800000000000000
+      internalID: -4498231734039468488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_21
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 130
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 926b92a3525fe5060800000000000000
+      internalID: 6944257215690290729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_22
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 130
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae503e9511fa9ef70800000000000000
+      internalID: 9217090601447785962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_23
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 138
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9fade65c7a3b630800000000000000
+      internalID: 3941678565289556462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_24
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 130
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb37a4035e728c030800000000000000
+      internalID: 3515103374473851835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_25
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 133
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39530e8052ca0600800000000000000
+      internalID: 435373965230430523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_26
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 133
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f82e4c2de551c92d0800000000000000
+      internalID: -3270715732370595185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_27
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 130
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf6b253c8dc86360800000000000000
+      internalID: 7163201209403928519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 98
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8491b8af04be88e50800000000000000
+      internalID: 6811953100711729480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_29
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 105
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840f887b5dc7d0110800000000000000
+      internalID: 1228775530691096648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_30
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 98
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4afed2b53f8247fb0800000000000000
+      internalID: -4651047489494978652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_31
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 98
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bacad4cf77e6ee80800000000000000
+      internalID: -8149571939730797896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_32
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 98
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3401ad88b4ce780800000000000000
+      internalID: -8652457732939430991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_33
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 98
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1123a095069e41870800000000000000
+      internalID: 8652797384105538065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_34
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 66
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80fee3f04f0ac7f0800000000000000
+      internalID: -591643629400952690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_35
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 73
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9081440ea0dbdd40800000000000000
+      internalID: 5610307206634373274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_36
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 66
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06de81ce002007230800000000000000
+      internalID: 3634407102272302432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_37
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 72
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d1f2796a16bd7d0800000000000000
+      internalID: -2892610967526498992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_38
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 66
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3229111a064609090800000000000000
+      internalID: -8029807769419673053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_39
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 67
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9182fa05a1a591d0800000000000000
+      internalID: -3344589418027384421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_40
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 66
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74da29ab11d369d90800000000000000
+      internalID: -7091413416894354105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_41
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 74
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a7567afb94a1530800000000000000
+      internalID: 3826451920900684359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_42
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 66
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 999978058d1ad9860800000000000000
+      internalID: 7538359301724150169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_43
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 67
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcbf9749b87acbe0800000000000000
+      internalID: -1456218792335000325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_44
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 66
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31ce93c9aa157520800000000000000
+      internalID: 2699092868112236858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_45
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 34
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00d32fdaf9674100800000000000000
+      internalID: 92158843590791183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_46
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 41
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d21f41e42e19b40800000000000000
+      internalID: 5445382249454316803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_47
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 34
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87c4142f80437150800000000000000
+      internalID: 5869105722923730829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_48
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 34
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd04ee4bbe1cfbc50800000000000000
+      internalID: 6683273590138093791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_49
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dcb904ec3e69980800000000000000
+      internalID: -8532381969020105455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_50
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 2
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df480a64e16da980800000000000000
+      internalID: -8526050885883113517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_51
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 2
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352172665104f47a0800000000000000
+      internalID: -6390818885563116973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_52
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 2
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9498be8788bf5350800000000000000
+      internalID: 6007723320290088090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 05_frost_golem_spritesheet_32x32_53
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2
+        width: 47
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96e20013d52d87f50800000000000000
+      internalID: 6879479728504319593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      05_frost_golem_spritesheet_32x32_0: -4191181542033301977
+      05_frost_golem_spritesheet_32x32_1: -3591367531032758013
+      05_frost_golem_spritesheet_32x32_10: -5642151533930444986
+      05_frost_golem_spritesheet_32x32_11: -5698837428916976474
+      05_frost_golem_spritesheet_32x32_12: 6680506930542826186
+      05_frost_golem_spritesheet_32x32_13: 5794365864636995556
+      05_frost_golem_spritesheet_32x32_14: 6104194498599223704
+      05_frost_golem_spritesheet_32x32_15: -535435341218634643
+      05_frost_golem_spritesheet_32x32_16: -1879436053243140302
+      05_frost_golem_spritesheet_32x32_17: 3558133403746970622
+      05_frost_golem_spritesheet_32x32_18: -5204151609808726810
+      05_frost_golem_spritesheet_32x32_19: 7012627819641161191
+      05_frost_golem_spritesheet_32x32_2: 8579160016668266387
+      05_frost_golem_spritesheet_32x32_20: -4498231734039468488
+      05_frost_golem_spritesheet_32x32_21: 6944257215690290729
+      05_frost_golem_spritesheet_32x32_22: 9217090601447785962
+      05_frost_golem_spritesheet_32x32_23: 3941678565289556462
+      05_frost_golem_spritesheet_32x32_24: 3515103374473851835
+      05_frost_golem_spritesheet_32x32_25: 435373965230430523
+      05_frost_golem_spritesheet_32x32_26: -3270715732370595185
+      05_frost_golem_spritesheet_32x32_27: 7163201209403928519
+      05_frost_golem_spritesheet_32x32_28: 6811953100711729480
+      05_frost_golem_spritesheet_32x32_29: 1228775530691096648
+      05_frost_golem_spritesheet_32x32_3: 8583035312847293480
+      05_frost_golem_spritesheet_32x32_30: -4651047489494978652
+      05_frost_golem_spritesheet_32x32_31: -8149571939730797896
+      05_frost_golem_spritesheet_32x32_32: -8652457732939430991
+      05_frost_golem_spritesheet_32x32_33: 8652797384105538065
+      05_frost_golem_spritesheet_32x32_34: -591643629400952690
+      05_frost_golem_spritesheet_32x32_35: 5610307206634373274
+      05_frost_golem_spritesheet_32x32_36: 3634407102272302432
+      05_frost_golem_spritesheet_32x32_37: -2892610967526498992
+      05_frost_golem_spritesheet_32x32_38: -8029807769419673053
+      05_frost_golem_spritesheet_32x32_39: -3344589418027384421
+      05_frost_golem_spritesheet_32x32_4: -8475177890924517761
+      05_frost_golem_spritesheet_32x32_40: -7091413416894354105
+      05_frost_golem_spritesheet_32x32_41: 3826451920900684359
+      05_frost_golem_spritesheet_32x32_42: 7538359301724150169
+      05_frost_golem_spritesheet_32x32_43: -1456218792335000325
+      05_frost_golem_spritesheet_32x32_44: 2699092868112236858
+      05_frost_golem_spritesheet_32x32_45: 92158843590791183
+      05_frost_golem_spritesheet_32x32_46: 5445382249454316803
+      05_frost_golem_spritesheet_32x32_47: 5869105722923730829
+      05_frost_golem_spritesheet_32x32_48: 6683273590138093791
+      05_frost_golem_spritesheet_32x32_49: -8532381969020105455
+      05_frost_golem_spritesheet_32x32_5: -7234363833241492991
+      05_frost_golem_spritesheet_32x32_50: -8526050885883113517
+      05_frost_golem_spritesheet_32x32_51: -6390818885563116973
+      05_frost_golem_spritesheet_32x32_52: 6007723320290088090
+      05_frost_golem_spritesheet_32x32_53: 6879479728504319593
+      05_frost_golem_spritesheet_32x32_6: -7549143724135959581
+      05_frost_golem_spritesheet_32x32_7: 7856111890795585853
+      05_frost_golem_spritesheet_32x32_8: -8803258824642192592
+      05_frost_golem_spritesheet_32x32_9: -5693486310769405941
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1588 @@
+fileFormatVersion: 2
+guid: 8c70537fb6e2fc14ea6169550b40d8ad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3640811573020526223
+    second: 04_skeleton_hound_spritesheet_48x48_0
+  - first:
+      213: 4630469256630908789
+    second: 04_skeleton_hound_spritesheet_48x48_1
+  - first:
+      213: 5407786346772974812
+    second: 04_skeleton_hound_spritesheet_48x48_2
+  - first:
+      213: 9196103229173454040
+    second: 04_skeleton_hound_spritesheet_48x48_3
+  - first:
+      213: 3665986317584365739
+    second: 04_skeleton_hound_spritesheet_48x48_4
+  - first:
+      213: 731243909166448270
+    second: 04_skeleton_hound_spritesheet_48x48_5
+  - first:
+      213: -2935589930842843390
+    second: 04_skeleton_hound_spritesheet_48x48_6
+  - first:
+      213: 4554657332996668937
+    second: 04_skeleton_hound_spritesheet_48x48_7
+  - first:
+      213: -7586706933830746496
+    second: 04_skeleton_hound_spritesheet_48x48_8
+  - first:
+      213: 7571360958839455993
+    second: 04_skeleton_hound_spritesheet_48x48_9
+  - first:
+      213: -5939120864305069804
+    second: 04_skeleton_hound_spritesheet_48x48_10
+  - first:
+      213: -5338156417295996095
+    second: 04_skeleton_hound_spritesheet_48x48_11
+  - first:
+      213: -8760273211920015640
+    second: 04_skeleton_hound_spritesheet_48x48_12
+  - first:
+      213: -4893534716008157101
+    second: 04_skeleton_hound_spritesheet_48x48_13
+  - first:
+      213: -1700817860468531644
+    second: 04_skeleton_hound_spritesheet_48x48_14
+  - first:
+      213: -7320065111084599663
+    second: 04_skeleton_hound_spritesheet_48x48_15
+  - first:
+      213: 6107158953309993133
+    second: 04_skeleton_hound_spritesheet_48x48_16
+  - first:
+      213: 7931574962953284837
+    second: 04_skeleton_hound_spritesheet_48x48_17
+  - first:
+      213: 4500554755794185521
+    second: 04_skeleton_hound_spritesheet_48x48_18
+  - first:
+      213: 7995015114587032718
+    second: 04_skeleton_hound_spritesheet_48x48_19
+  - first:
+      213: -4652214364690145053
+    second: 04_skeleton_hound_spritesheet_48x48_20
+  - first:
+      213: -1762604828522372930
+    second: 04_skeleton_hound_spritesheet_48x48_21
+  - first:
+      213: -6445939389893020336
+    second: 04_skeleton_hound_spritesheet_48x48_22
+  - first:
+      213: -2417346483837981671
+    second: 04_skeleton_hound_spritesheet_48x48_23
+  - first:
+      213: 1468219909885026455
+    second: 04_skeleton_hound_spritesheet_48x48_24
+  - first:
+      213: -1306628574938488612
+    second: 04_skeleton_hound_spritesheet_48x48_25
+  - first:
+      213: -2294311277188071335
+    second: 04_skeleton_hound_spritesheet_48x48_26
+  - first:
+      213: -8216498821301433806
+    second: 04_skeleton_hound_spritesheet_48x48_27
+  - first:
+      213: -851871163662947957
+    second: 04_skeleton_hound_spritesheet_48x48_28
+  - first:
+      213: 4444747450475859274
+    second: 04_skeleton_hound_spritesheet_48x48_29
+  - first:
+      213: 893460963345366201
+    second: 04_skeleton_hound_spritesheet_48x48_30
+  - first:
+      213: -3128929221232909841
+    second: 04_skeleton_hound_spritesheet_48x48_31
+  - first:
+      213: 8049216982600378043
+    second: 04_skeleton_hound_spritesheet_48x48_32
+  - first:
+      213: -5887824364704657944
+    second: 04_skeleton_hound_spritesheet_48x48_33
+  - first:
+      213: -3168666553749947094
+    second: 04_skeleton_hound_spritesheet_48x48_34
+  - first:
+      213: 3213070842813704435
+    second: 04_skeleton_hound_spritesheet_48x48_35
+  - first:
+      213: -1680449152867770491
+    second: 04_skeleton_hound_spritesheet_48x48_36
+  - first:
+      213: -4254641159979764596
+    second: 04_skeleton_hound_spritesheet_48x48_37
+  - first:
+      213: -7150329022701998509
+    second: 04_skeleton_hound_spritesheet_48x48_38
+  - first:
+      213: -3663463713276580774
+    second: 04_skeleton_hound_spritesheet_48x48_39
+  - first:
+      213: -4884064641501289103
+    second: 04_skeleton_hound_spritesheet_48x48_40
+  - first:
+      213: -7252324334454160942
+    second: 04_skeleton_hound_spritesheet_48x48_41
+  - first:
+      213: 7245552345297117245
+    second: 04_skeleton_hound_spritesheet_48x48_42
+  - first:
+      213: 8854673743991809325
+    second: 04_skeleton_hound_spritesheet_48x48_43
+  - first:
+      213: 233605714148306395
+    second: 04_skeleton_hound_spritesheet_48x48_44
+  - first:
+      213: 3588052477184107498
+    second: 04_skeleton_hound_spritesheet_48x48_45
+  - first:
+      213: -4179764666812308770
+    second: 04_skeleton_hound_spritesheet_48x48_46
+  - first:
+      213: 2151145774753031607
+    second: 04_skeleton_hound_spritesheet_48x48_47
+  - first:
+      213: 6817773352192490303
+    second: 04_skeleton_hound_spritesheet_48x48_48
+  - first:
+      213: 392552193600627918
+    second: 04_skeleton_hound_spritesheet_48x48_49
+  - first:
+      213: -1528040344279736393
+    second: 04_skeleton_hound_spritesheet_48x48_50
+  - first:
+      213: -6082628343701531457
+    second: 04_skeleton_hound_spritesheet_48x48_51
+  - first:
+      213: 6859427620824341709
+    second: 04_skeleton_hound_spritesheet_48x48_52
+  - first:
+      213: 7131081711103056641
+    second: 04_skeleton_hound_spritesheet_48x48_53
+  - first:
+      213: 7305891404237037376
+    second: 04_skeleton_hound_spritesheet_48x48_54
+  - first:
+      213: -7831385998758285418
+    second: 04_skeleton_hound_spritesheet_48x48_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 436
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f860508f5d2c68230800000000000000
+      internalID: 3640811573020526223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 436
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5773ad0714bb24040800000000000000
+      internalID: 4630469256630908789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 436
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdc4c9cd7015c0b40800000000000000
+      internalID: 5407786346772974812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 436
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4d4b4f92f1f9f70800000000000000
+      internalID: 9196103229173454040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 388
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8fe03f12330e230800000000000000
+      internalID: 3665986317584365739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 388
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8eb80a0676e52a00800000000000000
+      internalID: 731243909166448270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 388
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20716e5e280b247d0800000000000000
+      internalID: -2935589930842843390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 388
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ef4e676b4653f30800000000000000
+      internalID: 4554657332996668937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 340
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e76026d3a96b690800000000000000
+      internalID: -7586706933830746496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 340
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f003e16da0e21960800000000000000
+      internalID: 7571360958839455993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 340
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4114cfc6a01049da0800000000000000
+      internalID: -5939120864305069804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 340
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ba99f650f0be5b0800000000000000
+      internalID: -5338156417295996095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 340
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee132c7de14d6680800000000000000
+      internalID: -8760273211920015640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 340
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350ba445a1ca61cb0800000000000000
+      internalID: -4893534716008157101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 292
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44e122fca2b7568e0800000000000000
+      internalID: -1700817860468531644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 292
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19672199097e96a90800000000000000
+      internalID: -7320065111084599663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 292
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da873eef5bcf0c450800000000000000
+      internalID: 6107158953309993133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 292
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec6630d76d921e60800000000000000
+      internalID: 7931574962953284837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 292
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dae4794be257e30800000000000000
+      internalID: 4500554755794185521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 292
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cc6d623eff3fe60800000000000000
+      internalID: 7995015114587032718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 244
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0acad0fa3007fb0800000000000000
+      internalID: -4652214364690145053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 244
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb029844f38f987e0800000000000000
+      internalID: -1762604828522372930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 244
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0557ab5e64c6b86a0800000000000000
+      internalID: -6445939389893020336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 244
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c2ccb3e2cd37ed0800000000000000
+      internalID: -2417346483837981671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 244
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7906ad4aa3a206410800000000000000
+      internalID: 1468219909885026455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 244
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0aa61eb3ceddde0800000000000000
+      internalID: -1306628574938488612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 196
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95048079c08f820e0800000000000000
+      internalID: -2294311277188071335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 196
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a89eadad129fd80800000000000000
+      internalID: -8216498821301433806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 196
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89a877a0bb8d24f0800000000000000
+      internalID: -851871163662947957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 196
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dcfe5c14aeead30800000000000000
+      internalID: 4444747450475859274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 196
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcf0ec2306366c00800000000000000
+      internalID: 893460963345366201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 196
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1a219737fc394d0800000000000000
+      internalID: -3128929221232909841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 148
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6efe7f23094bf60800000000000000
+      internalID: 8049216982600378043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 148
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed83e17fee3a4ea0800000000000000
+      internalID: -5887824364704657944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 148
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2db214ce82a604d0800000000000000
+      internalID: -3168666553749947094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 148
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8631078ee179c20800000000000000
+      internalID: 3213070842813704435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 148
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fd53c1668dda8e0800000000000000
+      internalID: -1680449152867770491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 148
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8476a4386a74f4c0800000000000000
+      internalID: -4254641159979764596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 100
+        width: 29
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e6eae43ade4cc90800000000000000
+      internalID: -7150329022701998509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 100
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cad92a923c82dc0800000000000000
+      internalID: -3663463713276580774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 100
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175254fd511583cb0800000000000000
+      internalID: -4884064641501289103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 100
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d140f831719a5b90800000000000000
+      internalID: -7252324334454160942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 100
+        width: 40
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30eeee287f5d8460800000000000000
+      internalID: 7245552345297117245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 100
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d252c982bde12ea70800000000000000
+      internalID: 8854673743991809325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 52
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddaf49c82fed3300800000000000000
+      internalID: 233605714148306395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 52
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3e40ab7b25bc130800000000000000
+      internalID: 3588052477184107498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 52
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed26ced4e2e7ef5c0800000000000000
+      internalID: -4179764666812308770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5ac345fa76add10800000000000000
+      internalID: 2151145774753031607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bbe80edb89d9e50800000000000000
+      internalID: 6817773352192490303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 52
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4ad57e320a27500800000000000000
+      internalID: 392552193600627918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf9dbc176f4bcae0800000000000000
+      internalID: -1528040344279736393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 4
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb492f0afb9269ba0800000000000000
+      internalID: -6082628343701531457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 4
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccdcbd0415913f50800000000000000
+      internalID: 6859427620824341709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b159eb801b6f260800000000000000
+      internalID: 7131081711103056641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fd02d168db36560800000000000000
+      internalID: 7305891404237037376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 04_skeleton_hound_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 4
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69f6b053de3515390800000000000000
+      internalID: -7831385998758285418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      04_skeleton_hound_spritesheet_48x48_0: 3640811573020526223
+      04_skeleton_hound_spritesheet_48x48_1: 4630469256630908789
+      04_skeleton_hound_spritesheet_48x48_10: -5939120864305069804
+      04_skeleton_hound_spritesheet_48x48_11: -5338156417295996095
+      04_skeleton_hound_spritesheet_48x48_12: -8760273211920015640
+      04_skeleton_hound_spritesheet_48x48_13: -4893534716008157101
+      04_skeleton_hound_spritesheet_48x48_14: -1700817860468531644
+      04_skeleton_hound_spritesheet_48x48_15: -7320065111084599663
+      04_skeleton_hound_spritesheet_48x48_16: 6107158953309993133
+      04_skeleton_hound_spritesheet_48x48_17: 7931574962953284837
+      04_skeleton_hound_spritesheet_48x48_18: 4500554755794185521
+      04_skeleton_hound_spritesheet_48x48_19: 7995015114587032718
+      04_skeleton_hound_spritesheet_48x48_2: 5407786346772974812
+      04_skeleton_hound_spritesheet_48x48_20: -4652214364690145053
+      04_skeleton_hound_spritesheet_48x48_21: -1762604828522372930
+      04_skeleton_hound_spritesheet_48x48_22: -6445939389893020336
+      04_skeleton_hound_spritesheet_48x48_23: -2417346483837981671
+      04_skeleton_hound_spritesheet_48x48_24: 1468219909885026455
+      04_skeleton_hound_spritesheet_48x48_25: -1306628574938488612
+      04_skeleton_hound_spritesheet_48x48_26: -2294311277188071335
+      04_skeleton_hound_spritesheet_48x48_27: -8216498821301433806
+      04_skeleton_hound_spritesheet_48x48_28: -851871163662947957
+      04_skeleton_hound_spritesheet_48x48_29: 4444747450475859274
+      04_skeleton_hound_spritesheet_48x48_3: 9196103229173454040
+      04_skeleton_hound_spritesheet_48x48_30: 893460963345366201
+      04_skeleton_hound_spritesheet_48x48_31: -3128929221232909841
+      04_skeleton_hound_spritesheet_48x48_32: 8049216982600378043
+      04_skeleton_hound_spritesheet_48x48_33: -5887824364704657944
+      04_skeleton_hound_spritesheet_48x48_34: -3168666553749947094
+      04_skeleton_hound_spritesheet_48x48_35: 3213070842813704435
+      04_skeleton_hound_spritesheet_48x48_36: -1680449152867770491
+      04_skeleton_hound_spritesheet_48x48_37: -4254641159979764596
+      04_skeleton_hound_spritesheet_48x48_38: -7150329022701998509
+      04_skeleton_hound_spritesheet_48x48_39: -3663463713276580774
+      04_skeleton_hound_spritesheet_48x48_4: 3665986317584365739
+      04_skeleton_hound_spritesheet_48x48_40: -4884064641501289103
+      04_skeleton_hound_spritesheet_48x48_41: -7252324334454160942
+      04_skeleton_hound_spritesheet_48x48_42: 7245552345297117245
+      04_skeleton_hound_spritesheet_48x48_43: 8854673743991809325
+      04_skeleton_hound_spritesheet_48x48_44: 233605714148306395
+      04_skeleton_hound_spritesheet_48x48_45: 3588052477184107498
+      04_skeleton_hound_spritesheet_48x48_46: -4179764666812308770
+      04_skeleton_hound_spritesheet_48x48_47: 2151145774753031607
+      04_skeleton_hound_spritesheet_48x48_48: 6817773352192490303
+      04_skeleton_hound_spritesheet_48x48_49: 392552193600627918
+      04_skeleton_hound_spritesheet_48x48_5: 731243909166448270
+      04_skeleton_hound_spritesheet_48x48_50: -1528040344279736393
+      04_skeleton_hound_spritesheet_48x48_51: -6082628343701531457
+      04_skeleton_hound_spritesheet_48x48_52: 6859427620824341709
+      04_skeleton_hound_spritesheet_48x48_53: 7131081711103056641
+      04_skeleton_hound_spritesheet_48x48_54: 7305891404237037376
+      04_skeleton_hound_spritesheet_48x48_55: -7831385998758285418
+      04_skeleton_hound_spritesheet_48x48_6: -2935589930842843390
+      04_skeleton_hound_spritesheet_48x48_7: 4554657332996668937
+      04_skeleton_hound_spritesheet_48x48_8: -7586706933830746496
+      04_skeleton_hound_spritesheet_48x48_9: 7571360958839455993
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

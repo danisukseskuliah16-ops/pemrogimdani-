@@ -1,0 +1,1848 @@
+fileFormatVersion: 2
+guid: 28df6c143b17c3d439cbe323585da450
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1433990281622323560
+    second: sheet_04_plants_flowers_and_trees_pixel1x_0
+  - first:
+      213: -4574179197114408190
+    second: sheet_04_plants_flowers_and_trees_pixel1x_1
+  - first:
+      213: 3619661662486729419
+    second: sheet_04_plants_flowers_and_trees_pixel1x_2
+  - first:
+      213: -6547022246586031615
+    second: sheet_04_plants_flowers_and_trees_pixel1x_3
+  - first:
+      213: 8750565954057309509
+    second: sheet_04_plants_flowers_and_trees_pixel1x_4
+  - first:
+      213: -1414648466981831293
+    second: sheet_04_plants_flowers_and_trees_pixel1x_5
+  - first:
+      213: 8029099127754628377
+    second: sheet_04_plants_flowers_and_trees_pixel1x_6
+  - first:
+      213: -995226777736734786
+    second: sheet_04_plants_flowers_and_trees_pixel1x_7
+  - first:
+      213: -3246318779801054256
+    second: sheet_04_plants_flowers_and_trees_pixel1x_8
+  - first:
+      213: -8862474088397522518
+    second: sheet_04_plants_flowers_and_trees_pixel1x_9
+  - first:
+      213: 6318355993635508129
+    second: sheet_04_plants_flowers_and_trees_pixel1x_10
+  - first:
+      213: 5763747212315322454
+    second: sheet_04_plants_flowers_and_trees_pixel1x_11
+  - first:
+      213: -3346877530825770356
+    second: sheet_04_plants_flowers_and_trees_pixel1x_12
+  - first:
+      213: -6902606602481347860
+    second: sheet_04_plants_flowers_and_trees_pixel1x_13
+  - first:
+      213: -566583799277864684
+    second: sheet_04_plants_flowers_and_trees_pixel1x_14
+  - first:
+      213: -4268531121438024934
+    second: sheet_04_plants_flowers_and_trees_pixel1x_15
+  - first:
+      213: 7363618761242502780
+    second: sheet_04_plants_flowers_and_trees_pixel1x_16
+  - first:
+      213: 6828512069024699450
+    second: sheet_04_plants_flowers_and_trees_pixel1x_17
+  - first:
+      213: 4685422686930923526
+    second: sheet_04_plants_flowers_and_trees_pixel1x_18
+  - first:
+      213: 7863435852887591571
+    second: sheet_04_plants_flowers_and_trees_pixel1x_19
+  - first:
+      213: 3804473086601162209
+    second: sheet_04_plants_flowers_and_trees_pixel1x_20
+  - first:
+      213: -3829134382143304805
+    second: sheet_04_plants_flowers_and_trees_pixel1x_21
+  - first:
+      213: -6225302113117217779
+    second: sheet_04_plants_flowers_and_trees_pixel1x_22
+  - first:
+      213: -1557313320034162617
+    second: sheet_04_plants_flowers_and_trees_pixel1x_23
+  - first:
+      213: -7480391209638100209
+    second: sheet_04_plants_flowers_and_trees_pixel1x_24
+  - first:
+      213: 8375850981444954857
+    second: sheet_04_plants_flowers_and_trees_pixel1x_25
+  - first:
+      213: -2353747255868948443
+    second: sheet_04_plants_flowers_and_trees_pixel1x_26
+  - first:
+      213: -4189602135309871591
+    second: sheet_04_plants_flowers_and_trees_pixel1x_27
+  - first:
+      213: -951359071207844454
+    second: sheet_04_plants_flowers_and_trees_pixel1x_28
+  - first:
+      213: 5630691218527768644
+    second: sheet_04_plants_flowers_and_trees_pixel1x_29
+  - first:
+      213: 3785424738907410013
+    second: sheet_04_plants_flowers_and_trees_pixel1x_30
+  - first:
+      213: -7677281854767410127
+    second: sheet_04_plants_flowers_and_trees_pixel1x_31
+  - first:
+      213: 6459487803238276324
+    second: sheet_04_plants_flowers_and_trees_pixel1x_32
+  - first:
+      213: 388302878914563842
+    second: sheet_04_plants_flowers_and_trees_pixel1x_33
+  - first:
+      213: -912749948397329332
+    second: sheet_04_plants_flowers_and_trees_pixel1x_34
+  - first:
+      213: -5375558993556291871
+    second: sheet_04_plants_flowers_and_trees_pixel1x_35
+  - first:
+      213: 6999192139253393836
+    second: sheet_04_plants_flowers_and_trees_pixel1x_36
+  - first:
+      213: -9082469413474320247
+    second: sheet_04_plants_flowers_and_trees_pixel1x_37
+  - first:
+      213: 7855097650585086707
+    second: sheet_04_plants_flowers_and_trees_pixel1x_38
+  - first:
+      213: 5143912983331101553
+    second: sheet_04_plants_flowers_and_trees_pixel1x_39
+  - first:
+      213: -494056042238866959
+    second: sheet_04_plants_flowers_and_trees_pixel1x_40
+  - first:
+      213: 4619588499026845862
+    second: sheet_04_plants_flowers_and_trees_pixel1x_41
+  - first:
+      213: -1708462961466341513
+    second: sheet_04_plants_flowers_and_trees_pixel1x_42
+  - first:
+      213: 2374734272742119373
+    second: sheet_04_plants_flowers_and_trees_pixel1x_43
+  - first:
+      213: -5027205312163420156
+    second: sheet_04_plants_flowers_and_trees_pixel1x_44
+  - first:
+      213: -4363999036338092968
+    second: sheet_04_plants_flowers_and_trees_pixel1x_45
+  - first:
+      213: -2318776402748387965
+    second: sheet_04_plants_flowers_and_trees_pixel1x_46
+  - first:
+      213: -4952482310861621961
+    second: sheet_04_plants_flowers_and_trees_pixel1x_47
+  - first:
+      213: -8146672306107098761
+    second: sheet_04_plants_flowers_and_trees_pixel1x_48
+  - first:
+      213: -286690772235050481
+    second: sheet_04_plants_flowers_and_trees_pixel1x_49
+  - first:
+      213: -5115944575865971482
+    second: sheet_04_plants_flowers_and_trees_pixel1x_50
+  - first:
+      213: 107358061130087983
+    second: sheet_04_plants_flowers_and_trees_pixel1x_51
+  - first:
+      213: 8819795666035824871
+    second: sheet_04_plants_flowers_and_trees_pixel1x_52
+  - first:
+      213: 5516225350807690700
+    second: sheet_04_plants_flowers_and_trees_pixel1x_53
+  - first:
+      213: 7370041430625726136
+    second: sheet_04_plants_flowers_and_trees_pixel1x_54
+  - first:
+      213: -4471123470296817685
+    second: sheet_04_plants_flowers_and_trees_pixel1x_55
+  - first:
+      213: 7942199997949278911
+    second: sheet_04_plants_flowers_and_trees_pixel1x_56
+  - first:
+      213: 1362060431622699471
+    second: sheet_04_plants_flowers_and_trees_pixel1x_57
+  - first:
+      213: 2662156316203901933
+    second: sheet_04_plants_flowers_and_trees_pixel1x_58
+  - first:
+      213: 2834919441828604038
+    second: sheet_04_plants_flowers_and_trees_pixel1x_59
+  - first:
+      213: -7955903143406486189
+    second: sheet_04_plants_flowers_and_trees_pixel1x_60
+  - first:
+      213: 6879843297894022262
+    second: sheet_04_plants_flowers_and_trees_pixel1x_61
+  - first:
+      213: -1311320918997220958
+    second: sheet_04_plants_flowers_and_trees_pixel1x_62
+  - first:
+      213: 284177401054872764
+    second: sheet_04_plants_flowers_and_trees_pixel1x_63
+  - first:
+      213: 3710373513367091833
+    second: sheet_04_plants_flowers_and_trees_pixel1x_64
+  - first:
+      213: -9016529407812854186
+    second: sheet_04_plants_flowers_and_trees_pixel1x_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 399
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ef98cbf61791ce0800000000000000
+      internalID: -1433990281622323560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_1
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 399
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203a30951404580c0800000000000000
+      internalID: -4574179197114408190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 397
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc21f9faa1f9b3230800000000000000
+      internalID: 3619661662486729419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_3
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 397
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102e8af44fd4425a0800000000000000
+      internalID: -6547022246586031615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_4
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 396
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d863b6f51407970800000000000000
+      internalID: 8750565954057309509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_5
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 396
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d3f73e6b82e5ce0800000000000000
+      internalID: -1414648466981831293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_6
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 398
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d9630ed171d6f60800000000000000
+      internalID: 8029099127754628377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_7
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 399
+        width: 23
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb79b02c48e3032f0800000000000000
+      internalID: -995226777736734786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_8
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 398
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d3574ef442c2f2d0800000000000000
+      internalID: -3246318779801054256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_9
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 397
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa936f1a5ca220580800000000000000
+      internalID: -8862474088397522518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_10
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 398
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afca15dc4f4fa750800000000000000
+      internalID: 6318355993635508129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_11
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 395
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658e33d4d81fcff40800000000000000
+      internalID: 5763747212315322454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_12
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 401
+        width: 39
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ab4644e908d81d0800000000000000
+      internalID: -3346877530825770356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_13
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 346
+        width: 45
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce255daddd30530a0800000000000000
+      internalID: -6902606602481347860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_14
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 343
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4193d8459071328f0800000000000000
+      internalID: -566583799277864684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_15
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 343
+        width: 45
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b9cf98f8123c4c0800000000000000
+      internalID: -4268531121438024934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 343
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76e24dcf34d03660800000000000000
+      internalID: 7363618761242502780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_17
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 343
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a345faa3c8fb3ce50800000000000000
+      internalID: 6828512069024699450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_18
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 343
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600f21dfb17f50140800000000000000
+      internalID: 4685422686930923526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_19
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 345
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a8f65fe39802d60800000000000000
+      internalID: 7863435852887591571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_20
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 346
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed65648d143cc430800000000000000
+      internalID: 3804473086601162209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_21
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 343
+        width: 38
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b0d1b219e2cdac0800000000000000
+      internalID: -3829134382143304805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_22
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 342
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0cd82016b84b99a0800000000000000
+      internalID: -6225302113117217779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_23
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 342
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748216359cf436ae0800000000000000
+      internalID: -1557313320034162617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_24
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 356
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f030190e3df403890800000000000000
+      internalID: -7480391209638100209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_25
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 351
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ea22a827100d3470800000000000000
+      internalID: 8375850981444954857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 280
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52081ea675fc55fd0800000000000000
+      internalID: -2353747255868948443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_27
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 281
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91613ae2e0b8bd5c0800000000000000
+      internalID: -4189602135309871591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_28
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 281
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a959fca17f71cc2f0800000000000000
+      internalID: -951359071207844454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_29
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 280
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4405240a4db342e40800000000000000
+      internalID: 5630691218527768644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_30
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 279
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e4d867eb7888430800000000000000
+      internalID: 3785424738907410013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_31
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 280
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134590e34d0d47590800000000000000
+      internalID: -7677281854767410127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_32
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 279
+        width: 49
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec5cf6eee5b4a950800000000000000
+      internalID: 6459487803238276324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 281
+        width: 50
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fc6fa3967836500800000000000000
+      internalID: 388302878914563842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_34
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 280
+        width: 48
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c44650502c24553f0800000000000000
+      internalID: -912749948397329332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_35
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 281
+        width: 46
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eebbe7839d2665b0800000000000000
+      internalID: -5375558993556291871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_36
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 281
+        width: 41
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca9a7e6da20222160800000000000000
+      internalID: 6999192139253393836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_37
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 281
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980438e703694f180800000000000000
+      internalID: -9082469413474320247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_38
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 226
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa2123f1b9e20d60800000000000000
+      internalID: 7855097650585086707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_39
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 226
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17b58feca99d26740800000000000000
+      internalID: 5143912983331101553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_40
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 226
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9873fa5a2c429f0800000000000000
+      internalID: -494056042238866959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_41
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 226
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a0a9f4a3431c1040800000000000000
+      internalID: 4619588499026845862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_42
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 226
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77703e50df15a48e0800000000000000
+      internalID: -1708462961466341513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_43
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 225
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc75dba3d30c4f020800000000000000
+      internalID: 2374734272742119373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_44
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 225
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408ea836767cb3ab0800000000000000
+      internalID: -5027205312163420156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_45
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 225
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854cbe67ff5ff63c0800000000000000
+      internalID: -4363999036338092968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_46
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 225
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dcf98a52d02dfd0800000000000000
+      internalID: -2318776402748387965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_47
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 226
+        width: 41
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735ffa0e39f354bb0800000000000000
+      internalID: -4952482310861621961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_48
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 226
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77959f453b431fe80800000000000000
+      internalID: -8146672306107098761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_49
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 226
+        width: 41
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f022c88f248750cf0800000000000000
+      internalID: -286690772235050481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_50
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 136
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec1ce083838009b0800000000000000
+      internalID: -5115944575865971482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_51
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 136
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2efe6976996d7100800000000000000
+      internalID: 107358061130087983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_52
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 134
+        width: 48
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e85891dd65366a70800000000000000
+      internalID: 8819795666035824871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_53
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 137
+        width: 49
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd95e7fab19d8c40800000000000000
+      internalID: 5516225350807690700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_54
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 136
+        width: 50
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8beab5c02a5a74660800000000000000
+      internalID: 7370041430625726136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_55
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 136
+        width: 49
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befdb0e84e063f1c0800000000000000
+      internalID: -4471123470296817685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_56
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 136
+        width: 49
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbaffdc81dc583e60800000000000000
+      internalID: 7942199997949278911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_57
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 135
+        width: 48
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc97c7dfeb207e210800000000000000
+      internalID: 1362060431622699471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_58
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 135
+        width: 50
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de365eb9011e1f420800000000000000
+      internalID: 2662156316203901933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_59
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 134
+        width: 69
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688ea095638a75720800000000000000
+      internalID: 2834919441828604038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_60
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 134
+        width: 76
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35db7d54e34f69190800000000000000
+      internalID: -7955903143406486189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_61
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 125
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67c3359470d1a7f50800000000000000
+      internalID: 6879843297894022262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_62
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 0
+        width: 143
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1c1a462904dcde0800000000000000
+      internalID: -1311320918997220958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_63
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 0
+        width: 97
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb4c11337d991f300800000000000000
+      internalID: 284177401054872764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_64
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 0
+        width: 112
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a73405d05ed7330800000000000000
+      internalID: 3710373513367091833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sheet_04_plants_flowers_and_trees_pixel1x_65
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 0
+        width: 90
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e9374764aded280800000000000000
+      internalID: -9016529407812854186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sheet_04_plants_flowers_and_trees_pixel1x_0: -1433990281622323560
+      sheet_04_plants_flowers_and_trees_pixel1x_1: -4574179197114408190
+      sheet_04_plants_flowers_and_trees_pixel1x_10: 6318355993635508129
+      sheet_04_plants_flowers_and_trees_pixel1x_11: 5763747212315322454
+      sheet_04_plants_flowers_and_trees_pixel1x_12: -3346877530825770356
+      sheet_04_plants_flowers_and_trees_pixel1x_13: -6902606602481347860
+      sheet_04_plants_flowers_and_trees_pixel1x_14: -566583799277864684
+      sheet_04_plants_flowers_and_trees_pixel1x_15: -4268531121438024934
+      sheet_04_plants_flowers_and_trees_pixel1x_16: 7363618761242502780
+      sheet_04_plants_flowers_and_trees_pixel1x_17: 6828512069024699450
+      sheet_04_plants_flowers_and_trees_pixel1x_18: 4685422686930923526
+      sheet_04_plants_flowers_and_trees_pixel1x_19: 7863435852887591571
+      sheet_04_plants_flowers_and_trees_pixel1x_2: 3619661662486729419
+      sheet_04_plants_flowers_and_trees_pixel1x_20: 3804473086601162209
+      sheet_04_plants_flowers_and_trees_pixel1x_21: -3829134382143304805
+      sheet_04_plants_flowers_and_trees_pixel1x_22: -6225302113117217779
+      sheet_04_plants_flowers_and_trees_pixel1x_23: -1557313320034162617
+      sheet_04_plants_flowers_and_trees_pixel1x_24: -7480391209638100209
+      sheet_04_plants_flowers_and_trees_pixel1x_25: 8375850981444954857
+      sheet_04_plants_flowers_and_trees_pixel1x_26: -2353747255868948443
+      sheet_04_plants_flowers_and_trees_pixel1x_27: -4189602135309871591
+      sheet_04_plants_flowers_and_trees_pixel1x_28: -951359071207844454
+      sheet_04_plants_flowers_and_trees_pixel1x_29: 5630691218527768644
+      sheet_04_plants_flowers_and_trees_pixel1x_3: -6547022246586031615
+      sheet_04_plants_flowers_and_trees_pixel1x_30: 3785424738907410013
+      sheet_04_plants_flowers_and_trees_pixel1x_31: -7677281854767410127
+      sheet_04_plants_flowers_and_trees_pixel1x_32: 6459487803238276324
+      sheet_04_plants_flowers_and_trees_pixel1x_33: 388302878914563842
+      sheet_04_plants_flowers_and_trees_pixel1x_34: -912749948397329332
+      sheet_04_plants_flowers_and_trees_pixel1x_35: -5375558993556291871
+      sheet_04_plants_flowers_and_trees_pixel1x_36: 6999192139253393836
+      sheet_04_plants_flowers_and_trees_pixel1x_37: -9082469413474320247
+      sheet_04_plants_flowers_and_trees_pixel1x_38: 7855097650585086707
+      sheet_04_plants_flowers_and_trees_pixel1x_39: 5143912983331101553
+      sheet_04_plants_flowers_and_trees_pixel1x_4: 8750565954057309509
+      sheet_04_plants_flowers_and_trees_pixel1x_40: -494056042238866959
+      sheet_04_plants_flowers_and_trees_pixel1x_41: 4619588499026845862
+      sheet_04_plants_flowers_and_trees_pixel1x_42: -1708462961466341513
+      sheet_04_plants_flowers_and_trees_pixel1x_43: 2374734272742119373
+      sheet_04_plants_flowers_and_trees_pixel1x_44: -5027205312163420156
+      sheet_04_plants_flowers_and_trees_pixel1x_45: -4363999036338092968
+      sheet_04_plants_flowers_and_trees_pixel1x_46: -2318776402748387965
+      sheet_04_plants_flowers_and_trees_pixel1x_47: -4952482310861621961
+      sheet_04_plants_flowers_and_trees_pixel1x_48: -8146672306107098761
+      sheet_04_plants_flowers_and_trees_pixel1x_49: -286690772235050481
+      sheet_04_plants_flowers_and_trees_pixel1x_5: -1414648466981831293
+      sheet_04_plants_flowers_and_trees_pixel1x_50: -5115944575865971482
+      sheet_04_plants_flowers_and_trees_pixel1x_51: 107358061130087983
+      sheet_04_plants_flowers_and_trees_pixel1x_52: 8819795666035824871
+      sheet_04_plants_flowers_and_trees_pixel1x_53: 5516225350807690700
+      sheet_04_plants_flowers_and_trees_pixel1x_54: 7370041430625726136
+      sheet_04_plants_flowers_and_trees_pixel1x_55: -4471123470296817685
+      sheet_04_plants_flowers_and_trees_pixel1x_56: 7942199997949278911
+      sheet_04_plants_flowers_and_trees_pixel1x_57: 1362060431622699471
+      sheet_04_plants_flowers_and_trees_pixel1x_58: 2662156316203901933
+      sheet_04_plants_flowers_and_trees_pixel1x_59: 2834919441828604038
+      sheet_04_plants_flowers_and_trees_pixel1x_6: 8029099127754628377
+      sheet_04_plants_flowers_and_trees_pixel1x_60: -7955903143406486189
+      sheet_04_plants_flowers_and_trees_pixel1x_61: 6879843297894022262
+      sheet_04_plants_flowers_and_trees_pixel1x_62: -1311320918997220958
+      sheet_04_plants_flowers_and_trees_pixel1x_63: 284177401054872764
+      sheet_04_plants_flowers_and_trees_pixel1x_64: 3710373513367091833
+      sheet_04_plants_flowers_and_trees_pixel1x_65: -9016529407812854186
+      sheet_04_plants_flowers_and_trees_pixel1x_7: -995226777736734786
+      sheet_04_plants_flowers_and_trees_pixel1x_8: -3246318779801054256
+      sheet_04_plants_flowers_and_trees_pixel1x_9: -8862474088397522518
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

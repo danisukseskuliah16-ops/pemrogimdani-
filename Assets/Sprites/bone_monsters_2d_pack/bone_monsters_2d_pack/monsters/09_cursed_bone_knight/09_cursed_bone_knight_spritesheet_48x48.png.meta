@@ -1,0 +1,2784 @@
+fileFormatVersion: 2
+guid: dd85e5efc6c73034cbbc24d8135c575c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5001322235262412582
+    second: 09_cursed_bone_knight_spritesheet_48x48_0
+  - first:
+      213: 978419553731573057
+    second: 09_cursed_bone_knight_spritesheet_48x48_1
+  - first:
+      213: -3877419350836688156
+    second: 09_cursed_bone_knight_spritesheet_48x48_2
+  - first:
+      213: 5393808682952666576
+    second: 09_cursed_bone_knight_spritesheet_48x48_3
+  - first:
+      213: -5893049945218620167
+    second: 09_cursed_bone_knight_spritesheet_48x48_4
+  - first:
+      213: 981979773920153452
+    second: 09_cursed_bone_knight_spritesheet_48x48_5
+  - first:
+      213: 8341800306298003840
+    second: 09_cursed_bone_knight_spritesheet_48x48_6
+  - first:
+      213: -3127984467834061045
+    second: 09_cursed_bone_knight_spritesheet_48x48_7
+  - first:
+      213: 7939178333575719684
+    second: 09_cursed_bone_knight_spritesheet_48x48_8
+  - first:
+      213: 6317206368095660875
+    second: 09_cursed_bone_knight_spritesheet_48x48_9
+  - first:
+      213: 6038692852965154146
+    second: 09_cursed_bone_knight_spritesheet_48x48_10
+  - first:
+      213: -6660959924460899251
+    second: 09_cursed_bone_knight_spritesheet_48x48_11
+  - first:
+      213: -3100581061166853658
+    second: 09_cursed_bone_knight_spritesheet_48x48_12
+  - first:
+      213: 7544930334652937431
+    second: 09_cursed_bone_knight_spritesheet_48x48_13
+  - first:
+      213: -4688591252562087770
+    second: 09_cursed_bone_knight_spritesheet_48x48_14
+  - first:
+      213: -8671019274395671637
+    second: 09_cursed_bone_knight_spritesheet_48x48_15
+  - first:
+      213: -24999119147831579
+    second: 09_cursed_bone_knight_spritesheet_48x48_16
+  - first:
+      213: -3784970280091763824
+    second: 09_cursed_bone_knight_spritesheet_48x48_17
+  - first:
+      213: 774009569680360096
+    second: 09_cursed_bone_knight_spritesheet_48x48_18
+  - first:
+      213: -4445482398414562211
+    second: 09_cursed_bone_knight_spritesheet_48x48_19
+  - first:
+      213: 5084913694316980200
+    second: 09_cursed_bone_knight_spritesheet_48x48_20
+  - first:
+      213: 3063775002504199269
+    second: 09_cursed_bone_knight_spritesheet_48x48_21
+  - first:
+      213: -1251496895632764202
+    second: 09_cursed_bone_knight_spritesheet_48x48_22
+  - first:
+      213: 7370477239640881790
+    second: 09_cursed_bone_knight_spritesheet_48x48_23
+  - first:
+      213: -4430510017214405574
+    second: 09_cursed_bone_knight_spritesheet_48x48_24
+  - first:
+      213: -2389376676474145004
+    second: 09_cursed_bone_knight_spritesheet_48x48_25
+  - first:
+      213: 2380137018523700186
+    second: 09_cursed_bone_knight_spritesheet_48x48_26
+  - first:
+      213: -68889578720756709
+    second: 09_cursed_bone_knight_spritesheet_48x48_27
+  - first:
+      213: -6200515657161739998
+    second: 09_cursed_bone_knight_spritesheet_48x48_28
+  - first:
+      213: 3052770725328036292
+    second: 09_cursed_bone_knight_spritesheet_48x48_29
+  - first:
+      213: -6817067546854870701
+    second: 09_cursed_bone_knight_spritesheet_48x48_30
+  - first:
+      213: -2075902255777144688
+    second: 09_cursed_bone_knight_spritesheet_48x48_31
+  - first:
+      213: 8614664686798321620
+    second: 09_cursed_bone_knight_spritesheet_48x48_32
+  - first:
+      213: 8418934376557847729
+    second: 09_cursed_bone_knight_spritesheet_48x48_33
+  - first:
+      213: 7681607223108954652
+    second: 09_cursed_bone_knight_spritesheet_48x48_34
+  - first:
+      213: 1695066111758977821
+    second: 09_cursed_bone_knight_spritesheet_48x48_35
+  - first:
+      213: 545491863185784260
+    second: 09_cursed_bone_knight_spritesheet_48x48_36
+  - first:
+      213: -2951860773548196774
+    second: 09_cursed_bone_knight_spritesheet_48x48_37
+  - first:
+      213: 263472303355784669
+    second: 09_cursed_bone_knight_spritesheet_48x48_38
+  - first:
+      213: -1072687552009280514
+    second: 09_cursed_bone_knight_spritesheet_48x48_39
+  - first:
+      213: -7484423131411498630
+    second: 09_cursed_bone_knight_spritesheet_48x48_40
+  - first:
+      213: -4844892368583026158
+    second: 09_cursed_bone_knight_spritesheet_48x48_41
+  - first:
+      213: -1192005573355373925
+    second: 09_cursed_bone_knight_spritesheet_48x48_42
+  - first:
+      213: 2593376557444106809
+    second: 09_cursed_bone_knight_spritesheet_48x48_43
+  - first:
+      213: -1285858912418433468
+    second: 09_cursed_bone_knight_spritesheet_48x48_44
+  - first:
+      213: 8297217777711645376
+    second: 09_cursed_bone_knight_spritesheet_48x48_45
+  - first:
+      213: -5092954415524525931
+    second: 09_cursed_bone_knight_spritesheet_48x48_46
+  - first:
+      213: -503690218821375818
+    second: 09_cursed_bone_knight_spritesheet_48x48_47
+  - first:
+      213: -4036442854182190709
+    second: 09_cursed_bone_knight_spritesheet_48x48_48
+  - first:
+      213: 8527347419924264336
+    second: 09_cursed_bone_knight_spritesheet_48x48_49
+  - first:
+      213: -8993088625341463588
+    second: 09_cursed_bone_knight_spritesheet_48x48_50
+  - first:
+      213: -1030316702698002804
+    second: 09_cursed_bone_knight_spritesheet_48x48_51
+  - first:
+      213: -5735679071532711480
+    second: 09_cursed_bone_knight_spritesheet_48x48_52
+  - first:
+      213: -7470492783451777730
+    second: 09_cursed_bone_knight_spritesheet_48x48_53
+  - first:
+      213: -7939955499325893461
+    second: 09_cursed_bone_knight_spritesheet_48x48_54
+  - first:
+      213: -6336055773122975924
+    second: 09_cursed_bone_knight_spritesheet_48x48_55
+  - first:
+      213: 7522620042463013178
+    second: 09_cursed_bone_knight_spritesheet_48x48_56
+  - first:
+      213: 8827286016733053660
+    second: 09_cursed_bone_knight_spritesheet_48x48_57
+  - first:
+      213: -2323493975215108037
+    second: 09_cursed_bone_knight_spritesheet_48x48_58
+  - first:
+      213: -7005215058886944814
+    second: 09_cursed_bone_knight_spritesheet_48x48_59
+  - first:
+      213: -1888395509668776528
+    second: 09_cursed_bone_knight_spritesheet_48x48_60
+  - first:
+      213: 1054025008336775641
+    second: 09_cursed_bone_knight_spritesheet_48x48_61
+  - first:
+      213: -3871101344385690383
+    second: 09_cursed_bone_knight_spritesheet_48x48_62
+  - first:
+      213: 853199203476166113
+    second: 09_cursed_bone_knight_spritesheet_48x48_63
+  - first:
+      213: 7959464569702472347
+    second: 09_cursed_bone_knight_spritesheet_48x48_64
+  - first:
+      213: 242430974386194593
+    second: 09_cursed_bone_knight_spritesheet_48x48_65
+  - first:
+      213: 2347703251187593574
+    second: 09_cursed_bone_knight_spritesheet_48x48_66
+  - first:
+      213: -7167174779226045603
+    second: 09_cursed_bone_knight_spritesheet_48x48_67
+  - first:
+      213: 917278960277208450
+    second: 09_cursed_bone_knight_spritesheet_48x48_68
+  - first:
+      213: -3029925209113432211
+    second: 09_cursed_bone_knight_spritesheet_48x48_69
+  - first:
+      213: -5181394824941520426
+    second: 09_cursed_bone_knight_spritesheet_48x48_70
+  - first:
+      213: 1330560332374510435
+    second: 09_cursed_bone_knight_spritesheet_48x48_71
+  - first:
+      213: -9079050918408104568
+    second: 09_cursed_bone_knight_spritesheet_48x48_72
+  - first:
+      213: 6099583824218046881
+    second: 09_cursed_bone_knight_spritesheet_48x48_73
+  - first:
+      213: -4377060608524464547
+    second: 09_cursed_bone_knight_spritesheet_48x48_74
+  - first:
+      213: 3566915546332941275
+    second: 09_cursed_bone_knight_spritesheet_48x48_75
+  - first:
+      213: 2044309498686550923
+    second: 09_cursed_bone_knight_spritesheet_48x48_76
+  - first:
+      213: -2451404622627457737
+    second: 09_cursed_bone_knight_spritesheet_48x48_77
+  - first:
+      213: 7499941600164621072
+    second: 09_cursed_bone_knight_spritesheet_48x48_78
+  - first:
+      213: 2535663250878695345
+    second: 09_cursed_bone_knight_spritesheet_48x48_79
+  - first:
+      213: -6074964949916433146
+    second: 09_cursed_bone_knight_spritesheet_48x48_80
+  - first:
+      213: -3881365653160068503
+    second: 09_cursed_bone_knight_spritesheet_48x48_81
+  - first:
+      213: -9132305693289816537
+    second: 09_cursed_bone_knight_spritesheet_48x48_82
+  - first:
+      213: -7238675019080677834
+    second: 09_cursed_bone_knight_spritesheet_48x48_83
+  - first:
+      213: 6012952853524544714
+    second: 09_cursed_bone_knight_spritesheet_48x48_84
+  - first:
+      213: -1408786723820240603
+    second: 09_cursed_bone_knight_spritesheet_48x48_85
+  - first:
+      213: -7068298545242454742
+    second: 09_cursed_bone_knight_spritesheet_48x48_86
+  - first:
+      213: -2599416120023541825
+    second: 09_cursed_bone_knight_spritesheet_48x48_87
+  - first:
+      213: 7678222022608596639
+    second: 09_cursed_bone_knight_spritesheet_48x48_88
+  - first:
+      213: 1924744310146394564
+    second: 09_cursed_bone_knight_spritesheet_48x48_89
+  - first:
+      213: -21844117247831002
+    second: 09_cursed_bone_knight_spritesheet_48x48_90
+  - first:
+      213: -3806428090227929355
+    second: 09_cursed_bone_knight_spritesheet_48x48_91
+  - first:
+      213: 120773412285593293
+    second: 09_cursed_bone_knight_spritesheet_48x48_92
+  - first:
+      213: -6074464045331730563
+    second: 09_cursed_bone_knight_spritesheet_48x48_93
+  - first:
+      213: -5552888636745117965
+    second: 09_cursed_bone_knight_spritesheet_48x48_94
+  - first:
+      213: 8908734141188821000
+    second: 09_cursed_bone_knight_spritesheet_48x48_95
+  - first:
+      213: -8970366838062163581
+    second: 09_cursed_bone_knight_spritesheet_48x48_96
+  - first:
+      213: 2720539096917281791
+    second: 09_cursed_bone_knight_spritesheet_48x48_97
+  - first:
+      213: -3191804082981073384
+    second: 09_cursed_bone_knight_spritesheet_48x48_98
+  - first:
+      213: 2311050708936326566
+    second: 09_cursed_bone_knight_spritesheet_48x48_99
+  - first:
+      213: 5767291429253089575
+    second: 09_cursed_bone_knight_spritesheet_48x48_100
+  - first:
+      213: 2790432692648271810
+    second: 09_cursed_bone_knight_spritesheet_48x48_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 436
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8dbe7dcebb79ab0800000000000000
+      internalID: -5001322235262412582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_1
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 446
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1457775766b049d00800000000000000
+      internalID: 978419553731573057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_2
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 436
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea4724d4a3a03ac0800000000000000
+      internalID: -3877419350836688156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_3
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 445
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ddafc56b68aada40800000000000000
+      internalID: 5393808682952666576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_4
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 436
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4eb9b2c4ea73ea0800000000000000
+      internalID: -5893049945218620167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_5
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 445
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f0121d661b0ad00800000000000000
+      internalID: 981979773920153452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_6
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 436
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081232c8e2704c370800000000000000
+      internalID: 8341800306298003840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_7
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 446
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fbfc303ba2794d0800000000000000
+      internalID: -3127984467834061045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 398
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b224d71a0ad2e60800000000000000
+      internalID: 7939178333575719684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 388
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b6d27c8b93ba750800000000000000
+      internalID: 6317206368095660875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_10
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 397
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d9da8c72fbdc350800000000000000
+      internalID: 6038692852965154146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_11
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 388
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44356f6d348f83a0800000000000000
+      internalID: -6660959924460899251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_12
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 397
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e198d3d3f588f4d0800000000000000
+      internalID: -3100581061166853658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_13
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 388
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4be042a2af4b860800000000000000
+      internalID: 7544930334652937431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 398
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a07806d817ceeeb0800000000000000
+      internalID: -4688591252562087770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_15
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 388
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba3a41539e95aa780800000000000000
+      internalID: -8671019274395671637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 350
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eeee7ffe6f27aff0800000000000000
+      internalID: -24999119147831579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_17
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 352
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b38b97595197bc0800000000000000
+      internalID: -3784970280091763824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_18
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 351
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a20d8d4a95ddba00800000000000000
+      internalID: 774009569680360096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_19
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 350
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c9f33df497e42c0800000000000000
+      internalID: -4445482398414562211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_20
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 352
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7684f501e319640800000000000000
+      internalID: 5084913694316980200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_21
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 351
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cfbf7d127b48a20800000000000000
+      internalID: 3063775002504199269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_22
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 340
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d21e42443ac1aee0800000000000000
+      internalID: -1251496895632764202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 340
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a75edbff1394660800000000000000
+      internalID: 7370477239640881790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_24
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 340
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34202afc9aa382c0800000000000000
+      internalID: -4430510017214405574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 340
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 417b72c729a37ded0800000000000000
+      internalID: -2389376676474145004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_26
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 340
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adbccd10202f70120800000000000000
+      internalID: 2380137018523700186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_27
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 340
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c7f9b0b414b0ff0800000000000000
+      internalID: -68889578720756709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_28
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 302
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22170ae8cd753f9a0800000000000000
+      internalID: -6200515657161739998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_29
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 304
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1a3e7ecce9d5a20800000000000000
+      internalID: 3052770725328036292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_30
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 303
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3513fdb3f29e461a0800000000000000
+      internalID: -6817067546854870701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_31
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 302
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 090a8ff95e9e033e0800000000000000
+      internalID: -2075902255777144688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 304
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d737b3e3ef6d8770800000000000000
+      internalID: 8614664686798321620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_33
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 303
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b42e06c53016d470800000000000000
+      internalID: 8418934376557847729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_34
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 292
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1aeb7d021d8a9a60800000000000000
+      internalID: 7681607223108954652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_35
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 292
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b4236d5a5168710800000000000000
+      internalID: 1695066111758977821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_36
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 292
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdfd0d95f9f19700800000000000000
+      internalID: 545491863185784260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_37
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 292
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5cff3e1442e807d0800000000000000
+      internalID: -2951860773548196774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_38
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 292
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dddeca9f9aa08a300800000000000000
+      internalID: 263472303355784669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_39
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 292
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3e083da5c0d11f0800000000000000
+      internalID: -1072687552009280514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_40
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 244
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79308fe0dcf12890800000000000000
+      internalID: -7484423131411498630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_41
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 254
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a9b936f0c73ccb0800000000000000
+      internalID: -4844892368583026158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_42
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 244
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9afddd1f35257fe0800000000000000
+      internalID: -1192005573355373925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_43
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 255
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a084b1d368df320800000000000000
+      internalID: 2593376557444106809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_44
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 244
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4467706c126b72ee0800000000000000
+      internalID: -1285858912418433468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_45
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 252
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c20f88bb93a52370800000000000000
+      internalID: 8297217777711645376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_46
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 244
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598476551f03259b0800000000000000
+      internalID: -5092954415524525931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_47
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 252
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b820562a688209f0800000000000000
+      internalID: -503690218821375818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_48
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 244
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b818e403c9cabf7c0800000000000000
+      internalID: -4036442854182190709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_49
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 252
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095fde07c49375670800000000000000
+      internalID: 8527347419924264336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_50
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 244
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd38aecea81223380800000000000000
+      internalID: -8993088625341463588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_51
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 254
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c86a881fa6493b1f0800000000000000
+      internalID: -1030316702698002804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_52
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 206
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c186abf546c660b0800000000000000
+      internalID: -5735679071532711480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_53
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 196
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35dc31d46a735890800000000000000
+      internalID: -7470492783451777730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_54
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 207
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba455428a8c9fc190800000000000000
+      internalID: -7939955499325893461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_55
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 196
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4721fd18dec118a0800000000000000
+      internalID: -6336055773122975924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_56
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 204
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a39ed337217b56860800000000000000
+      internalID: 7522620042463013178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_57
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 196
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd2852efcd1d08a70800000000000000
+      internalID: 8827286016733053660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_58
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 204
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b301b893a8a41cfd0800000000000000
+      internalID: -2323493975215108037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_59
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 196
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d793d7e40a78ce90800000000000000
+      internalID: -7005215058886944814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_60
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 204
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5ffb20a421bc5e0800000000000000
+      internalID: -1888395509668776528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_61
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 196
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9aa4e1926a0ae00800000000000000
+      internalID: 1054025008336775641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_62
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 206
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f49a5656d5174ac0800000000000000
+      internalID: -3871101344385690383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_63
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 196
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5d7d5b72c27db00800000000000000
+      internalID: 853199203476166113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_64
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 158
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a5c67ead2b57e60800000000000000
+      internalID: 7959464569702472347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_65
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 148
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a847decfa94d5300800000000000000
+      internalID: 242430974386194593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_66
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 159
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 661f0151ba7b49020800000000000000
+      internalID: 2347703251187593574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_67
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 148
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53c719f284198c90800000000000000
+      internalID: -7167174779226045603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_68
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 157
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d334bba54dabc00800000000000000
+      internalID: 917278960277208450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_69
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 148
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6feac6531b83f5d0800000000000000
+      internalID: -3029925209113432211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_70
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 159
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d93052ebdcf718b0800000000000000
+      internalID: -5181394824941520426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_71
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 148
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36b886b9299177210800000000000000
+      internalID: 1330560332374510435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_72
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 159
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885d996ea4bb00280800000000000000
+      internalID: -9079050918408104568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_73
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 148
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a14c30db2316a450800000000000000
+      internalID: 6099583824218046881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_74
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 157
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e4b84319e8143c0800000000000000
+      internalID: -4377060608524464547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_75
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 148
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb4ef28aca308130800000000000000
+      internalID: 3566915546332941275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_76
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 110
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b833b2868a8de5c10800000000000000
+      internalID: 2044309498686550923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_77
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 100
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7353a8bdb7cdafdd0800000000000000
+      internalID: -2451404622627457737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_78
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 111
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bacf12625251860800000000000000
+      internalID: 7499941600164621072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_79
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 100
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b703aaca4c703320800000000000000
+      internalID: 2535663250878695345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_80
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 111
+        width: 35
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6054849809361bba0800000000000000
+      internalID: -6074964949916433146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_81
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 100
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96afdf7b08e922ac0800000000000000
+      internalID: -3881365653160068503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_82
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 100
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ede236b58834180800000000000000
+      internalID: -9132305693289816537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_83
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 111
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636c33b1c6f0b8b90800000000000000
+      internalID: -7238675019080677834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_84
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 100
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc708523cc427350800000000000000
+      internalID: 6012952853524544714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_85
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 110
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521886250fbf27ce0800000000000000
+      internalID: -1408786723820240603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_86
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 109
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25c96c2ceb58ed90800000000000000
+      internalID: -7068298545242454742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_87
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 100
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb79296afc40debd0800000000000000
+      internalID: -2599416120023541825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_88
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 52
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9eaa24af368e8a60800000000000000
+      internalID: 7678222022608596639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_89
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 61
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c9eab990c016ba10800000000000000
+      internalID: 1924744310146394564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_90
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 52
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624d20f14e462bff0800000000000000
+      internalID: -21844117247831002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_91
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 52
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe45eab1d9dc2bc0800000000000000
+      internalID: -3806428090227929355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_92
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6389157c21da100800000000000000
+      internalID: 120773412285593293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_93
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 52
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fae19722b23bba0800000000000000
+      internalID: -6074464045331730563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_94
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 52
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe0181943d20f2b0800000000000000
+      internalID: -5552888636745117965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_95
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 4
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80054fb308e22ab70800000000000000
+      internalID: 8908734141188821000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_96
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 13
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3895c5843ead28380800000000000000
+      internalID: -8970366838062163581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_97
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 4
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb015505eb41c520800000000000000
+      internalID: 2720539096917281791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_98
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 4
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e8541f81f64b3d0800000000000000
+      internalID: -3191804082981073384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_99
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad70141060821020800000000000000
+      internalID: 2311050708936326566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_100
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 4
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72909cc9ff8890050800000000000000
+      internalID: 5767291429253089575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: 09_cursed_bone_knight_spritesheet_48x48_101
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 4
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfdfe6efbb99b620800000000000000
+      internalID: 2790432692648271810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      09_cursed_bone_knight_spritesheet_48x48_0: -5001322235262412582
+      09_cursed_bone_knight_spritesheet_48x48_1: 978419553731573057
+      09_cursed_bone_knight_spritesheet_48x48_10: 6038692852965154146
+      09_cursed_bone_knight_spritesheet_48x48_100: 5767291429253089575
+      09_cursed_bone_knight_spritesheet_48x48_101: 2790432692648271810
+      09_cursed_bone_knight_spritesheet_48x48_11: -6660959924460899251
+      09_cursed_bone_knight_spritesheet_48x48_12: -3100581061166853658
+      09_cursed_bone_knight_spritesheet_48x48_13: 7544930334652937431
+      09_cursed_bone_knight_spritesheet_48x48_14: -4688591252562087770
+      09_cursed_bone_knight_spritesheet_48x48_15: -8671019274395671637
+      09_cursed_bone_knight_spritesheet_48x48_16: -24999119147831579
+      09_cursed_bone_knight_spritesheet_48x48_17: -3784970280091763824
+      09_cursed_bone_knight_spritesheet_48x48_18: 774009569680360096
+      09_cursed_bone_knight_spritesheet_48x48_19: -4445482398414562211
+      09_cursed_bone_knight_spritesheet_48x48_2: -3877419350836688156
+      09_cursed_bone_knight_spritesheet_48x48_20: 5084913694316980200
+      09_cursed_bone_knight_spritesheet_48x48_21: 3063775002504199269
+      09_cursed_bone_knight_spritesheet_48x48_22: -1251496895632764202
+      09_cursed_bone_knight_spritesheet_48x48_23: 7370477239640881790
+      09_cursed_bone_knight_spritesheet_48x48_24: -4430510017214405574
+      09_cursed_bone_knight_spritesheet_48x48_25: -2389376676474145004
+      09_cursed_bone_knight_spritesheet_48x48_26: 2380137018523700186
+      09_cursed_bone_knight_spritesheet_48x48_27: -68889578720756709
+      09_cursed_bone_knight_spritesheet_48x48_28: -6200515657161739998
+      09_cursed_bone_knight_spritesheet_48x48_29: 3052770725328036292
+      09_cursed_bone_knight_spritesheet_48x48_3: 5393808682952666576
+      09_cursed_bone_knight_spritesheet_48x48_30: -6817067546854870701
+      09_cursed_bone_knight_spritesheet_48x48_31: -2075902255777144688
+      09_cursed_bone_knight_spritesheet_48x48_32: 8614664686798321620
+      09_cursed_bone_knight_spritesheet_48x48_33: 8418934376557847729
+      09_cursed_bone_knight_spritesheet_48x48_34: 7681607223108954652
+      09_cursed_bone_knight_spritesheet_48x48_35: 1695066111758977821
+      09_cursed_bone_knight_spritesheet_48x48_36: 545491863185784260
+      09_cursed_bone_knight_spritesheet_48x48_37: -2951860773548196774
+      09_cursed_bone_knight_spritesheet_48x48_38: 263472303355784669
+      09_cursed_bone_knight_spritesheet_48x48_39: -1072687552009280514
+      09_cursed_bone_knight_spritesheet_48x48_4: -5893049945218620167
+      09_cursed_bone_knight_spritesheet_48x48_40: -7484423131411498630
+      09_cursed_bone_knight_spritesheet_48x48_41: -4844892368583026158
+      09_cursed_bone_knight_spritesheet_48x48_42: -1192005573355373925
+      09_cursed_bone_knight_spritesheet_48x48_43: 2593376557444106809
+      09_cursed_bone_knight_spritesheet_48x48_44: -1285858912418433468
+      09_cursed_bone_knight_spritesheet_48x48_45: 8297217777711645376
+      09_cursed_bone_knight_spritesheet_48x48_46: -5092954415524525931
+      09_cursed_bone_knight_spritesheet_48x48_47: -503690218821375818
+      09_cursed_bone_knight_spritesheet_48x48_48: -4036442854182190709
+      09_cursed_bone_knight_spritesheet_48x48_49: 8527347419924264336
+      09_cursed_bone_knight_spritesheet_48x48_5: 981979773920153452
+      09_cursed_bone_knight_spritesheet_48x48_50: -8993088625341463588
+      09_cursed_bone_knight_spritesheet_48x48_51: -1030316702698002804
+      09_cursed_bone_knight_spritesheet_48x48_52: -5735679071532711480
+      09_cursed_bone_knight_spritesheet_48x48_53: -7470492783451777730
+      09_cursed_bone_knight_spritesheet_48x48_54: -7939955499325893461
+      09_cursed_bone_knight_spritesheet_48x48_55: -6336055773122975924
+      09_cursed_bone_knight_spritesheet_48x48_56: 7522620042463013178
+      09_cursed_bone_knight_spritesheet_48x48_57: 8827286016733053660
+      09_cursed_bone_knight_spritesheet_48x48_58: -2323493975215108037
+      09_cursed_bone_knight_spritesheet_48x48_59: -7005215058886944814
+      09_cursed_bone_knight_spritesheet_48x48_6: 8341800306298003840
+      09_cursed_bone_knight_spritesheet_48x48_60: -1888395509668776528
+      09_cursed_bone_knight_spritesheet_48x48_61: 1054025008336775641
+      09_cursed_bone_knight_spritesheet_48x48_62: -3871101344385690383
+      09_cursed_bone_knight_spritesheet_48x48_63: 853199203476166113
+      09_cursed_bone_knight_spritesheet_48x48_64: 7959464569702472347
+      09_cursed_bone_knight_spritesheet_48x48_65: 242430974386194593
+      09_cursed_bone_knight_spritesheet_48x48_66: 2347703251187593574
+      09_cursed_bone_knight_spritesheet_48x48_67: -7167174779226045603
+      09_cursed_bone_knight_spritesheet_48x48_68: 917278960277208450
+      09_cursed_bone_knight_spritesheet_48x48_69: -3029925209113432211
+      09_cursed_bone_knight_spritesheet_48x48_7: -3127984467834061045
+      09_cursed_bone_knight_spritesheet_48x48_70: -5181394824941520426
+      09_cursed_bone_knight_spritesheet_48x48_71: 1330560332374510435
+      09_cursed_bone_knight_spritesheet_48x48_72: -9079050918408104568
+      09_cursed_bone_knight_spritesheet_48x48_73: 6099583824218046881
+      09_cursed_bone_knight_spritesheet_48x48_74: -4377060608524464547
+      09_cursed_bone_knight_spritesheet_48x48_75: 3566915546332941275
+      09_cursed_bone_knight_spritesheet_48x48_76: 2044309498686550923
+      09_cursed_bone_knight_spritesheet_48x48_77: -2451404622627457737
+      09_cursed_bone_knight_spritesheet_48x48_78: 7499941600164621072
+      09_cursed_bone_knight_spritesheet_48x48_79: 2535663250878695345
+      09_cursed_bone_knight_spritesheet_48x48_8: 7939178333575719684
+      09_cursed_bone_knight_spritesheet_48x48_80: -6074964949916433146
+      09_cursed_bone_knight_spritesheet_48x48_81: -3881365653160068503
+      09_cursed_bone_knight_spritesheet_48x48_82: -9132305693289816537
+      09_cursed_bone_knight_spritesheet_48x48_83: -7238675019080677834
+      09_cursed_bone_knight_spritesheet_48x48_84: 6012952853524544714
+      09_cursed_bone_knight_spritesheet_48x48_85: -1408786723820240603
+      09_cursed_bone_knight_spritesheet_48x48_86: -7068298545242454742
+      09_cursed_bone_knight_spritesheet_48x48_87: -2599416120023541825
+      09_cursed_bone_knight_spritesheet_48x48_88: 7678222022608596639
+      09_cursed_bone_knight_spritesheet_48x48_89: 1924744310146394564
+      09_cursed_bone_knight_spritesheet_48x48_9: 6317206368095660875
+      09_cursed_bone_knight_spritesheet_48x48_90: -21844117247831002
+      09_cursed_bone_knight_spritesheet_48x48_91: -3806428090227929355
+      09_cursed_bone_knight_spritesheet_48x48_92: 120773412285593293
+      09_cursed_bone_knight_spritesheet_48x48_93: -6074464045331730563
+      09_cursed_bone_knight_spritesheet_48x48_94: -5552888636745117965
+      09_cursed_bone_knight_spritesheet_48x48_95: 8908734141188821000
+      09_cursed_bone_knight_spritesheet_48x48_96: -8970366838062163581
+      09_cursed_bone_knight_spritesheet_48x48_97: 2720539096917281791
+      09_cursed_bone_knight_spritesheet_48x48_98: -3191804082981073384
+      09_cursed_bone_knight_spritesheet_48x48_99: 2311050708936326566
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

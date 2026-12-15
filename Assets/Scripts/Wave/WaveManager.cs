@@ -2,31 +2,40 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using DaniGame.Core;
 using DaniGame.Enemies;
+using DaniGame.Items;
 using DaniGame.Player;
 using DaniGame.UI;
 
 namespace DaniGame.Wave
 {
     /// <summary>
-    /// Manages the Stage Exploration and Adventure Progression system.
-    /// The world is divided into contiguous stages across the map:
-    /// - Stage 1 (x: 0 - 100): Hutan Pemula (Skeleton Warriors)
-    /// - Stage 2 (x: 100 - 240): Lembah Kobold (Kobold Warriors, Shop 1)
-    /// - Stage 3 (x: 240 - 330): Reruntuhan Kuno (Yellow Skeleton Elites, Shop 2)
-    /// - Stage 4 (x: 330 - 380): Sarang Naga (Dragon Boss Arena)
-    /// - Stage 5 (x: 380+): Dunia Selanjutnya (Stage Baru / Ekspansi yang sedang dibangun)
+    /// Manages the 3-Stage Adventure Progression system:
+    /// - Stage 1 (x < 377.5): Hutan Emerald (collect 3 Crystals across 3 sectors -> Stage 2 Gate).
+    /// - Stage 2 (377.5 <= x < 651.5): Hutan Mistik Malam (defeat Thunder Drake -> Stage 3 Gate).
+    /// - Stage 3 (x >= 651.5): Ngarai Obsidian (defeat Raja Obsidian -> Victory Screen!).
     /// </summary>
     public class WaveManager : MonoBehaviour
     {
         public static WaveManager Instance { get; private set; }
 
+        public const float STAGE_2_BOUNDARY_X = 377.5f;
+        public const float STAGE_3_BOUNDARY_X = 651.5f;
+
         [Header("Current Exploration Status")]
         [SerializeField] private int currentStage = 1;
         [SerializeField] private bool isBossDefeated = false;
         [SerializeField] private bool hasAwakenedBoss = false;
+        [SerializeField] private bool isStage2BossDefeated = false;
+        [SerializeField] private bool hasAwakenedStage2Boss = false;
+        [SerializeField] private bool isStage3BossDefeated = false;
+        [SerializeField] private bool hasAwakenedStage3Boss = false;
 
-        // Enemy Templates in Scene
+        [Header("Stage 2 Crystal Pickup Frames")]
+        [SerializeField] private Sprite[] crystalAnimFrames;
+
+        // Stage 1 Enemy Templates in Scene
         private EnemyBase templateWhiteSkel;
         private EnemyBase templateKobold;
         private EnemyBase templateYellowSkel;
@@ -34,27 +43,39 @@ namespace DaniGame.Wave
         private EnemyBase templateBat;
         private EnemyBase templateSlime;
 
+        // Stage 2 & Stage 3 Bosses
+        private ThunderDrakeBossAI stage2Boss;
+        private AbyssalOverlordBossAI stage3Boss;
+
         private Transform playerTransform;
         private int lastAnnouncedStage = 0;
+        private string lastAnnouncedSubArea = "";
 
-        // Enemies by stage
         private List<EnemyBase> stage1Enemies = new List<EnemyBase>();
+        private List<EnemyBase>[] stage1Sectors = { new List<EnemyBase>(), new List<EnemyBase>(), new List<EnemyBase>() };
+        private bool[] sectorCrystalDropped = new bool[3];
         private List<EnemyBase> stage2Enemies = new List<EnemyBase>();
         private List<EnemyBase> stage3Enemies = new List<EnemyBase>();
-        private List<EnemyBase> stage4Enemies = new List<EnemyBase>();
         private HashSet<EnemyBase> allAliveEnemies = new HashSet<EnemyBase>();
 
-        // Public properties (preserving legacy WaveManager API for UI compatibility)
         public int CurrentWave => currentStage;
         public int CurrentStage => currentStage;
         public string CurrentStageName => GetStageName(currentStage);
         public bool IsBossDefeated => isBossDefeated;
+        public bool IsStage2BossDefeated => isStage2BossDefeated;
+        public bool IsStage3BossDefeated => isStage3BossDefeated;
         public int AliveCount => GetAliveCountForStage(currentStage);
         public int TotalAliveCount => allAliveEnemies.Count;
         public bool IsIntermission => false;
 
         public event Action<int, int> OnWaveUpdated; // stage, aliveInStage
         public event Action<int, string> OnStageChanged; // stage, stageName
+
+        public void SetCrystalFrames(Sprite[] frames)
+        {
+            crystalAnimFrames = frames;
+            CrystalPickup.SetSharedFrames(frames);
+        }
 
         private void Awake()
         {
@@ -64,6 +85,11 @@ namespace DaniGame.Wave
                 return;
             }
             Instance = this;
+            CrystalPickup.ResetStaticState();
+            if (crystalAnimFrames != null && crystalAnimFrames.Length > 0)
+            {
+                CrystalPickup.SetSharedFrames(crystalAnimFrames);
+            }
         }
 
         private void Start()
@@ -75,10 +101,12 @@ namespace DaniGame.Wave
         {
             yield return new WaitForSeconds(0.3f);
 
-            // Locate base templates in the scene
+            // Locate Stage 1 base templates in the scene (ignoring Stage 2 Mystic/Thunder monsters)
             var all = FindObjectsByType<EnemyBase>(FindObjectsSortMode.None);
             foreach (var e in all)
             {
+                if (e is MysticMonsterAI || e is ThunderDrakeBossAI || e is AbyssalOverlordBossAI) continue;
+
                 if (e.name.Equals("enemy", StringComparison.OrdinalIgnoreCase)) templateWhiteSkel = e;
                 else if (e.name.Equals("enemy2", StringComparison.OrdinalIgnoreCase)) templateKobold = e;
                 else if (e.name.Equals("enemy3", StringComparison.OrdinalIgnoreCase)) templateYellowSkel = e;
@@ -87,14 +115,14 @@ namespace DaniGame.Wave
                 else if (e is FlameSlimeAI || e.name.Contains("slime", StringComparison.OrdinalIgnoreCase) || e.name.Equals("enemy 1.1", StringComparison.OrdinalIgnoreCase)) templateSlime = e;
             }
 
-            if (templateWhiteSkel == null) templateWhiteSkel = Array.Find(all, e => e.Tier == 1 && !(e is FlameSlimeAI));
-            if (templateKobold == null) templateKobold = Array.Find(all, e => e.Tier == 2 && !(e is ShadowBatAI));
-            if (templateYellowSkel == null) templateYellowSkel = Array.Find(all, e => e.Tier == 3);
-            if (templateBoss == null) templateBoss = Array.Find(all, e => e.Tier == 4);
+            if (templateWhiteSkel == null) templateWhiteSkel = Array.Find(all, e => !(e is MysticMonsterAI) && !(e is ThunderDrakeBossAI) && !(e is AbyssalOverlordBossAI) && e.Tier == 1 && !(e is FlameSlimeAI));
+            if (templateKobold == null) templateKobold = Array.Find(all, e => !(e is MysticMonsterAI) && !(e is ThunderDrakeBossAI) && !(e is AbyssalOverlordBossAI) && e.Tier == 2 && !(e is ShadowBatAI));
+            if (templateYellowSkel == null) templateYellowSkel = Array.Find(all, e => !(e is MysticMonsterAI) && !(e is ThunderDrakeBossAI) && !(e is AbyssalOverlordBossAI) && e.Tier == 3);
+            if (templateBoss == null) templateBoss = Array.Find(all, e => e is DragonBossAI);
             if (templateBat == null) templateBat = Array.Find(all, e => e is ShadowBatAI);
             if (templateSlime == null) templateSlime = Array.Find(all, e => e is FlameSlimeAI);
 
-            PopulateAdventureWorld();
+            PopulateAdventureWorld(all);
 
             if (PlayerStats.Instance != null)
             {
@@ -104,18 +132,24 @@ namespace DaniGame.Wave
             UpdateStageByPlayerPos();
         }
 
-        private void PopulateAdventureWorld()
+        private void PopulateAdventureWorld(EnemyBase[] existingEnemies)
         {
             allAliveEnemies.Clear();
             stage1Enemies.Clear();
             stage2Enemies.Clear();
             stage3Enemies.Clear();
-            stage4Enemies.Clear();
+            for (int s = 0; s < stage1Sectors.Length; s++)
+            {
+                stage1Sectors[s].Clear();
+                sectorCrystalDropped[s] = false;
+            }
 
-            // Stage 1: Hutan Pemula (x: 20 to 90)
+            // =====================================================
+            // STAGE 1: TEMA 1 - HUTAN EMERALD (x < 377.5)
+            // Keep all existing Stage 1 placements intact!
+            // =====================================================
             SpawnEnemyToStage(templateWhiteSkel, new Vector3(28f, -2.35f, 0), stage1Enemies);
 
-            // Flame Slime in Stage 1
             if (templateSlime != null)
             {
                 Vector3 slimePos = templateSlime.GetInitialPosition();
@@ -131,27 +165,26 @@ namespace DaniGame.Wave
             SpawnEnemyToStage(templateWhiteSkel, new Vector3(68f, -2.35f, 0), stage1Enemies);
             SpawnEnemyToStage(templateWhiteSkel, new Vector3(88f, -2.35f, 0), stage1Enemies);
 
-            // Stage 2: Lembah Kobold (x: 120 to 230)
-            SpawnEnemyToStage(templateKobold, new Vector3(135f, -1.85f, 0), stage2Enemies);
-            SpawnEnemyToStage(templateKobold, new Vector3(165f, -1.85f, 0), stage2Enemies);
-            SpawnEnemyToStage(templateKobold, new Vector3(195f, -1.85f, 0), stage2Enemies);
-            SpawnEnemyToStage(templateKobold, new Vector3(225f, -1.85f, 0), stage2Enemies);
+            // Lembah Kobold zone (still inside Stage 1)
+            SpawnEnemyToStage(templateKobold, new Vector3(135f, -1.85f, 0), stage1Enemies);
+            SpawnEnemyToStage(templateKobold, new Vector3(165f, -1.85f, 0), stage1Enemies);
+            SpawnEnemyToStage(templateKobold, new Vector3(195f, -1.85f, 0), stage1Enemies);
+            SpawnEnemyToStage(templateKobold, new Vector3(225f, -1.85f, 0), stage1Enemies);
 
-            // Stage 2 Aerial: Shadow Bat
             if (templateBat != null)
             {
                 Vector3 batPos = templateBat.GetInitialPosition();
                 if (batPos.sqrMagnitude < 0.1f) batPos = new Vector3(175.91f, 0.5f, 0f);
                 else if (batPos.y < -1f) batPos.y = 0.5f;
-                SpawnEnemyToStage(templateBat, batPos, stage2Enemies);
+                SpawnEnemyToStage(templateBat, batPos, stage1Enemies);
             }
 
-            // Stage 3: Reruntuhan Kuno (x: 250 to 320)
-            SpawnEnemyToStage(templateYellowSkel, new Vector3(265f, -2.35f, 0), stage3Enemies);
-            SpawnEnemyToStage(templateYellowSkel, new Vector3(290f, -2.35f, 0), stage3Enemies);
-            SpawnEnemyToStage(templateYellowSkel, new Vector3(318f, -2.35f, 0), stage3Enemies);
+            // Reruntuhan Kuno zone (still inside Stage 1)
+            SpawnEnemyToStage(templateYellowSkel, new Vector3(265f, -2.35f, 0), stage1Enemies);
+            SpawnEnemyToStage(templateYellowSkel, new Vector3(290f, -2.35f, 0), stage1Enemies);
+            SpawnEnemyToStage(templateYellowSkel, new Vector3(318f, -2.35f, 0), stage1Enemies);
 
-            // Stage 4: Sarang Naga (Boss Arena at x: 364.17f)
+            // Sarang Naga zone (Stage 1 Boss Arena)
             if (templateBoss != null)
             {
                 templateBoss.transform.position = new Vector3(364.17f, -3.80f, 0);
@@ -160,7 +193,7 @@ namespace DaniGame.Wave
                 templateBoss.ResetForNextWave(new Vector3(364.17f, -3.80f, 0), 1);
                 templateBoss.OnEnemyDied -= HandleEnemyDied;
                 templateBoss.OnEnemyDied += HandleEnemyDied;
-                stage4Enemies.Add(templateBoss);
+                stage1Enemies.Add(templateBoss);
                 allAliveEnemies.Add(templateBoss);
 
                 if (GameUIManager.Instance != null && templateBoss is DragonBossAI bossAI)
@@ -168,10 +201,74 @@ namespace DaniGame.Wave
                     GameUIManager.Instance.RegisterBoss(bossAI);
                 }
             }
-            // Add one elite guardian near dragon entrance
-            SpawnEnemyToStage(templateYellowSkel, new Vector3(342f, -2.35f, 0), stage4Enemies);
+            SpawnEnemyToStage(templateYellowSkel, new Vector3(342f, -2.35f, 0), stage1Enemies);
+
+            // =====================================================
+            // REGISTER EXTRA MONSTERS (Stage 1, Stage 2 & Stage 3)
+            // =====================================================
+            foreach (var e in existingEnemies)
+            {
+                if (e is MysticMonsterAI || e is ThunderDrakeBossAI || e is AbyssalOverlordBossAI)
+                {
+                    e.gameObject.SetActive(true);
+                    e.OnEnemyDied -= HandleEnemyDied;
+                    e.OnEnemyDied += HandleEnemyDied;
+
+                    float ex = e.transform.position.x;
+                    if (ex < STAGE_2_BOUNDARY_X)
+                    {
+                        stage1Enemies.Add(e);
+                        RegisterToStage1Sector(e, ex);
+                    }
+                    else if (ex < STAGE_3_BOUNDARY_X)
+                    {
+                        stage2Enemies.Add(e);
+                    }
+                    else
+                    {
+                        stage3Enemies.Add(e);
+                        if (!(e is AbyssalOverlordBossAI))
+                        {
+                            e.ApplyWaveScaling(2);
+                        }
+                    }
+                    allAliveEnemies.Add(e);
+
+                    if (e is ThunderDrakeBossAI drake)
+                    {
+                        stage2Boss = drake;
+                    }
+                    else if (e is AbyssalOverlordBossAI overlord)
+                    {
+                        stage3Boss = overlord;
+                    }
+                }
+            }
+
+            // Assign all Stage 1 core monsters into their respective crystal sectors
+            foreach (var e in stage1Enemies)
+            {
+                RegisterToStage1Sector(e, e.transform.position.x);
+            }
 
             OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));
+        }
+
+        private void RegisterToStage1Sector(EnemyBase enemy, float posX)
+        {
+            if (enemy == null) return;
+            int sector = GetStage1SectorIndex(posX);
+            if (!stage1Sectors[sector].Contains(enemy))
+            {
+                stage1Sectors[sector].Add(enemy);
+            }
+        }
+
+        private static int GetStage1SectorIndex(float posX)
+        {
+            if (posX < 105f) return 0;      // Sektor 1: Hutan Pemula (Kristal 1)
+            if (posX < 245f) return 1;      // Sektor 2: Lembah Kobold (Kristal 2)
+            return 2;                       // Sektor 3: Reruntuhan Kuno & Sarang Naga (Kristal 3)
         }
 
         private void SpawnEnemyToStage(EnemyBase template, Vector3 pos, List<EnemyBase> stageList)
@@ -179,7 +276,7 @@ namespace DaniGame.Wave
             if (template == null) return;
 
             EnemyBase enemyInstance;
-            if (!template.gameObject.activeSelf && !allAliveEnemies.Contains(template))
+            if (!allAliveEnemies.Contains(template))
             {
                 enemyInstance = template;
             }
@@ -192,7 +289,8 @@ namespace DaniGame.Wave
 
             enemyInstance.transform.position = pos;
             enemyInstance.gameObject.SetActive(true);
-            enemyInstance.ResetForNextWave(pos, currentStage);
+            GroundSnapUtility.SnapColliderAndTransformToGround(enemyInstance.gameObject);
+            enemyInstance.ResetForNextWave(enemyInstance.transform.position, 1);
 
             enemyInstance.OnEnemyDied -= HandleEnemyDied;
             enemyInstance.OnEnemyDied += HandleEnemyDied;
@@ -217,21 +315,36 @@ namespace DaniGame.Wave
             if (playerTransform == null) return;
 
             float px = playerTransform.position.x;
-            int newStage;
+            int newStage = px < STAGE_2_BOUNDARY_X ? 1 : (px < STAGE_3_BOUNDARY_X ? 2 : 3);
+            string subArea = GetSubAreaName(px);
 
-            if (px < 100f) newStage = 1;
-            else if (px < 240f) newStage = 2;
-            else if (px < 330f) newStage = 3;
-            else if (px < 380f) newStage = 4;
-            else newStage = 5;
-
-            // Handle Dragon Boss awakening when approaching arena
-            if (px >= 325f && !hasAwakenedBoss && !isBossDefeated)
+            // Handle Stage 1 Dragon Boss awakening
+            if (px >= 325f && px < STAGE_2_BOUNDARY_X && !hasAwakenedBoss && !isBossDefeated)
             {
                 hasAwakenedBoss = true;
                 if (templateBoss != null && templateBoss is DragonBossAI dragon)
                 {
                     dragon.Awaken();
+                }
+            }
+
+            // Handle Stage 2 Thunder Drake Boss awakening
+            if (px >= 598f && px < STAGE_3_BOUNDARY_X && !hasAwakenedStage2Boss && !isStage2BossDefeated)
+            {
+                hasAwakenedStage2Boss = true;
+                if (stage2Boss != null)
+                {
+                    stage2Boss.Awaken();
+                }
+            }
+
+            // Handle Stage 3 Raja Obsidian Boss awakening
+            if (px >= 868f && !hasAwakenedStage3Boss && !isStage3BossDefeated)
+            {
+                hasAwakenedStage3Boss = true;
+                if (stage3Boss != null)
+                {
+                    stage3Boss.Awaken();
                 }
             }
 
@@ -242,64 +355,103 @@ namespace DaniGame.Wave
                 OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));
             }
 
-            if (newStage != lastAnnouncedStage)
+            if (newStage != lastAnnouncedStage || subArea != lastAnnouncedSubArea)
             {
+                bool stageChanged = newStage != lastAnnouncedStage;
                 lastAnnouncedStage = newStage;
-                AnnounceStageEntry(newStage);
+                lastAnnouncedSubArea = subArea;
+                AnnounceZoneOrStage(newStage, subArea, stageChanged);
             }
         }
 
-        private void AnnounceStageEntry(int stage)
+        private void AnnounceZoneOrStage(int stage, string subArea, bool stageChanged)
         {
             if (GameUIManager.Instance == null) return;
 
-            switch (stage)
+            if (stage == 1)
             {
-                case 1:
-                    GameUIManager.Instance.ShowAnnouncement("📍 STAGE 1: HUTAN PEMULA 📍", "Jelajahi ke arah kanan untuk memulai petualangan!");
-                    break;
-                case 2:
-                    GameUIManager.Instance.ShowAnnouncement("📍 STAGE 2: LEMBAH KOBOLD 📍", "Waspada prajurit Kobold! Toko perlengkapan tersedia di dekat sini.");
-                    break;
-                case 3:
-                    GameUIManager.Instance.ShowAnnouncement("📍 STAGE 3: RERUNTUHAN KUNO 📍", "Pasukan Tengkorak Emas menjaga jalur menuju Sarang Naga!");
-                    break;
-                case 4:
-                    if (!isBossDefeated)
-                    {
-                        GameUIManager.Instance.ShowAnnouncement("🔥 STAGE 4: SARANG NAGA 🔥", "Kalahkan Dragon Boss Naga untuk Membuka Gerbang!");
-                    }
-                    break;
-                case 5:
-                    GameUIManager.Instance.ShowAnnouncement("🌟 STAGE 5: DUNIA BARU (EKSPANSI) 🌟", "Selamat! Gerbang terbuka, nikmati eksplorasi stage selanjutnya!");
-                    break;
+                if (stageChanged && subArea == "Hutan Pemula")
+                {
+                    GameUIManager.Instance.ShowAnnouncement("📍 STAGE 1: HUTAN EMERALD 📍", "Kumpulkan 3 Kristal dari Stage 1 & selamatkan Lyra di hutan!");
+                }
+                else if (subArea == "Lembah Kobold")
+                {
+                    GameUIManager.Instance.ShowAnnouncement("⚔️ AREA: LEMBAH KOBOLD (STAGE 1) ⚔️", "Waspada prajurit Kobold! Kumpulkan 3 Kristal untuk membuka Stage 2.");
+                }
+                else if (subArea == "Reruntuhan Kuno")
+                {
+                    GameUIManager.Instance.ShowAnnouncement("💀 AREA: RERUNTUHAN KUNO (STAGE 1) 💀", "Tengkorak Emas menjaga jalan menuju Sarang Naga & Gerbang Stage 2!");
+                }
+                else if (subArea == "Sarang Naga" && !isBossDefeated)
+                {
+                    GameUIManager.Instance.ShowAnnouncement("🔥 AREA BOSS STAGE 1: SARANG NAGA 🔥", "Kalahkan Dragon Boss Naga & pastikan 3 Kristal terkumpul!");
+                }
+            }
+            else if (stage == 2)
+            {
+                if (stageChanged)
+                {
+                    GameUIManager.Instance.ShowAnnouncement("🌙 STAGE 2: HUTAN MISTIK MALAM 🌙", "Selamat datang di Stage 2! Selamatkan Aldric & kalahkan Thunder Drake!");
+                }
+                else if (subArea == "Reruntuhan Kristal Beku")
+                {
+                    GameUIManager.Instance.ShowAnnouncement("❄️ AREA: RERUNTUHAN KRISTAL BEKU ❄️", "Waspada Frost Golem & Obsidian Bull di kegelapan!");
+                }
+                else if (subArea == "Kuil Thunder Drake" && !isStage2BossDefeated)
+                {
+                    GameUIManager.Instance.ShowAnnouncement("⚡ BOSS ARENA: KUIL THUNDER DRAKE ⚡", "Kalahkan Thunder Drake untuk membuka Gerbang Stage 3!");
+                }
+            }
+            else
+            {
+                if (stageChanged)
+                {
+                    GameUIManager.Instance.ShowAnnouncement("🌋 STAGE 3: NGARAI OBSIDIAN 🌋", "Area Terakhir! Selamatkan Selena & kalahkan Raja Obsidian!");
+                }
+                else if (subArea == "Ngarai Senja")
+                {
+                    GameUIManager.Instance.ShowAnnouncement("💜 AREA: NGARAI SENJA (STAGE 3) 💜", "Pasukan elit Obsidian menghadang jalan menuju Tahta Raja!");
+                }
+                else if (subArea == "Tahta Raja Obsidian" && !isStage3BossDefeated)
+                {
+                    GameUIManager.Instance.ShowAnnouncement("🔥 FINAL BOSS ARENA: TAHTA RAJA OBSIDIAN 🔥", "Bersama seluruh tim, kalahkan Raja Obsidian untuk menamatkan game!");
+                }
+            }
+        }
+
+        public string GetSubAreaName(float px)
+        {
+            if (px < STAGE_2_BOUNDARY_X)
+            {
+                if (px < 100f) return "Hutan Pemula";
+                if (px < 240f) return "Lembah Kobold";
+                if (px < 330f) return "Reruntuhan Kuno";
+                return "Sarang Naga";
+            }
+            else if (px < STAGE_3_BOUNDARY_X)
+            {
+                if (px < 495f) return "Gerbang Mistik";
+                if (px < 590f) return "Reruntuhan Kristal Beku";
+                return "Kuil Thunder Drake";
+            }
+            else
+            {
+                if (px < 765f) return "Gerbang Obsidian";
+                if (px < 860f) return "Ngarai Senja";
+                return "Tahta Raja Obsidian";
             }
         }
 
         public string GetStageName(int stage)
         {
-            switch (stage)
-            {
-                case 1: return "Hutan Pemula";
-                case 2: return "Lembah Kobold";
-                case 3: return "Reruntuhan Kuno";
-                case 4: return "Sarang Naga";
-                case 5: return "Dunia Selanjutnya";
-                default: return $"Stage {stage}";
-            }
+            if (stage == 1) return "Hutan Emerald";
+            if (stage == 2) return "Hutan Mistik Malam";
+            return "Ngarai Obsidian";
         }
 
         public int GetAliveCountForStage(int stage)
         {
-            List<EnemyBase> list = null;
-            switch (stage)
-            {
-                case 1: list = stage1Enemies; break;
-                case 2: list = stage2Enemies; break;
-                case 3: list = stage3Enemies; break;
-                case 4: list = stage4Enemies; break;
-            }
-
+            List<EnemyBase> list = stage == 1 ? stage1Enemies : (stage == 2 ? stage2Enemies : stage3Enemies);
             if (list == null) return 0;
 
             int count = 0;
@@ -321,25 +473,51 @@ namespace DaniGame.Wave
             }
 
             float px = playerTransform != null ? playerTransform.position.x : 0f;
-
-            if (isBossDefeated)
-            {
-                return "✨ Gerbang Terbuka! Silakan Jelajahi Stage Baru ➡️";
-            }
-
-            if (currentStage == 4)
-            {
-                return "🔥 Kalahkan Dragon Boss Naga!";
-            }
-
-            if (currentStage == 5)
-            {
-                return "🌟 Wilayah Baru: Eksplorasi Bebas";
-            }
-
-            int dist = Mathf.Max(0, Mathf.RoundToInt(364f - px));
             int alive = GetAliveCountForStage(currentStage);
-            return $"🧭 Jarak Naga: {dist}m ➡️ | Musuh di Area: {alive}";
+
+            if (currentStage == 1)
+            {
+                int crystals = PlayerStats.Instance != null ? PlayerStats.Instance.Crystals : 0;
+                int req = PlayerStats.Instance != null ? PlayerStats.Instance.RequiredCrystalsForStage2 : 3;
+
+                if (crystals >= req)
+                {
+                    return $"✨ Kristal {crystals}/{req} Lengkap! Gerbang Stage 2 Terbuka ➡️";
+                }
+
+                string area = GetSubAreaName(px);
+                return $"💎 Kristal: {crystals}/{req} | {area} | Musuh: {alive}";
+            }
+            else if (currentStage == 2)
+            {
+                if (isStage2BossDefeated)
+                {
+                    return "✨ Thunder Drake Kalah! Gerbang Stage 3 Terbuka ➡️";
+                }
+
+                string area = GetSubAreaName(px);
+                int distBoss = Mathf.Max(0, Mathf.RoundToInt(628f - px));
+                if (px >= 595f)
+                {
+                    return $"⚡ Kalahkan Boss Thunder Drake! | Musuh: {alive}";
+                }
+                return $"🌙 {area} | Jarak Boss: {distBoss}m ➡️ | Musuh: {alive}";
+            }
+            else
+            {
+                if (isStage3BossDefeated)
+                {
+                    return "🏆 SEMUA 3 STAGE DITAKLUKKAN! Selamat!";
+                }
+
+                string area = GetSubAreaName(px);
+                int distBoss = Mathf.Max(0, Mathf.RoundToInt(898f - px));
+                if (px >= 862f)
+                {
+                    return $"🔥 Kalahkan Final Boss Raja Obsidian! | Musuh: {alive}";
+                }
+                return $"🌋 {area} | Jarak Boss Akhir: {distBoss}m ➡️ | Musuh: {alive}";
+            }
         }
 
         public void NotifyBossDefeated()
@@ -351,21 +529,127 @@ namespace DaniGame.Wave
             if (PlayerStats.Instance != null)
             {
                 PlayerStats.Instance.AddGold(bonusGold);
-                FloatingTextManager.ShowText("STAGE 4 CLEARED! +750 GOLD", PlayerStats.Instance.transform.position + Vector3.up * 2f, Color.yellow, 2.5f);
+                FloatingTextManager.ShowText("NAGA KALAH! +750 GOLD", PlayerStats.Instance.transform.position + Vector3.up * 2f, Color.yellow, 2.5f);
             }
 
+            bool hasCrystals = PlayerStats.Instance != null && PlayerStats.Instance.HasAllStage2Crystals;
             if (GameUIManager.Instance != null)
             {
-                GameUIManager.Instance.ShowAnnouncement("🏆 NAGA BERHASIL DIKALAHKAN! 🏆", "Gerbang Terbuka! Lanjut Menjelajah ke Stage Baru (+750 Gold) ➡️", 5.0f);
+                string sub = hasCrystals
+                    ? "Semua 3 Kristal Terkumpul! Gerbang Stage 2 Terbuka (+750 Gold) ➡️"
+                    : "Naga Berhasil Dikalahkan (+750 Gold)! Ambil Kristal untuk buka Stage 2!";
+                GameUIManager.Instance.ShowAnnouncement("🏆 BOSS STAGE 1 DIKALAHKAN! 🏆", sub, 4.8f);
             }
 
             OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));
         }
 
+        public void NotifyStage2BossDefeated()
+        {
+            if (isStage2BossDefeated) return;
+            isStage2BossDefeated = true;
+
+            StageGate.RefreshAllGates();
+
+            int bonusGold = 1500;
+            if (PlayerStats.Instance != null)
+            {
+                PlayerStats.Instance.AddGold(bonusGold);
+                FloatingTextManager.ShowText("STAGE 2 CLEARED! +1500 GOLD", PlayerStats.Instance.transform.position + Vector3.up * 2f, Color.cyan, 2.8f);
+            }
+
+            if (GameUIManager.Instance != null)
+            {
+                GameUIManager.Instance.ShowAnnouncement("⚡ THUNDER DRAKE DIKALAHKAN! ⚡", "Gerbang Stage 3: Ngarai Obsidian Sekarang Terbuka (+1500 Gold) ➡️", 4.5f);
+            }
+
+            OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));
+        }
+
+        public void NotifyStage3BossDefeated()
+        {
+            if (isStage3BossDefeated) return;
+            isStage3BossDefeated = true;
+
+            int bonusGold = 2500;
+            if (PlayerStats.Instance != null)
+            {
+                PlayerStats.Instance.AddGold(bonusGold);
+                FloatingTextManager.ShowText("VICTORY! +2500 GOLD", PlayerStats.Instance.transform.position + Vector3.up * 2f, new Color(1f, 0.85f, 0.25f, 1f), 3.0f);
+            }
+
+            if (GameUIManager.Instance != null)
+            {
+                GameUIManager.Instance.ShowAnnouncement("🏆 RAJA OBSIDIAN DIKALAHKAN! 🏆", "Selamat! Stage 1, 2 & 3 Selesai (+2500 Gold)! Menyiapkan layar kemenangan 🎉", 3.2f);
+            }
+
+            StartCoroutine(ShowVictoryScreenRoutine());
+            OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));
+        }
+
+        private IEnumerator ShowVictoryScreenRoutine()
+        {
+            yield return new WaitForSeconds(1.4f);
+            if (GameUIManager.Instance != null)
+            {
+                GameUIManager.Instance.ShowVictoryScreen();
+            }
+        }
+
         private void HandleEnemyDied(EnemyBase enemy)
         {
             allAliveEnemies.Remove(enemy);
+
+            if (stage1Enemies.Contains(enemy))
+            {
+                TryDropStage2Crystal(enemy);
+            }
+
             OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));
+        }
+
+        private void TryDropStage2Crystal(EnemyBase enemy)
+        {
+            var stats = PlayerStats.Instance;
+            int collected = stats != null ? stats.Crystals : 0;
+            int required = stats != null ? stats.RequiredCrystalsForStage2 : 3;
+            if (collected + CrystalPickup.ActiveUncollectedCount >= required) return;
+
+            // Locate which of the 3 Stage 1 sectors this monster belongs to.
+            // Each sector can drop AT MOST 1 crystal so all 3 crystals are spread across Stage 1!
+            int sector = -1;
+            for (int s = 0; s < stage1Sectors.Length; s++)
+            {
+                if (stage1Sectors[s].Contains(enemy))
+                {
+                    sector = s;
+                    break;
+                }
+            }
+            if (sector < 0) sector = GetStage1SectorIndex(enemy.GetInitialPosition().x);
+
+            if (sectorCrystalDropped[sector]) return;
+
+            // Count remaining alive monsters in THIS sector
+            var sectorList = stage1Sectors[sector];
+            int aliveInSector = 0;
+            for (int i = 0; i < sectorList.Count; i++)
+            {
+                if (sectorList[i] != null && !sectorList[i].IsDead && sectorList[i].gameObject.activeSelf)
+                {
+                    aliveInSector++;
+                }
+            }
+
+            bool isSectorBossOrFinal = (enemy.Tier == 4) || (aliveInSector == 0);
+            bool pastHalfwayInSector = aliveInSector <= Mathf.Max(1, sectorList.Count / 2);
+
+            bool shouldDrop = isSectorBossOrFinal || (pastHalfwayInSector && UnityEngine.Random.value <= 0.45f);
+            if (shouldDrop)
+            {
+                sectorCrystalDropped[sector] = true;
+                CrystalPickup.SpawnAt(enemy.transform.position);
+            }
         }
 
         /// <summary>
@@ -390,28 +674,42 @@ namespace DaniGame.Wave
                 }
                 SpawnEnemyToStage(templateWhiteSkel, new Vector3(68f, -2.35f, 0), stage1Enemies);
                 SpawnEnemyToStage(templateWhiteSkel, new Vector3(88f, -2.35f, 0), stage1Enemies);
-            }
-            else if (stage == 2)
-            {
-                stage2Enemies.Clear();
-                SpawnEnemyToStage(templateKobold, new Vector3(135f, -1.85f, 0), stage2Enemies);
-                SpawnEnemyToStage(templateKobold, new Vector3(165f, -1.85f, 0), stage2Enemies);
-                SpawnEnemyToStage(templateKobold, new Vector3(195f, -1.85f, 0), stage2Enemies);
-                SpawnEnemyToStage(templateKobold, new Vector3(225f, -1.85f, 0), stage2Enemies);
+                SpawnEnemyToStage(templateKobold, new Vector3(135f, -1.85f, 0), stage1Enemies);
+                SpawnEnemyToStage(templateKobold, new Vector3(165f, -1.85f, 0), stage1Enemies);
+                SpawnEnemyToStage(templateKobold, new Vector3(195f, -1.85f, 0), stage1Enemies);
+                SpawnEnemyToStage(templateKobold, new Vector3(225f, -1.85f, 0), stage1Enemies);
                 if (templateBat != null)
                 {
                     Vector3 batPos = templateBat.GetInitialPosition();
                     if (batPos.sqrMagnitude < 0.1f) batPos = new Vector3(175.91f, 0.5f, 0f);
                     else if (batPos.y < -1f) batPos.y = 0.5f;
-                    SpawnEnemyToStage(templateBat, batPos, stage2Enemies);
+                    SpawnEnemyToStage(templateBat, batPos, stage1Enemies);
+                }
+                SpawnEnemyToStage(templateYellowSkel, new Vector3(265f, -2.35f, 0), stage1Enemies);
+                SpawnEnemyToStage(templateYellowSkel, new Vector3(290f, -2.35f, 0), stage1Enemies);
+                SpawnEnemyToStage(templateYellowSkel, new Vector3(318f, -2.35f, 0), stage1Enemies);
+            }
+            else if (stage == 2)
+            {
+                foreach (var e in stage2Enemies)
+                {
+                    if (e != null && !(e is ThunderDrakeBossAI))
+                    {
+                        e.ResetForNextWave(e.GetInitialPosition(), 1);
+                        allAliveEnemies.Add(e);
+                    }
                 }
             }
             else if (stage == 3)
             {
-                stage3Enemies.Clear();
-                SpawnEnemyToStage(templateYellowSkel, new Vector3(265f, -2.35f, 0), stage3Enemies);
-                SpawnEnemyToStage(templateYellowSkel, new Vector3(290f, -2.35f, 0), stage3Enemies);
-                SpawnEnemyToStage(templateYellowSkel, new Vector3(318f, -2.35f, 0), stage3Enemies);
+                foreach (var e in stage3Enemies)
+                {
+                    if (e != null && !(e is AbyssalOverlordBossAI))
+                    {
+                        e.ResetForNextWave(e.GetInitialPosition(), 2);
+                        allAliveEnemies.Add(e);
+                    }
+                }
             }
 
             OnWaveUpdated?.Invoke(currentStage, GetAliveCountForStage(currentStage));

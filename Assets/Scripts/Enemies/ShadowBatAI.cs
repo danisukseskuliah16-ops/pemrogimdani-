@@ -71,11 +71,12 @@ namespace DaniGame.Enemies
 
             if (isAttacking) return;
 
-            float distToPlayer = Vector2.Distance(transform.position, playerTransform.position);
+            Transform target = AcquireCombatTarget(detectionRange);
+            float distToTarget = target != null ? Vector2.Distance(transform.position, target.position) : float.MaxValue;
 
-            if (distToPlayer <= detectionRange)
+            if (target != null && distToTarget <= detectionRange)
             {
-                HandleBatCombat(distToPlayer);
+                HandleBatCombat(target, distToTarget);
             }
             else
             {
@@ -83,15 +84,15 @@ namespace DaniGame.Enemies
             }
         }
 
-        private void HandleBatCombat(float distToPlayer)
+        private void HandleBatCombat(Transform target, float distToPlayer)
         {
-            float dirX = Mathf.Sign(playerTransform.position.x - transform.position.x);
+            float dirX = Mathf.Sign(target.position.x - transform.position.x);
             if (anim != null) anim.SetFacing(dirX > 0);
 
-            // Desired aerial position slightly above player
+            // Desired aerial position slightly above target
             Vector2 targetHoverPos = new Vector2(
-                playerTransform.position.x - (dirX * 1.8f),
-                playerTransform.position.y + hoverAltitude + (Mathf.Sin(hoverTimer * hoverFrequency) * hoverAmplitude)
+                target.position.x - (dirX * 1.8f),
+                target.position.y + hoverAltitude + (Mathf.Sin(hoverTimer * hoverFrequency) * hoverAmplitude)
             );
 
             float distToHoverPos = Vector2.Distance(transform.position, targetHoverPos);
@@ -119,16 +120,16 @@ namespace DaniGame.Enemies
             {
                 if (Random.value < 0.45f)
                 {
-                    StartCoroutine(ShadowScreechRoutine(dirX));
+                    StartCoroutine(ShadowScreechRoutine(target, dirX));
                 }
                 else
                 {
-                    StartCoroutine(SwoopAttackRoutine(dirX));
+                    StartCoroutine(SwoopAttackRoutine(target, dirX));
                 }
             }
         }
 
-        private IEnumerator SwoopAttackRoutine(float dirX)
+        private IEnumerator SwoopAttackRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             attackTimer = attackCooldown;
@@ -140,10 +141,9 @@ namespace DaniGame.Enemies
             }
 
             Vector2 startPos = transform.position;
-            Vector2 targetPos = playerTransform != null ? (Vector2)playerTransform.position + Vector2.up * 0.4f : startPos;
-            Vector2 returnPos = startPos + new Vector2(dirX * 3.5f, 0f);
+            Vector2 targetPos = target != null ? (Vector2)target.position + Vector2.up * 0.4f : startPos;
 
-            // Phase 1: Rapid dive towards player
+            // Phase 1: Rapid dive towards target
             float diveTime = 0.35f;
             float elapsed = 0f;
             bool dealtDamage = false;
@@ -152,18 +152,13 @@ namespace DaniGame.Enemies
             {
                 if (IsDead) yield break;
                 elapsed += Time.deltaTime;
-                float t = elapsed / diveTime;
                 rb.linearVelocity = (targetPos - (Vector2)transform.position).normalized * swoopSpeed;
 
-                if (!dealtDamage && playerTransform != null && Vector2.Distance(transform.position, playerTransform.position) <= 1.4f)
+                if (!dealtDamage && target != null && Vector2.Distance(transform.position, target.position) <= 1.4f)
                 {
                     dealtDamage = true;
-                    var pStats = playerTransform.GetComponent<PlayerStats>();
-                    if (pStats != null && !pStats.isDead)
-                    {
-                        Vector2 knockback = new Vector2(dirX * 6f, 3.2f);
-                        pStats.TakeDamage(currentDamage, knockback);
-                    }
+                    Vector2 knockback = new Vector2(dirX * 6f, 3.2f);
+                    DealDamageToTarget(target, currentDamage, knockback);
                 }
                 yield return null;
             }
@@ -184,7 +179,7 @@ namespace DaniGame.Enemies
             isAttacking = false;
         }
 
-        private IEnumerator ShadowScreechRoutine(float dirX)
+        private IEnumerator ShadowScreechRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             attackTimer = attackCooldown;
@@ -200,9 +195,9 @@ namespace DaniGame.Enemies
 
             yield return new WaitForSeconds(0.28f);
 
-            if (!IsDead && playerTransform != null)
+            if (!IsDead && target != null)
             {
-                Vector2 aimDir = (playerTransform.position + Vector3.up * 0.5f - transform.position).normalized;
+                Vector2 aimDir = (target.position + Vector3.up * 0.5f - transform.position).normalized;
 
                 // Spawn Bat Sonic Shockwave projectile
                 var projObj = new GameObject("BatSonicWave");

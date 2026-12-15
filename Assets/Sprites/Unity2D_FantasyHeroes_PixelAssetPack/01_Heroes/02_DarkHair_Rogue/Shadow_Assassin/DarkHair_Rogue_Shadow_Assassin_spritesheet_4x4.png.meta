@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 943fdcc1c1416bb40915de38b88e155e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7485891637763266383
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_0
+  - first:
+      213: -6971863706621586363
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_1
+  - first:
+      213: -1445574316239314906
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_2
+  - first:
+      213: 7728149888942568439
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_3
+  - first:
+      213: 5487658966843424145
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_4
+  - first:
+      213: -5412220687594697792
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_5
+  - first:
+      213: -30104635850742293
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_6
+  - first:
+      213: 5630924351153700883
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_7
+  - first:
+      213: -8569323356574621668
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_8
+  - first:
+      213: -7566705817034013787
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_9
+  - first:
+      213: -242052027982250511
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_10
+  - first:
+      213: 4215547349922157634
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_11
+  - first:
+      213: -4046233362270709335
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_12
+  - first:
+      213: -1788219633117509541
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_13
+  - first:
+      213: 1775905692991494669
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_14
+  - first:
+      213: 8808062132543901719
+    second: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 387
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8ad08a735cc1890800000000000000
+      internalID: -7485891637763266383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 387
+        width: 63
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544d168b5e6fe3f90800000000000000
+      internalID: -6971863706621586363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 387
+        width: 57
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 620a02081d940fbe0800000000000000
+      internalID: -1445574316239314906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 387
+        width: 61
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f37565e067ef3b60800000000000000
+      internalID: 7728149888942568439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 259
+        width: 75
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d703761c4182c40800000000000000
+      internalID: 5487658966843424145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 259
+        width: 61
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cbc5e5b5fde3e4b0800000000000000
+      internalID: -5412220687594697792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 259
+        width: 79
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be526024efb059ff0800000000000000
+      internalID: -30104635850742293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 259
+        width: 81
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3100d9b0ddf052e40800000000000000
+      internalID: 5630924351153700883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 131
+        width: 89
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1069e53fc5a31980800000000000000
+      internalID: -8569323356574621668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 131
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a34ec74629adf690800000000000000
+      internalID: -7566705817034013787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 131
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fd74f686fe04acf0800000000000000
+      internalID: -242052027982250511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 131
+        width: 89
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24413f5daf1a08a30800000000000000
+      internalID: 4215547349922157634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 3
+        width: 73
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a91583e134e8d7c0800000000000000
+      internalID: -4046233362270709335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 87
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58c6a3d7b7fe27e0800000000000000
+      internalID: -1788219633117509541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a1a5191d845a810800000000000000
+      internalID: 1775905692991494669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 3
+        width: 112
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71059d9a7d58c3a70800000000000000
+      internalID: 8808062132543901719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_0: -7485891637763266383
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_1: -6971863706621586363
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_10: -242052027982250511
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_11: 4215547349922157634
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_12: -4046233362270709335
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_13: -1788219633117509541
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_14: 1775905692991494669
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_15: 8808062132543901719
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_2: -1445574316239314906
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_3: 7728149888942568439
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_4: 5487658966843424145
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_5: -5412220687594697792
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_6: -30104635850742293
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_7: 5630924351153700883
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_8: -8569323356574621668
+      DarkHair_Rogue_Shadow_Assassin_spritesheet_4x4_9: -7566705817034013787
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

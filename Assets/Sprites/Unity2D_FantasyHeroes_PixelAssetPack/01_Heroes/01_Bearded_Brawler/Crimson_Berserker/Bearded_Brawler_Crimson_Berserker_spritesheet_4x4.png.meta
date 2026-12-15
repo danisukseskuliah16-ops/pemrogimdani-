@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: fc2cf5d84cad0f64aae4f49797297798
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -521421049680841109
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_0
+  - first:
+      213: -7995695564125800016
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_1
+  - first:
+      213: -8065661476566686577
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_2
+  - first:
+      213: 5461109846502559486
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_3
+  - first:
+      213: -1548672077468515641
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_4
+  - first:
+      213: -7502865907066584187
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_5
+  - first:
+      213: 254790407591481143
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_6
+  - first:
+      213: -4823327516803757350
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_7
+  - first:
+      213: 4940120916992363997
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_8
+  - first:
+      213: 1563508869106097897
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_9
+  - first:
+      213: 7132269434766456738
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_10
+  - first:
+      213: -2397870589284663432
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_11
+  - first:
+      213: 4925112336667816452
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_12
+  - first:
+      213: -97127046420503206
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_13
+  - first:
+      213: 3469514948900621352
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_14
+  - first:
+      213: 6550304530101124931
+    second: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 387
+        width: 58
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66bc53615a83c8f0800000000000000
+      internalID: -521421049680841109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 387
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b97d185f35990190800000000000000
+      internalID: -7995695564125800016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 387
+        width: 58
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84a0baee93011090800000000000000
+      internalID: -8065661476566686577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 387
+        width: 58
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efe4c20a872c9cb40800000000000000
+      internalID: 5461109846502559486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 259
+        width: 76
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c24ce463f2028ae0800000000000000
+      internalID: -1548672077468515641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 259
+        width: 54
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58348eb953770e790800000000000000
+      internalID: -7502865907066584187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 259
+        width: 70
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fcaa89682398300800000000000000
+      internalID: 254790407591481143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 259
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada8b85bd29101db0800000000000000
+      internalID: -4823327516803757350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 131
+        width: 91
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd8ec4dcc5de8440800000000000000
+      internalID: 4940120916992363997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 131
+        width: 112
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eedd3a5803b2b510800000000000000
+      internalID: 1563508869106097897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 131
+        width: 108
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a771a53349eaf260800000000000000
+      internalID: 7132269434766456738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 99
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fb45c476d09bed0800000000000000
+      internalID: -2397870589284663432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3
+        width: 83
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402baf96393895440800000000000000
+      internalID: 4925112336667816452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 105
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55e504477fe6aef0800000000000000
+      internalID: -97127046420503206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 3
+        width: 116
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c0128b671362030800000000000000
+      internalID: 3469514948900621352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f3f4fd34b57ea50800000000000000
+      internalID: 6550304530101124931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_0: -521421049680841109
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_1: -7995695564125800016
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_10: 7132269434766456738
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_11: -2397870589284663432
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_12: 4925112336667816452
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_13: -97127046420503206
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_14: 3469514948900621352
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_15: 6550304530101124931
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_2: -8065661476566686577
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_3: 5461109846502559486
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_4: -1548672077468515641
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_5: -7502865907066584187
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_6: 254790407591481143
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_7: -4823327516803757350
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_8: 4940120916992363997
+      Bearded_Brawler_Crimson_Berserker_spritesheet_4x4_9: 1563508869106097897
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -48,7 +48,16 @@ namespace DaniGame.Shop
                     var pStats = playerTransform.GetComponent<PlayerStats>();
                     if (pStats != null)
                     {
-                        pStats.SetSpawnPoint(new Vector3(transform.position.x, -2.65f, 0));
+                        Vector3 newSpawn = new Vector3(transform.position.x, -2.65f, 0f);
+                        if (Vector2.Distance(pStats.SpawnPoint, newSpawn) > 1.5f)
+                        {
+                            pStats.SetSpawnPoint(newSpawn);
+                            FloatingTextManager.ShowText($"🚩 Checkpoint: {shopName}", transform.position + Vector3.up * 2.2f, new Color(0.4f, 1f, 0.7f, 1f), 1.6f);
+                        }
+                        else
+                        {
+                            pStats.SetSpawnPoint(newSpawn);
+                        }
                     }
                 }
                 if (GameUIManager.Instance != null)

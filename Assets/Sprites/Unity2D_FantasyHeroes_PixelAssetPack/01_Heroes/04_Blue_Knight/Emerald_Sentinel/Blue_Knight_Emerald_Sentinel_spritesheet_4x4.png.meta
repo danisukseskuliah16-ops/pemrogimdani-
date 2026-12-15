@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 1be9cc0e234d1b0418cd3ad0234f29ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3031981833809320978
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_0
+  - first:
+      213: -8809342731685996961
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_1
+  - first:
+      213: 318755647310990949
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_2
+  - first:
+      213: -2858181947045382013
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_3
+  - first:
+      213: -4192878413321971006
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_4
+  - first:
+      213: -1519948960165172838
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_5
+  - first:
+      213: 2726829234702019763
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_6
+  - first:
+      213: -1864962584059863018
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_7
+  - first:
+      213: 5256301449058810325
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_8
+  - first:
+      213: -2515977970368146905
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_9
+  - first:
+      213: -1841233663175873066
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_10
+  - first:
+      213: 7217187832885844467
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_11
+  - first:
+      213: 4714118245281896872
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_12
+  - first:
+      213: -1187501524761517878
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_13
+  - first:
+      213: 6335789125163400167
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_14
+  - first:
+      213: -3942973502045062066
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_15
+  - first:
+      213: -2431835414767441057
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_16
+  - first:
+      213: 3460062028177758958
+    second: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 387
+        width: 64
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3ab56169c3ce5d0800000000000000
+      internalID: -3031981833809320978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 387
+        width: 66
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f56df2d957deeb580800000000000000
+      internalID: -8809342731685996961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 387
+        width: 64
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e0f1882927c6400800000000000000
+      internalID: 318755647310990949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 387
+        width: 64
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388fce699a2b558d0800000000000000
+      internalID: -2858181947045382013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 259
+        width: 81
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca5a834c47efc5c0800000000000000
+      internalID: -4192878413321971006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 259
+        width: 64
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9961a8497e08eae0800000000000000
+      internalID: -1519948960165172838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 259
+        width: 76
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc6099ddb4a7d520800000000000000
+      internalID: 2726829234702019763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 259
+        width: 81
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 610a7b929625e16e0800000000000000
+      internalID: -1864962584059863018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 131
+        width: 76
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9758f915222f840800000000000000
+      internalID: 5256301449058810325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 131
+        width: 108
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7229f7dbd53751dd0800000000000000
+      internalID: -2515977970368146905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 131
+        width: 118
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd29e51dbf9276e0800000000000000
+      internalID: -1841233663175873066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 231
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f99e60881a982460800000000000000
+      internalID: 7217187832885844467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 131
+        width: 74
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9173f4199eb6140800000000000000
+      internalID: 4714118245281896872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 3
+        width: 85
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0ea56a7a5258fe0800000000000000
+      internalID: -1187501524761517878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 105
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebb52114ae3de750800000000000000
+      internalID: 6335789125163400167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 3
+        width: 122
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c73db9d7eb749c0800000000000000
+      internalID: -3942973502045062066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 19
+        width: 120
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b629e1392604ed0800000000000000
+      internalID: -2431835414767441057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_Knight_Emerald_Sentinel_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 3
+        width: 77
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea5a5a151c940030800000000000000
+      internalID: 3460062028177758958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_0: -3031981833809320978
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_1: -8809342731685996961
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_10: -1841233663175873066
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_11: 7217187832885844467
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_12: 4714118245281896872
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_13: -1187501524761517878
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_14: 6335789125163400167
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_15: -3942973502045062066
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_16: -2431835414767441057
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_17: 3460062028177758958
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_2: 318755647310990949
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_3: -2858181947045382013
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_4: -4192878413321971006
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_5: -1519948960165172838
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_6: 2726829234702019763
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_7: -1864962584059863018
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_8: 5256301449058810325
+      Blue_Knight_Emerald_Sentinel_spritesheet_4x4_9: -2515977970368146905
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

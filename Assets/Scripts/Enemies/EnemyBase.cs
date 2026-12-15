@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using UnityEngine;
 using DaniGame.Animation;
+using DaniGame.Core;
 using DaniGame.Player;
 using DaniGame.UI;
 
@@ -76,6 +77,80 @@ namespace DaniGame.Enemies
         protected virtual void Start()
         {
             FindPlayer();
+            if (rb == null || rb.gravityScale > 0.05f)
+            {
+                GroundSnapUtility.SnapColliderAndTransformToGround(gameObject);
+                initialPosition = transform.position;
+                CreateOverheadHealthBar();
+            }
+        }
+
+        /// <summary>
+        /// Finds the closest alive hero target (Player or active Forest Companion) within maxDist.
+        /// Note: Dragon/Thunder bosses still check Player proximity for Awakening/Boss Bar.
+        /// </summary>
+        protected Transform AcquireCombatTarget(float maxDist)
+        {
+            Transform best = null;
+            float bestDist = maxDist;
+
+            if (playerTransform == null) FindPlayer();
+            if (playerTransform != null)
+            {
+                var pStats = playerTransform.GetComponent<PlayerStats>();
+                if (pStats != null && !pStats.isDead)
+                {
+                    float d = Vector2.Distance(transform.position, playerTransform.position);
+                    if (d <= bestDist)
+                    {
+                        bestDist = d;
+                        best = playerTransform;
+                    }
+                }
+            }
+
+            var tm = TeamManager.Instance;
+            if (tm != null)
+            {
+                var roster = tm.Roster;
+                for (int i = 0; i < roster.Count; i++)
+                {
+                    var c = roster[i];
+                    if (c == null || !c.IsActiveForCombat) continue;
+                    float d = Vector2.Distance(transform.position, c.transform.position);
+                    // Vanguard tanks slightly draw aggro if nearly as close
+                    float weightedDist = c.Role == CompanionRole.Vanguard ? d * 0.88f : d;
+                    if (d <= maxDist && weightedDist < bestDist)
+                    {
+                        bestDist = weightedDist;
+                        best = c.transform;
+                    }
+                }
+            }
+
+            return best != null ? best : playerTransform;
+        }
+
+        protected bool DealDamageToTarget(Transform target, float dmg, Vector2 knockback)
+        {
+            if (target == null) return false;
+
+            var pStats = target.GetComponent<PlayerStats>();
+            if (pStats != null)
+            {
+                if (pStats.isDead) return false;
+                pStats.TakeDamage(dmg, knockback);
+                return true;
+            }
+
+            var comp = target.GetComponent<CompanionAI>();
+            if (comp != null && comp.IsActiveForCombat)
+            {
+                comp.TakeDamage(dmg, knockback);
+                return true;
+            }
+
+            return false;
         }
 
         protected void FindPlayer()
@@ -212,14 +287,15 @@ namespace DaniGame.Enemies
                 }
             }
 
-            // 2. Dynamic head offset calculated from collider height
+            // 2. Dynamic head offset calculated from collider height (converted to local space)
+            float absScaleY = Mathf.Max(Mathf.Abs(transform.lossyScale.y), 0.1f);
             if (col != null)
             {
-                headOffset = (col.bounds.size.y * 0.55f) + 0.40f;
+                headOffset = ((col.bounds.size.y * 0.55f) + 0.35f) / absScaleY;
             }
             else
             {
-                headOffset = tier == 3 ? 2.1f : 1.6f;
+                headOffset = (tier == 3 ? 2.1f : 1.6f) / absScaleY;
             }
 
             var rootObj = new GameObject("OverheadHP");

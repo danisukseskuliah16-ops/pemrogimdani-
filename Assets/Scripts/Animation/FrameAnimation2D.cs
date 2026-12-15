@@ -26,7 +26,18 @@ namespace DaniGame.Animation
     public class FrameAnimation2D : MonoBehaviour
     {
         [SerializeField] private List<AnimationClip2D> clips = new List<AnimationClip2D>();
+        [SerializeField] private bool autoPlayFirstClip = false;
         private Dictionary<string, AnimationClip2D> clipDict = new Dictionary<string, AnimationClip2D>();
+
+        public void SetAutoPlay(bool enabled) => autoPlayFirstClip = enabled;
+
+        private void Start()
+        {
+            if (autoPlayFirstClip && !isPlaying && clips.Count > 0 && clips[0] != null)
+            {
+                Play(clips[0].clipName);
+            }
+        }
 
         private SpriteRenderer spriteRenderer;
         private AnimationClip2D currentClip;
@@ -42,6 +53,11 @@ namespace DaniGame.Animation
             EnsureSpriteRenderer();
             originalColor = spriteRenderer != null ? spriteRenderer.color : Color.white;
             RebuildDictionary();
+            if (spriteRenderer != null && spriteRenderer.sprite == null)
+            {
+                Sprite fallback = GetClipFirstSprite("idle") ?? GetClipFirstSprite("fly_right") ?? GetClipFirstSprite("fly");
+                if (fallback != null) spriteRenderer.sprite = fallback;
+            }
         }
 
         private void EnsureSpriteRenderer()
@@ -78,7 +94,45 @@ namespace DaniGame.Animation
 
         public bool HasClip(string name)
         {
+            if (string.IsNullOrEmpty(name)) return false;
             return clipDict.ContainsKey(name.ToLower());
+        }
+
+        public bool HasValidClip(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return false;
+            if (!clipDict.TryGetValue(name.ToLower(), out var clip) || clip == null || clip.frames == null || clip.frames.Length == 0)
+            {
+                return false;
+            }
+            for (int i = 0; i < clip.frames.Length; i++)
+            {
+                if (clip.frames[i] == null) return false;
+            }
+            return true;
+        }
+
+        public Sprite GetClipFirstSprite(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return null;
+            if (clipDict.TryGetValue(name.ToLower(), out var clip) && clip != null && clip.frames != null)
+            {
+                for (int i = 0; i < clip.frames.Length; i++)
+                {
+                    if (clip.frames[i] != null) return clip.frames[i];
+                }
+            }
+            return null;
+        }
+
+        public Sprite[] GetClipFrames(string name)
+        {
+            if (string.IsNullOrEmpty(name)) return null;
+            if (clipDict.TryGetValue(name.ToLower(), out var clip))
+            {
+                return clip?.frames;
+            }
+            return null;
         }
 
         public void Play(string name, bool forceRestart = false, Action onComplete = null)
@@ -101,9 +155,10 @@ namespace DaniGame.Animation
             isPlaying = true;
             onCompleteCallback = onComplete;
 
-            if (spriteRenderer != null && currentClip.frames != null && currentClip.frames.Length > 0)
+            Sprite firstValid = GetClipFirstSprite(key);
+            if (spriteRenderer != null && firstValid != null)
             {
-                spriteRenderer.sprite = currentClip.frames[0];
+                spriteRenderer.sprite = firstValid;
             }
         }
 

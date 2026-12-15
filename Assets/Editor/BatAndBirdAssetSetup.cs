@@ -6,6 +6,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using DaniGame.Animation;
+using DaniGame.Core;
 using DaniGame.Enemies;
 using DaniGame.Ambient;
 
@@ -14,7 +15,7 @@ namespace DaniGame.EditorTools
     [InitializeOnLoad]
     public static class BatAndBirdAssetSetup
     {
-        private const string CALIBRATION_KEY = "DaniGame_BatBirdCalibrated_v1";
+        private const string CALIBRATION_KEY = "DaniGame_BatBirdCalibrated_v3";
 
         static BatAndBirdAssetSetup()
         {
@@ -29,6 +30,7 @@ namespace DaniGame.EditorTools
 
         private static void CheckAndRunCalibration()
         {
+            if (EditorApplication.isPlayingOrWillChangePlaymode) return;
             if (!SessionState.GetBool(CALIBRATION_KEY, false))
             {
                 SessionState.SetBool(CALIBRATION_KEY, true);
@@ -90,9 +92,11 @@ namespace DaniGame.EditorTools
                 {
                     string root = "Assets/Sprites/pixel_art_monsters_2d_pack/pixel_art_monsters_2d_pack/monsters/02_shadow_bat/frames_32x32_native";
                     AddFolder(anim, "idle", $"{root}/idle", 10f, true);
+                    AddFolder(anim, "walk", $"{root}/walk_right", 12f, true);
                     AddFolder(anim, "fly", $"{root}/walk_right", 12f, true);
                     AddFolder(anim, "walk_left", $"{root}/walk_left", 12f, true);
                     AddFolder(anim, "walk_right", $"{root}/walk_right", 12f, true);
+                    AddFolder(anim, "attack", $"{root}/attack", 12f, false);
                     AddFolder(anim, "attack1", $"{root}/attack", 12f, false);
                     AddFolder(anim, "skill", $"{root}/skill", 12f, false);
                     AddFolder(anim, "hurt", $"{root}/hurt", 10f, false);
@@ -100,6 +104,14 @@ namespace DaniGame.EditorTools
                     anim.RebuildDictionary();
                     EditorUtility.SetDirty(anim);
                     anyModified = true;
+
+                    var batSr = batObj.GetComponent<SpriteRenderer>();
+                    var firstBatSprite = anim.GetClipFirstSprite("idle") ?? anim.GetClipFirstSprite("fly");
+                    if (batSr != null && firstBatSprite != null && batSr.sprite != firstBatSprite)
+                    {
+                        batSr.sprite = firstBatSprite;
+                        EditorUtility.SetDirty(batSr);
+                    }
                 }
 
                 // Elevate initial position if it's too close to ground
@@ -147,8 +159,8 @@ namespace DaniGame.EditorTools
                 if (col == null) col = Undo.AddComponent<BoxCollider2D>(slimeObj);
                 if (col != null)
                 {
-                    col.size = new Vector2(1.2f, 0.9f);
-                    col.offset = new Vector2(0f, -0.1f);
+                    col.size = new Vector2(1.1f, 0.9f);
+                    col.offset = new Vector2(0f, -0.32f);
                     col.isTrigger = false;
                 }
 
@@ -169,12 +181,21 @@ namespace DaniGame.EditorTools
                     anim.RebuildDictionary();
                     EditorUtility.SetDirty(anim);
                     anyModified = true;
+
+                    var slimeSr = slimeObj.GetComponent<SpriteRenderer>();
+                    var firstSlimeSprite = anim.GetClipFirstSprite("idle") ?? anim.GetClipFirstSprite("walk_right");
+                    if (slimeSr != null && firstSlimeSprite != null && slimeSr.sprite != firstSlimeSprite)
+                    {
+                        slimeSr.sprite = firstSlimeSprite;
+                        EditorUtility.SetDirty(slimeSr);
+                    }
                 }
 
                 Vector3 pos = slimeObj.transform.position;
                 pos.y = -3.3f;
                 slimeObj.transform.position = pos;
                 slimeObj.transform.localScale = new Vector3(1.2f, 1.2f, 1f);
+                GroundSnapUtility.SnapColliderAndTransformToGround(slimeObj);
 
                 EditorUtility.SetDirty(slimeObj);
                 if (forceLog) Debug.Log("<color=green>[BatAndBirdAssetSetup]</color> Successfully configured FlameSlimeAI on " + slimeObj.name);
@@ -213,6 +234,16 @@ namespace DaniGame.EditorTools
                     anim.RebuildDictionary();
                     EditorUtility.SetDirty(anim);
                     anyModified = true;
+
+                    if (sr != null)
+                    {
+                        var firstBirdSprite = anim.GetClipFirstSprite("fly_right") ?? anim.GetClipFirstSprite("fly");
+                        if (firstBirdSprite != null && sr.sprite == null)
+                        {
+                            sr.sprite = firstBirdSprite;
+                            EditorUtility.SetDirty(sr);
+                        }
+                    }
                 }
 
                 var ambient = birdObj.GetComponent<AmbientBird>();

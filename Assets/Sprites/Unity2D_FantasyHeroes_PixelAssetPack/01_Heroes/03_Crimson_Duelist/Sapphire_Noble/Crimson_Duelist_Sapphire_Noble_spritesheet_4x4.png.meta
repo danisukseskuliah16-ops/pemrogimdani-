@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: fd25cc34d7c36be4fb7ae61ef98e6d1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 457995573847701363
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_0
+  - first:
+      213: 3086401095575875836
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_1
+  - first:
+      213: -3205946016487477305
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_2
+  - first:
+      213: -5565135657771730533
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_3
+  - first:
+      213: -1635265753057567651
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_4
+  - first:
+      213: -3680089069705309615
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_5
+  - first:
+      213: -7531491147167164789
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_6
+  - first:
+      213: 1505330086037248100
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_7
+  - first:
+      213: -6557872421381406442
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_8
+  - first:
+      213: 1517974975563564512
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_9
+  - first:
+      213: 8816094188705483187
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_10
+  - first:
+      213: 1506187265512461165
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_11
+  - first:
+      213: 6940101800877302318
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_12
+  - first:
+      213: -2538537067184550137
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_13
+  - first:
+      213: -886578556269924836
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_14
+  - first:
+      213: 4586790490899487175
+    second: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 387
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377b4ef3c802b5600800000000000000
+      internalID: 457995573847701363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 387
+        width: 73
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf03d28a17915da20800000000000000
+      internalID: 3086401095575875836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 387
+        width: 73
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf6f2675113283d0800000000000000
+      internalID: -3205946016487477305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 387
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99f7a7ca9aa4c2b0800000000000000
+      internalID: -5565135657771730533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c54ab267e5e49e0800000000000000
+      internalID: -1635265753057567651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152da623d72bdecc0800000000000000
+      internalID: -3680089069705309615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b861a1884b4ca7790800000000000000
+      internalID: -7531491147167164789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 259
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46855f7dcb104e410800000000000000
+      internalID: 1505330086037248100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 131
+        width: 89
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6110b3127c1cdf4a0800000000000000
+      internalID: -6557872421381406442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 122
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e5066c923ee01510800000000000000
+      internalID: 1517974975563564512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 131
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b90d2874fe095a70800000000000000
+      internalID: 8816094188705483187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 131
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63561e765d07e410800000000000000
+      internalID: 1506187265512461165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 3
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e22275251d1305060800000000000000
+      internalID: 6940101800877302318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 3
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70f8d45bcfd45ccd0800000000000000
+      internalID: -2538537067184550137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 3
+        width: 89
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e6d08108d32b3f0800000000000000
+      internalID: -886578556269924836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 3
+        width: 106
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9143d46ad87af30800000000000000
+      internalID: 4586790490899487175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_0: 457995573847701363
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_1: 3086401095575875836
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_10: 8816094188705483187
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_11: 1506187265512461165
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_12: 6940101800877302318
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_13: -2538537067184550137
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_14: -886578556269924836
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_15: 4586790490899487175
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_2: -3205946016487477305
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_3: -5565135657771730533
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_4: -1635265753057567651
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_5: -3680089069705309615
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_6: -7531491147167164789
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_7: 1505330086037248100
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_8: -6557872421381406442
+      Crimson_Duelist_Sapphire_Noble_spritesheet_4x4_9: 1517974975563564512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

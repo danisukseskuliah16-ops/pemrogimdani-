@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 1428a7b1dd155c84d81fd1b98819a5c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 726509979256567172
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_0
+  - first:
+      213: -8731533885119949225
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_1
+  - first:
+      213: 5851701154759688174
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_2
+  - first:
+      213: 3819922583983528809
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_3
+  - first:
+      213: 4581771127273814927
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_4
+  - first:
+      213: -3303004173943800563
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_5
+  - first:
+      213: 6473860430906474856
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_6
+  - first:
+      213: -5970196698642604761
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_7
+  - first:
+      213: 903563458604734853
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_8
+  - first:
+      213: -7350970312146748409
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_9
+  - first:
+      213: -2072956182209341794
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_10
+  - first:
+      213: -4634927691274601338
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_11
+  - first:
+      213: 6362305681962715232
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_12
+  - first:
+      213: 8443679808630848996
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_13
+  - first:
+      213: -5035576535400637124
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_14
+  - first:
+      213: -3409726452135577381
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_15
+  - first:
+      213: -1678033651173569992
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_16
+  - first:
+      213: -8517549834028707524
+    second: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 387
+        width: 85
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4853d571af4151a00800000000000000
+      internalID: 726509979256567172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 387
+        width: 85
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7569321713c53d680800000000000000
+      internalID: -8731533885119949225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 387
+        width: 83
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefb135523b653150800000000000000
+      internalID: 5851701154759688174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 387
+        width: 85
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b94dfe957130530800000000000000
+      internalID: 3819922583983528809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 259
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bfb43a098b59f30800000000000000
+      internalID: 4581771127273814927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 259
+        width: 103
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d7270343f5922d0800000000000000
+      internalID: -3303004173943800563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 259
+        width: 79
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86143ad03c5c7d950800000000000000
+      internalID: 6473860430906474856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 259
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d923aebb9952da0800000000000000
+      internalID: -5970196698642604761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 131
+        width: 97
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5899826ad2a1a8c00800000000000000
+      internalID: 903563458604734853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 131
+        width: 91
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cfc0eb27b1cf990800000000000000
+      internalID: -7350970312146748409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 131
+        width: 116
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e965674d5516b33e0800000000000000
+      internalID: -2072956182209341794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 143
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68cb4f952dd6dafb0800000000000000
+      internalID: -4634927691274601338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06846dd0f437b4850800000000000000
+      internalID: 6362305681962715232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed7496ac0afd2570800000000000000
+      internalID: 8443679808630848996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 105
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d172812d90e1ab0800000000000000
+      internalID: -5035576535400637124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 3
+        width: 116
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8b4377bd73ea0d0800000000000000
+      internalID: -3409726452135577381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 3
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ac5ace84d66b8e0800000000000000
+      internalID: -1678033651173569992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Inferno_Flame_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31180acd859bc980800000000000000
+      internalID: -8517549834028707524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_0: 726509979256567172
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_1: -8731533885119949225
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_10: -2072956182209341794
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_11: -4634927691274601338
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_12: 6362305681962715232
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_13: 8443679808630848996
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_14: -5035576535400637124
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_15: -3409726452135577381
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_16: -1678033651173569992
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_17: -8517549834028707524
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_2: 5851701154759688174
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_3: 3819922583983528809
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_4: 4581771127273814927
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_5: -3303004173943800563
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_6: 6473860430906474856
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_7: -5970196698642604761
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_8: 903563458604734853
+      PinkSkullDemon_Inferno_Flame_spritesheet_4x4_9: -7350970312146748409
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

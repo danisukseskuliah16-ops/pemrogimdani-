@@ -53,11 +53,12 @@ namespace DaniGame.Enemies
 
             if (isAttacking) return;
 
-            float distToPlayer = Vector2.Distance(transform.position, playerTransform.position);
+            Transform target = AcquireCombatTarget(detectionRange);
+            float distToTarget = target != null ? Vector2.Distance(transform.position, target.position) : float.MaxValue;
 
-            if (distToPlayer <= detectionRange)
+            if (target != null && distToTarget <= detectionRange)
             {
-                HandleChaseAndCombat(distToPlayer);
+                HandleChaseAndCombat(target, distToTarget);
             }
             else
             {
@@ -65,9 +66,9 @@ namespace DaniGame.Enemies
             }
         }
 
-        private void HandleChaseAndCombat(float distToPlayer)
+        private void HandleChaseAndCombat(Transform target, float distToPlayer)
         {
-            float dirX = Mathf.Sign(playerTransform.position.x - transform.position.x);
+            float dirX = Mathf.Sign(target.position.x - transform.position.x);
 
             if (distToPlayer > attackRange)
             {
@@ -87,7 +88,7 @@ namespace DaniGame.Enemies
 
                 if (attackTimer <= 0f)
                 {
-                    StartCoroutine(AttackRoutine(dirX));
+                    StartCoroutine(AttackRoutine(target, dirX));
                 }
                 else
                 {
@@ -96,7 +97,7 @@ namespace DaniGame.Enemies
             }
         }
 
-        private IEnumerator AttackRoutine(float dirX)
+        private IEnumerator AttackRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             attackTimer = attackCooldown;
@@ -110,17 +111,13 @@ namespace DaniGame.Enemies
             yield return new WaitForSeconds(0.28f);
 
             // Hit check
-            if (!IsDead && playerTransform != null)
+            if (!IsDead && target != null)
             {
-                float currentDist = Vector2.Distance(transform.position, playerTransform.position);
+                float currentDist = Vector2.Distance(transform.position, target.position);
                 if (currentDist <= attackRange + 0.6f)
                 {
-                    var pStats = playerTransform.GetComponent<PlayerStats>();
-                    if (pStats != null)
-                    {
-                        Vector2 knockback = new Vector2(dirX * 6f, 3f);
-                        pStats.TakeDamage(currentDamage, knockback);
-                    }
+                    Vector2 knockback = new Vector2(dirX * 6f, 3f);
+                    DealDamageToTarget(target, currentDamage, knockback);
                 }
             }
 

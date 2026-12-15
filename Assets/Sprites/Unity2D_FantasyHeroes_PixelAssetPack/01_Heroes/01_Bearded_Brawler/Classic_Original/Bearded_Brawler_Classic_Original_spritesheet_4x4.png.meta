@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: ee29f8a21ee134745a781ea56a2100c3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7608364365663473314
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_0
+  - first:
+      213: 700430000793368930
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_1
+  - first:
+      213: 3585153577359283956
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_2
+  - first:
+      213: -2512498680414518935
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_3
+  - first:
+      213: -4343355848166163446
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_4
+  - first:
+      213: 1386856972904009828
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_5
+  - first:
+      213: 6234646434815691729
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_6
+  - first:
+      213: -4042466310088182769
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_7
+  - first:
+      213: 898162333620507742
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_8
+  - first:
+      213: 8699690518396383105
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_9
+  - first:
+      213: 6130794019852907830
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_10
+  - first:
+      213: 3185060645014455237
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_11
+  - first:
+      213: 6157944783876829719
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_12
+  - first:
+      213: 511219120502386341
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_13
+  - first:
+      213: 2580622119935778019
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_14
+  - first:
+      213: -2366730712274642827
+    second: Bearded_Brawler_Classic_Original_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 387
+        width: 58
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5173e69be8a96690800000000000000
+      internalID: -7608364365663473314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 387
+        width: 60
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269b05bef5d68b900800000000000000
+      internalID: 700430000793368930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 387
+        width: 58
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f698b30f2601c130800000000000000
+      internalID: 3585153577359283956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 387
+        width: 58
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961414f03cfc12dd0800000000000000
+      internalID: -2512498680414518935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 259
+        width: 76
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cb0f04edc49b3c0800000000000000
+      internalID: -4343355848166163446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 259
+        width: 54
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4609738a11b1f3310800000000000000
+      internalID: 1386856972904009828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 259
+        width: 70
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db485f56e9e58650800000000000000
+      internalID: 6234646434815691729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 259
+        width: 70
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04b5b21f4646e7c0800000000000000
+      internalID: -4042466310088182769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 131
+        width: 91
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54161e32e9e67c00800000000000000
+      internalID: 898162333620507742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 131
+        width: 112
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fa9dcfe628bb870800000000000000
+      internalID: 8699690518396383105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 131
+        width: 108
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635fb60cda4f41550800000000000000
+      internalID: 6130794019852907830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 99
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c3c92e08cb933c20800000000000000
+      internalID: 3185060645014455237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3
+        width: 83
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 712b27d972a657550800000000000000
+      internalID: 6157944783876829719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 105
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aeaeefd417381700800000000000000
+      internalID: 511219120502386341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 3
+        width: 116
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec9946352630d320800000000000000
+      internalID: 2580622119935778019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bearded_Brawler_Classic_Original_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578dcd7e4fea72fd0800000000000000
+      internalID: -2366730712274642827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_0: -7608364365663473314
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_1: 700430000793368930
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_10: 6130794019852907830
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_11: 3185060645014455237
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_12: 6157944783876829719
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_13: 511219120502386341
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_14: 2580622119935778019
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_15: -2366730712274642827
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_2: 3585153577359283956
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_3: -2512498680414518935
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_4: -4343355848166163446
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_5: 1386856972904009828
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_6: 6234646434815691729
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_7: -4042466310088182769
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_8: 898162333620507742
+      Bearded_Brawler_Classic_Original_spritesheet_4x4_9: 8699690518396383105
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 28a94970046eeb648b8526d642d0d53d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3063262756278101870
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_0
+  - first:
+      213: -6309498623141265259
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_1
+  - first:
+      213: 568093129748948658
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_2
+  - first:
+      213: -1172055556115851795
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_3
+  - first:
+      213: 6604973679567603757
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_4
+  - first:
+      213: 99907469948139421
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_5
+  - first:
+      213: -7054275709356357637
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_6
+  - first:
+      213: -2033743872986072730
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_7
+  - first:
+      213: -6400129202246246056
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_8
+  - first:
+      213: 8076969434030514108
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_9
+  - first:
+      213: -1151439677412725798
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_10
+  - first:
+      213: 4735084831804569834
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_11
+  - first:
+      213: -934297906279314340
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_12
+  - first:
+      213: 2253082867072888077
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_13
+  - first:
+      213: -145828975751320094
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_14
+  - first:
+      213: 21595878928419030
+    second: RedSkullBull_Crimson_Original_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 387
+        width: 100
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2981c56c0ca1d75d0800000000000000
+      internalID: -3063262756278101870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 387
+        width: 106
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59049d07e682078a0800000000000000
+      internalID: -6309498623141265259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 387
+        width: 108
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6a60e01b542e700800000000000000
+      internalID: 568093129748948658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 387
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de511b87ea50cbfe0800000000000000
+      internalID: -1172055556115851795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 259
+        width: 112
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d288e61219499ab50800000000000000
+      internalID: 6604973679567603757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 259
+        width: 114
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97baa88051f26100800000000000000
+      internalID: 99907469948139421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 259
+        width: 120
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7c5241e9d2a1e90800000000000000
+      internalID: -7054275709356357637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 259
+        width: 116
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669b98609b0b6c3e0800000000000000
+      internalID: -2033743872986072730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 131
+        width: 114
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 851228f566c2e27a0800000000000000
+      internalID: -6400129202246246056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 122
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf931918e8271070800000000000000
+      internalID: 8076969434030514108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 131
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb2687c6b34500f0800000000000000
+      internalID: -1151439677412725798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 131
+        width: 106
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae83d05219666b140800000000000000
+      internalID: 4735084831804569834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5c84dd1105b803f0800000000000000
+      internalID: -934297906279314340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 3
+        width: 118
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0de5652eee844f10800000000000000
+      internalID: 2253082867072888077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 3
+        width: 118
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed2266b159e9fdf0800000000000000
+      internalID: -145828975751320094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Crimson_Original_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 3
+        width: 120
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d804246659bc4000800000000000000
+      internalID: 21595878928419030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RedSkullBull_Crimson_Original_spritesheet_4x4_0: -3063262756278101870
+      RedSkullBull_Crimson_Original_spritesheet_4x4_1: -6309498623141265259
+      RedSkullBull_Crimson_Original_spritesheet_4x4_10: -1151439677412725798
+      RedSkullBull_Crimson_Original_spritesheet_4x4_11: 4735084831804569834
+      RedSkullBull_Crimson_Original_spritesheet_4x4_12: -934297906279314340
+      RedSkullBull_Crimson_Original_spritesheet_4x4_13: 2253082867072888077
+      RedSkullBull_Crimson_Original_spritesheet_4x4_14: -145828975751320094
+      RedSkullBull_Crimson_Original_spritesheet_4x4_15: 21595878928419030
+      RedSkullBull_Crimson_Original_spritesheet_4x4_2: 568093129748948658
+      RedSkullBull_Crimson_Original_spritesheet_4x4_3: -1172055556115851795
+      RedSkullBull_Crimson_Original_spritesheet_4x4_4: 6604973679567603757
+      RedSkullBull_Crimson_Original_spritesheet_4x4_5: 99907469948139421
+      RedSkullBull_Crimson_Original_spritesheet_4x4_6: -7054275709356357637
+      RedSkullBull_Crimson_Original_spritesheet_4x4_7: -2033743872986072730
+      RedSkullBull_Crimson_Original_spritesheet_4x4_8: -6400129202246246056
+      RedSkullBull_Crimson_Original_spritesheet_4x4_9: 8076969434030514108
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

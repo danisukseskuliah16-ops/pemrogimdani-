@@ -36,8 +36,11 @@ namespace DaniGame.Setup
             SetupGround();
             SetupPlayer();
             SetupEnemies();
+            SetupStage2Monsters();
+            SetupCompanions();
             SetupAmbientBirds();
             SetupShops();
+            EnsureStageGateAndBounds();
             SetupCamera();
         }
 
@@ -50,6 +53,7 @@ namespace DaniGame.Setup
             if (gm.GetComponent<WaveManager>() == null) gm.AddComponent<WaveManager>();
             if (gm.GetComponent<ShopManager>() == null) gm.AddComponent<ShopManager>();
             if (gm.GetComponent<FloatingTextManager>() == null) gm.AddComponent<FloatingTextManager>();
+            if (gm.GetComponent<TeamManager>() == null) gm.AddComponent<TeamManager>();
         }
 
         private void SetupGround()
@@ -113,11 +117,12 @@ namespace DaniGame.Setup
             if (anim == null) anim = playerObj.AddComponent<FrameAnimation2D>();
 
 #if UNITY_EDITOR
-            if (!anim.HasClip("attack1"))
+            if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack1"))
             {
                 LoadKnightClipsRuntime(anim);
             }
 #endif
+            EnsureRendererSprite(playerObj, anim, "idle", "walk");
 
             if (playerObj.GetComponent<PlayerStats>() == null) playerObj.AddComponent<PlayerStats>();
             if (playerObj.GetComponent<PlayerController>() == null) playerObj.AddComponent<PlayerController>();
@@ -150,27 +155,29 @@ namespace DaniGame.Setup
 
                 var col = slime.GetComponent<BoxCollider2D>();
                 if (col == null) col = slime.AddComponent<BoxCollider2D>();
-                col.size = new Vector2(1.2f, 0.9f);
-                col.offset = new Vector2(0f, -0.1f);
+                col.size = new Vector2(1.1f, 0.9f);
+                col.offset = new Vector2(0f, -0.32f);
 
                 var anim = slime.GetComponent<FrameAnimation2D>();
                 if (anim == null) anim = slime.AddComponent<FrameAnimation2D>();
 
 #if UNITY_EDITOR
-                if (!anim.HasClip("attack") && !anim.HasClip("attack1"))
+                if (!anim.HasValidClip("idle") || (!anim.HasValidClip("attack") && !anim.HasValidClip("attack1")))
                 {
                     LoadSlimeClipsRuntime(anim);
                 }
 #endif
+                EnsureRendererSprite(slime, anim, "idle", "walk_right");
 
                 if (slime.GetComponent<FlameSlimeAI>() == null) slime.AddComponent<FlameSlimeAI>();
+                GroundSnapUtility.SnapColliderAndTransformToGround(slime);
             }
 
-            // Enemy 2: Kobold Warrior (height 4.0 units, feet at -2.0)
+            // Enemy 2: Kobold Warrior (height 4.0 units, 5px bottom pad -> feet at -1.69)
             var e2 = GameObject.Find("enemy2");
             if (e2 != null)
             {
-                SetupEnemyObject(e2, typeof(KoboldWarriorAI), new Vector2(1.0f, 3.6f), -0.15f, "Kobold");
+                SetupEnemyObject(e2, typeof(KoboldWarriorAI), new Vector2(1.0f, 3.1f), -0.10f, "Kobold");
             }
 
             // Enemy 3: Yellow Skeleton (imposing gold elite, 1.3x scale)
@@ -205,11 +212,12 @@ namespace DaniGame.Setup
                 if (anim == null) anim = bat.AddComponent<FrameAnimation2D>();
 
 #if UNITY_EDITOR
-                if (!anim.HasClip("attack1"))
+                if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack1"))
                 {
                     LoadBatClipsRuntime(anim);
                 }
 #endif
+                EnsureRendererSprite(bat, anim, "idle", "fly");
 
                 if (bat.GetComponent<ShadowBatAI>() == null) bat.AddComponent<ShadowBatAI>();
             }
@@ -236,10 +244,15 @@ namespace DaniGame.Setup
                 if (anim == null) anim = boss.AddComponent<FrameAnimation2D>();
 
 #if UNITY_EDITOR
-                LoadDragonClipsRuntime(anim);
+                if (!anim.HasValidClip("idle") || !anim.HasValidClip("fire_breath"))
+                {
+                    LoadDragonClipsRuntime(anim);
+                }
 #endif
+                EnsureRendererSprite(boss, anim, "idle", "walk");
 
                 if (boss.GetComponent<DragonBossAI>() == null) boss.AddComponent<DragonBossAI>();
+                GroundSnapUtility.SnapColliderAndTransformToGround(boss);
             }
         }
 
@@ -259,15 +272,17 @@ namespace DaniGame.Setup
             if (anim == null) anim = obj.AddComponent<FrameAnimation2D>();
 
 #if UNITY_EDITOR
-            if (!anim.HasClip("attack1"))
+            if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack1"))
             {
                 if (variant == "Kobold") LoadKoboldClipsRuntime(anim);
                 else LoadSkeletonClipsRuntime(anim, variant);
             }
 #endif
+            EnsureRendererSprite(obj, anim, "idle", variant == "Kobold" ? "run" : "walk");
 
             EnemyBase enemy = obj.GetComponent(aiType) as EnemyBase;
             if (enemy == null) enemy = obj.AddComponent(aiType) as EnemyBase;
+            GroundSnapUtility.SnapColliderAndTransformToGround(obj);
 
             return enemy;
         }
@@ -278,7 +293,19 @@ namespace DaniGame.Setup
             if (s0 != null) SetupShopObject(s0, 8.5f, "Toko Pemula & Checkpoint");
 
             var s0_1 = GameObject.Find("rumah checkpoint (1)");
-            if (s0_1 != null) SetupShopObject(s0_1, 8.5f, "Toko Akhir & Sanctuary");
+            if (s0_1 != null) SetupShopObject(s0_1, 8.5f, "Toko Gerbang Mistik & Checkpoint");
+
+            var s2_mid = GameObject.Find("rumah checkpoint_stage2_mid");
+            if (s2_mid != null) SetupShopObject(s2_mid, 8.5f, "Pos Hutan Mistik & Checkpoint");
+
+            var s2_boss = GameObject.Find("rumah checkpoint_stage2_boss");
+            if (s2_boss != null) SetupShopObject(s2_boss, 8.5f, "Sanctuary Kuil Petir & Checkpoint");
+
+            var s3_start = GameObject.Find("rumah checkpoint_stage3_start");
+            if (s3_start != null) SetupShopObject(s3_start, 8.5f, "Pos Ngarai Obsidian & Checkpoint");
+
+            var s3_boss = GameObject.Find("rumah checkpoint_stage3_boss");
+            if (s3_boss != null) SetupShopObject(s3_boss, 8.5f, "Kuil Raja Obsidian & Checkpoint");
 
             var s1 = GameObject.Find("shop1");
             if (s1 != null) SetupShopObject(s1, 6.5f, "Toko Hutan Tengah");
@@ -323,8 +350,16 @@ namespace DaniGame.Setup
 
         private void SetupAmbientBirds()
         {
-            string[] birdNames = { "bird stage 1.1", "bird stage 1.2", "bird stage 2.1", "bird stage 2.2" };
-            string[] creatureDirs = { "05_jungle_archaeopteryx", "04_amber_pteranodon", "03_thunder_phoenix", "01_crimson_falcon" };
+            string[] birdNames = {
+                "bird stage 1.1", "bird stage 1.2", "bird stage 2.1", "bird stage 2.2",
+                "bird stage2_raven_1", "bird stage2_ptera_1", "bird stage2_raven_2",
+                "bird stage3_quetzal_1", "bird stage3_ptera_1", "bird stage3_skull_1"
+            };
+            string[] creatureDirs = {
+                "05_jungle_archaeopteryx", "04_amber_pteranodon", "03_thunder_phoenix", "01_crimson_falcon",
+                "02_shadow_raven", "08_cursed_soul_ptera", "02_shadow_raven",
+                "06_magma_quetzalcoatlus", "07_bone_pterodactyl", "09_fossil_dragon_skull"
+            };
 
             for (int i = 0; i < birdNames.Length; i++)
             {
@@ -343,11 +378,12 @@ namespace DaniGame.Setup
                 if (anim == null) anim = birdObj.AddComponent<FrameAnimation2D>();
 
 #if UNITY_EDITOR
-                if (!anim.HasClip("fly_left") && !anim.HasClip("fly"))
+                if (!anim.HasValidClip("fly_left") && !anim.HasValidClip("fly"))
                 {
                     LoadBirdClipsRuntime(anim, creatureDirs[i]);
                 }
 #endif
+                EnsureRendererSprite(birdObj, anim, "fly_right", "fly");
 
                 if (birdObj.GetComponent<DaniGame.Ambient.AmbientBird>() == null)
                 {
@@ -356,7 +392,242 @@ namespace DaniGame.Setup
             }
         }
 
+        private void SetupStage2Monsters()
+        {
+            if (GameObject.Find("[Stage1_Enhancements]") != null)
+            {
+                var bg1 = GameObject.Find("bg1");
+                if (bg1 != null) bg1.SetActive(false);
+            }
+
+            var mysticMonsters = FindObjectsByType<MysticMonsterAI>();
+            foreach (var monster in mysticMonsters)
+            {
+                var anim = monster.GetComponent<FrameAnimation2D>();
+                if (anim == null) anim = monster.gameObject.AddComponent<FrameAnimation2D>();
+
 #if UNITY_EDITOR
+                if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack"))
+                {
+                    var kind = MysticMonsterAI.GetPackKind(monster.Archetype);
+                    string folder = MysticMonsterAI.GetFolderName(monster.Archetype);
+                    if (kind == MonsterPackKind.Bone48)
+                    {
+                        LoadBoneMonsterClipsRuntime(anim, folder);
+                    }
+                    else if (kind == MonsterPackKind.Volcanic128)
+                    {
+                        LoadVolcanicMonsterClipsRuntime(anim, folder, MysticMonsterAI.GetVolcanicPrefix(monster.Archetype));
+                    }
+                    else
+                    {
+                        LoadPixelMonsterClipsRuntime(anim, folder);
+                    }
+                }
+#endif
+                EnsureRendererSprite(monster.gameObject, anim, "idle", "walk_right");
+                GroundSnapUtility.SnapColliderAndTransformToGround(monster.gameObject);
+            }
+
+            var drake = FindAnyObjectByType<ThunderDrakeBossAI>();
+            if (drake != null)
+            {
+                var anim = drake.GetComponent<FrameAnimation2D>();
+                if (anim == null) anim = drake.gameObject.AddComponent<FrameAnimation2D>();
+
+#if UNITY_EDITOR
+                if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack"))
+                {
+                    LoadPixelMonsterClipsRuntime(anim, "08_thunder_drake");
+                }
+#endif
+                EnsureRendererSprite(drake.gameObject, anim, "idle", "walk_right");
+                GroundSnapUtility.SnapColliderAndTransformToGround(drake.gameObject);
+            }
+
+            var overlord = FindAnyObjectByType<AbyssalOverlordBossAI>();
+            if (overlord != null)
+            {
+                var anim = overlord.GetComponent<FrameAnimation2D>();
+                if (anim == null) anim = overlord.gameObject.AddComponent<FrameAnimation2D>();
+
+#if UNITY_EDITOR
+                if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack"))
+                {
+                    LoadVolcanicMonsterClipsRuntime(anim, "01_RedSkullBull/Molten_Gold", "RedSkullBull_Molten_Gold");
+                }
+#endif
+                EnsureRendererSprite(overlord.gameObject, anim, "idle", "walk_right");
+                GroundSnapUtility.SnapColliderAndTransformToGround(overlord.gameObject);
+            }
+        }
+
+        private void SetupCompanions()
+        {
+            var companions = FindObjectsByType<CompanionAI>(FindObjectsSortMode.None);
+            foreach (var c in companions)
+            {
+                if (c == null) continue;
+                float recScale = CompanionAI.GetRecommendedScaleForHero(c.CompanionId, Mathf.Abs(c.transform.localScale.x));
+                if (Mathf.Abs(Mathf.Abs(c.transform.localScale.x) - recScale) > 0.02f)
+                {
+                    float signX = c.transform.localScale.x < 0f ? -1f : 1f;
+                    c.transform.localScale = new Vector3(signX * recScale, recScale, 1f);
+                }
+
+                var anim = c.GetComponent<FrameAnimation2D>();
+                if (anim == null) anim = c.gameObject.AddComponent<FrameAnimation2D>();
+#if UNITY_EDITOR
+                if (!anim.HasValidClip("idle") || !anim.HasValidClip("attack"))
+                {
+                    LoadHeroClipsRuntime(anim, c.HeroFolder, c.HeroVariant);
+                }
+#endif
+                EnsureRendererSprite(c.gameObject, anim, "idle", "walk_right");
+                GroundSnapUtility.SnapColliderAndTransformToGround(c.gameObject, 0.055f, GroundSnapUtility.GroundTopY);
+                c.SyncPhysicsExclusions();
+            }
+        }
+
+        private static void EnsureRendererSprite(GameObject go, FrameAnimation2D anim, string primaryClip, string fallbackClip = null)
+        {
+            if (go == null || anim == null) return;
+            var sr = go.GetComponent<SpriteRenderer>();
+            if (sr == null) return;
+            anim.RebuildDictionary();
+            if (sr.sprite == null)
+            {
+                Sprite sp = anim.GetClipFirstSprite(primaryClip);
+                if (sp == null && !string.IsNullOrEmpty(fallbackClip)) sp = anim.GetClipFirstSprite(fallbackClip);
+                if (sp != null) sr.sprite = sp;
+            }
+        }
+
+        private void EnsureStageGateAndBounds()
+        {
+            var gates = FindObjectsByType<StageGate>(FindObjectsSortMode.None);
+            StageGate gate2 = null;
+            StageGate gate3 = null;
+            foreach (var g in gates)
+            {
+                if (g.GateMode == StageGateMode.CrystalsForStage2) gate2 = g;
+                else if (g.GateMode == StageGateMode.Stage2BossForStage3) gate3 = g;
+            }
+
+            if (gate2 == null)
+            {
+                var gateObj = new GameObject("Stage2_CrystalGate");
+                gateObj.transform.position = new Vector3(WaveManager.STAGE_2_BOUNDARY_X, -3.80f, 0f);
+                gate2 = gateObj.AddComponent<StageGate>();
+                gate2.SetGateMode(StageGateMode.CrystalsForStage2);
+            }
+
+            if (gate3 == null)
+            {
+                var gateObj3 = new GameObject("Stage3_ThunderGate");
+                gateObj3.transform.position = new Vector3(WaveManager.STAGE_3_BOUNDARY_X, -3.80f, 0f);
+                gate3 = gateObj3.AddComponent<StageGate>();
+                gate3.SetGateMode(StageGateMode.Stage2BossForStage3);
+            }
+
+            var bounds = GameObject.Find("[WorldBounds]");
+            if (bounds == null)
+            {
+                bounds = new GameObject("[WorldBounds]");
+                CreateBoundaryWall(bounds.transform, "LeftWall", -12f);
+                CreateBoundaryWall(bounds.transform, "RightWall", 935f);
+            }
+            else
+            {
+                var rightWall = bounds.transform.Find("RightWall");
+                if (rightWall != null && rightWall.position.x < 920f)
+                {
+                    rightWall.position = new Vector3(935f, rightWall.position.y, 0f);
+                }
+            }
+        }
+
+        private static void CreateBoundaryWall(Transform parent, string wallName, float xPos)
+        {
+            var wall = new GameObject(wallName);
+            wall.transform.SetParent(parent, false);
+            wall.transform.position = new Vector3(xPos, 4f, 0f);
+            var col = wall.AddComponent<BoxCollider2D>();
+            col.size = new Vector2(2f, 24f);
+        }
+
+#if UNITY_EDITOR
+        private static void LoadPixelMonsterClipsRuntime(FrameAnimation2D anim, string monsterFolder)
+        {
+            string root = $"Assets/Sprites/pixel_art_monsters_2d_pack/pixel_art_monsters_2d_pack/monsters/{monsterFolder}/frames_32x32_native";
+            AddFolder(anim, "idle", $"{root}/idle", 10f, true);
+            AddFolder(anim, "walk", $"{root}/walk_right", 12f, true);
+            AddFolder(anim, "walk_left", $"{root}/walk_left", 12f, true);
+            AddFolder(anim, "walk_right", $"{root}/walk_right", 12f, true);
+            AddFolder(anim, "fly", $"{root}/walk_right", 12f, true);
+            AddFolder(anim, "attack", $"{root}/attack", 12f, false);
+            AddFolder(anim, "attack1", $"{root}/attack", 12f, false);
+            AddFolder(anim, "skill", $"{root}/skill", 12f, false);
+            AddFolder(anim, "hurt", $"{root}/hurt", 10f, false);
+            AddFolder(anim, "die", $"{root}/death", 10f, false);
+            anim.RebuildDictionary();
+        }
+        private static void LoadVolcanicMonsterClipsRuntime(FrameAnimation2D anim, string subPath, string prefix)
+        {
+            string dir = $"Assets/Sprites/Unity2D_VolcanicMonsters_PixelAssetPack/01_Enemies/{subPath}/frames";
+            AddMatchedFramesRuntime(anim, "idle", dir, $"{prefix}_idle_", 8f, true);
+            AddMatchedFramesRuntime(anim, "walk", dir, $"{prefix}_walk_", 10f, true);
+            AddMatchedFramesRuntime(anim, "walk_right", dir, $"{prefix}_walk_", 10f, true);
+            AddMatchedFramesRuntime(anim, "attack", dir, $"{prefix}_attack_", 12f, false);
+            AddMatchedFramesRuntime(anim, "attack1", dir, $"{prefix}_attack_", 12f, false);
+            AddMatchedFramesRuntime(anim, "skill", dir, $"{prefix}_attack_", 12f, false);
+            AddMatchedFramesRuntime(anim, "die", dir, $"{prefix}_death_", 9f, false);
+            anim.RebuildDictionary();
+        }
+
+        private static void LoadHeroClipsRuntime(FrameAnimation2D anim, string heroFolder, string variant)
+        {
+            string shortHero = heroFolder.Length > 3 && heroFolder[2] == '_' ? heroFolder.Substring(3) : heroFolder;
+            string prefix = $"{shortHero}_{variant}";
+            string dir = $"Assets/Sprites/Unity2D_FantasyHeroes_PixelAssetPack/01_Heroes/{heroFolder}/{variant}/frames";
+            AddMatchedFramesRuntime(anim, "idle", dir, $"{prefix}_idle_", 8f, true);
+            AddMatchedFramesRuntime(anim, "walk", dir, $"{prefix}_walk_", 11f, true);
+            AddMatchedFramesRuntime(anim, "walk_right", dir, $"{prefix}_walk_", 11f, true);
+            AddMatchedFramesRuntime(anim, "attack", dir, $"{prefix}_attack_", 13f, false);
+            AddMatchedFramesRuntime(anim, "attack1", dir, $"{prefix}_attack_", 13f, false);
+            AddMatchedFramesRuntime(anim, "death", dir, $"{prefix}_death_", 9f, false);
+            anim.RebuildDictionary();
+        }
+
+        private static void AddMatchedFramesRuntime(FrameAnimation2D anim, string clipName, string folderPath, string prefix, float fps, bool loop)
+        {
+            if (!Directory.Exists(folderPath)) return;
+            var files = Directory.GetFiles(folderPath, $"{prefix}*.png", SearchOption.TopDirectoryOnly).OrderBy(f => f).ToArray();
+            List<Sprite> list = new List<Sprite>();
+            foreach (var f in files)
+            {
+                string norm = f.Replace("\\", "/");
+                var sp = AssetDatabase.LoadAssetAtPath<Sprite>(norm);
+                if (sp == null) sp = AssetDatabase.LoadAllAssetsAtPath(norm).OfType<Sprite>().FirstOrDefault();
+                if (sp != null) list.Add(sp);
+            }
+            if (list.Count > 0) anim.AddClip(clipName, list.ToArray(), fps, loop);
+        }
+
+        private static void LoadBoneMonsterClipsRuntime(FrameAnimation2D anim, string monsterFolder)
+        {
+            string root = $"Assets/Sprites/bone_monsters_2d_pack/bone_monsters_2d_pack/monsters/{monsterFolder}/frames_48x48_native";
+            AddFolder(anim, "idle", $"{root}/idle_right", 10f, true);
+            AddFolder(anim, "walk", $"{root}/walk_right", 12f, true);
+            AddFolder(anim, "walk_left", $"{root}/walk_left", 12f, true);
+            AddFolder(anim, "walk_right", $"{root}/walk_right", 12f, true);
+            AddFolder(anim, "attack", $"{root}/attack_right", 12f, false);
+            AddFolder(anim, "attack1", $"{root}/attack_right", 12f, false);
+            AddFolder(anim, "skill", $"{root}/skill_right", 12f, false);
+            AddFolder(anim, "die", $"{root}/death_right", 10f, false);
+            anim.RebuildDictionary();
+        }
+
         private static void LoadKnightClipsRuntime(FrameAnimation2D anim)
         {
             string basePath = "Assets/Sprites/FREE_Knight 2D Pixel Art v1.2/FREE_Knight 2D Pixel Art v1.2/Sprites";

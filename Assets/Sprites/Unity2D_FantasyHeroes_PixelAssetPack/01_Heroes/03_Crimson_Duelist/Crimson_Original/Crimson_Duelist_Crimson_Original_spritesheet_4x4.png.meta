@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 78e2ff6f8909f4d42bca612906aa29d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5024590344074844009
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_0
+  - first:
+      213: -4580828704636048849
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_1
+  - first:
+      213: -1572561979717823133
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_2
+  - first:
+      213: 8697075607882097559
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_3
+  - first:
+      213: 2666915258762010271
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_4
+  - first:
+      213: -6177646519443755894
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_5
+  - first:
+      213: -5505083827024513648
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_6
+  - first:
+      213: 5315474771098161980
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_7
+  - first:
+      213: 4121712449372100566
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_8
+  - first:
+      213: 8262950367483924562
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_9
+  - first:
+      213: 6121554730464524562
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_10
+  - first:
+      213: 7758644801077595148
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_11
+  - first:
+      213: 391943624212768819
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_12
+  - first:
+      213: 8941543543834032139
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_13
+  - first:
+      213: -8839697987971287057
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_14
+  - first:
+      213: 5378952829819184453
+    second: Crimson_Duelist_Crimson_Original_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 387
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9675078eb4eeab540800000000000000
+      internalID: 5024590344074844009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 387
+        width: 73
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2a614b3090ad60c0800000000000000
+      internalID: -4580828704636048849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 387
+        width: 73
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36552a316332d2ae0800000000000000
+      internalID: -1572561979717823133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 387
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793e680bf2832b870800000000000000
+      internalID: 8697075607882097559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9e14944c49c20520800000000000000
+      internalID: 2666915258762010271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c60ac9837944aa0800000000000000
+      internalID: -6177646519443755894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095b47f2d630a93b0800000000000000
+      internalID: -5505083827024513648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 259
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c335bd7442c54c940800000000000000
+      internalID: 5315474771098161980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 131
+        width: 89
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7112b82a3433930800000000000000
+      internalID: 4121712449372100566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 122
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250109a8495eba270800000000000000
+      internalID: 8262950367483924562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 131
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 219337e089124f450800000000000000
+      internalID: 6121554730464524562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 131
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c49aae65e3cab60800000000000000
+      internalID: 7758644801077595148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 3
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3386e2d46a6707500800000000000000
+      internalID: 391943624212768819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 3
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b083ae19a7eb61c70800000000000000
+      internalID: 8941543543834032139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 3
+        width: 89
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe77c31c385135580800000000000000
+      internalID: -8839697987971287057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Crimson_Original_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 3
+        width: 106
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54564fc8911e5aa40800000000000000
+      internalID: 5378952829819184453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_0: 5024590344074844009
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_1: -4580828704636048849
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_10: 6121554730464524562
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_11: 7758644801077595148
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_12: 391943624212768819
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_13: 8941543543834032139
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_14: -8839697987971287057
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_15: 5378952829819184453
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_2: -1572561979717823133
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_3: 8697075607882097559
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_4: 2666915258762010271
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_5: -6177646519443755894
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_6: -5505083827024513648
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_7: 5315474771098161980
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_8: 4121712449372100566
+      Crimson_Duelist_Crimson_Original_spritesheet_4x4_9: 8262950367483924562
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -39,6 +39,12 @@ namespace DaniGame.UI
                 return;
             }
             Instance = this;
+            activeTexts.Clear();
+        }
+
+        public static void ClearAll()
+        {
+            activeTexts.Clear();
         }
 
         public static void ShowText(string text, Vector3 worldPos, Color color, float duration = 1.0f)

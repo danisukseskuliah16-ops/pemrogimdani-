@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 3f128170e4b95e14fafbab0205787b69
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -665237892448607136
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_0
+  - first:
+      213: -7165945726943475834
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_1
+  - first:
+      213: -5398677344232646156
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_2
+  - first:
+      213: -3028789977325139355
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_3
+  - first:
+      213: -1736861591710254757
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_4
+  - first:
+      213: 8732798277998956414
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_5
+  - first:
+      213: 5865967265861580779
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_6
+  - first:
+      213: 9085665534248193157
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_7
+  - first:
+      213: 8669393682112871918
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_8
+  - first:
+      213: 3999516800943816745
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_9
+  - first:
+      213: 8641199863007944546
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_10
+  - first:
+      213: 8521000163762922847
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_11
+  - first:
+      213: -328851903132000985
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_12
+  - first:
+      213: -6774477133509819252
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_13
+  - first:
+      213: 6610734723812527623
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_14
+  - first:
+      213: 2780675753693952618
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_15
+  - first:
+      213: 4213115139691059856
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_16
+  - first:
+      213: 3585811166845108215
+    second: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 387
+        width: 71
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 064a87159a994c6f0800000000000000
+      internalID: -665237892448607136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 387
+        width: 67
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6874ec104527d8c90800000000000000
+      internalID: -7165945726943475834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 387
+        width: 61
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f950101f8b0415b0800000000000000
+      internalID: -5398677344232646156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 387
+        width: 71
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a8546109397f5d0800000000000000
+      internalID: -3028789977325139355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 259
+        width: 77
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59371aa59d65e7e0800000000000000
+      internalID: -1736861591710254757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 259
+        width: 53
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f4547f3c1213970800000000000000
+      internalID: 8732798277998956414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 259
+        width: 77
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7bfb9262a186150800000000000000
+      internalID: 5865967265861580779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 259
+        width: 53
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c8fdc5aa4c61e70800000000000000
+      internalID: 9085665534248193157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 131
+        width: 91
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed7a581f9fdf4870800000000000000
+      internalID: 8669393682112871918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 131
+        width: 104
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92086711753218730800000000000000
+      internalID: 3999516800943816745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 131
+        width: 122
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f1ebb0e75bbe770800000000000000
+      internalID: 8641199863007944546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 131
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f556224b08ca04670800000000000000
+      internalID: 8521000163762922847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 3
+        width: 91
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d1b1abfeeaf6bf0800000000000000
+      internalID: -328851903132000985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 87
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84042690f83cf1a0800000000000000
+      internalID: -6774477133509819252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3
+        width: 112
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e8f25c43c0ebb50800000000000000
+      internalID: 6610734723812527623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 74
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a38768dd1f69620800000000000000
+      internalID: 2780675753693952618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 54
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a1b13c5edf77a30800000000000000
+      internalID: 4213115139691059856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff7e6ff14c53c130800000000000000
+      internalID: 3585811166845108215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_0: -665237892448607136
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_1: -7165945726943475834
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_10: 8641199863007944546
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_11: 8521000163762922847
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_12: -328851903132000985
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_13: -6774477133509819252
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_14: 6610734723812527623
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_15: 2780675753693952618
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_16: 4213115139691059856
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_17: 3585811166845108215
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_2: -5398677344232646156
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_3: -3028789977325139355
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_4: -1736861591710254757
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_5: 8732798277998956414
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_6: 5865967265861580779
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_7: 9085665534248193157
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_8: 8669393682112871918
+      WhiteSkeleton_Volcanic_Ash_spritesheet_4x4_9: 3999516800943816745
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 3d8cf9003e003f34a97b418a9a032d3c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8558618227874180146
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_0
+  - first:
+      213: -3859077155675969691
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_1
+  - first:
+      213: 5273440507691090920
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_2
+  - first:
+      213: 1546803499455152232
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_3
+  - first:
+      213: -6146418752418662372
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_4
+  - first:
+      213: -6265639390786587847
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_5
+  - first:
+      213: -2001432775321899124
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_6
+  - first:
+      213: -614742071939355641
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_7
+  - first:
+      213: -2816015455206880395
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_8
+  - first:
+      213: 869345373766576292
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_9
+  - first:
+      213: -945219599365540844
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_10
+  - first:
+      213: -3424219484881841988
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_11
+  - first:
+      213: -6647104815015429590
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_12
+  - first:
+      213: 1451468219801184284
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_13
+  - first:
+      213: -7960270712490122447
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_14
+  - first:
+      213: -3041485305116742488
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_15
+  - first:
+      213: -6254003349211517307
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_16
+  - first:
+      213: 8461402374193746569
+    second: PinkSkullDemon_Venom_Teal_spritesheet_4x4_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 387
+        width: 85
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23caf98cee156c670800000000000000
+      internalID: 8558618227874180146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 387
+        width: 85
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567eb1fe5cdc17ac0800000000000000
+      internalID: -3859077155675969691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 387
+        width: 83
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e3451da3360f2940800000000000000
+      internalID: 5273440507691090920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 387
+        width: 85
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8600b526699577510800000000000000
+      internalID: 1546803499455152232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 259
+        width: 87
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c183945b5b883baa0800000000000000
+      internalID: -6146418752418662372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 259
+        width: 103
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 933787dbb2afb09a0800000000000000
+      internalID: -6265639390786587847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 259
+        width: 79
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8f2d11be7b7934e0800000000000000
+      internalID: -2001432775321899124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 259
+        width: 72
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c2195b75ff777f0800000000000000
+      internalID: -614742071939355641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 131
+        width: 97
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57b42660dd08be8d0800000000000000
+      internalID: -2816015455206880395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 131
+        width: 91
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a86c7ee209801c00800000000000000
+      internalID: 869345373766576292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 131
+        width: 116
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414741948c7e1e2f0800000000000000
+      internalID: -945219599365540844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 143
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb095a2558aba70d0800000000000000
+      internalID: -3424219484881841988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a773c736db0c3a0800000000000000
+      internalID: -6647104815015429590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c18a40cd7a6a42410800000000000000
+      internalID: 1451468219801184284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3
+        width: 105
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133a41a56ff678190800000000000000
+      internalID: -7960270712490122447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 3
+        width: 116
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac22feba397ac5d0800000000000000
+      internalID: -3041485305116742488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 3
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ee42ac6115539a0800000000000000
+      internalID: -6254003349211517307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PinkSkullDemon_Venom_Teal_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982177ff0a0fc6570800000000000000
+      internalID: 8461402374193746569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_0: 8558618227874180146
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_1: -3859077155675969691
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_10: -945219599365540844
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_11: -3424219484881841988
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_12: -6647104815015429590
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_13: 1451468219801184284
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_14: -7960270712490122447
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_15: -3041485305116742488
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_16: -6254003349211517307
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_17: 8461402374193746569
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_2: 5273440507691090920
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_3: 1546803499455152232
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_4: -6146418752418662372
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_5: -6265639390786587847
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_6: -2001432775321899124
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_7: -614742071939355641
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_8: -2816015455206880395
+      PinkSkullDemon_Venom_Teal_spritesheet_4x4_9: 869345373766576292
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

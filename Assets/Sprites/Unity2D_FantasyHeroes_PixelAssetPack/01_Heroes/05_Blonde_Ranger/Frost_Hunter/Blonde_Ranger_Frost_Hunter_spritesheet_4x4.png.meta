@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 11a062eae90ed65468798b690a3b487e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5757150415671626983
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_0
+  - first:
+      213: -1277231584405278125
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_1
+  - first:
+      213: -8867858692222410403
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_2
+  - first:
+      213: 3438215074629727381
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_3
+  - first:
+      213: 4393002788732811805
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_4
+  - first:
+      213: 6649903843572547090
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_5
+  - first:
+      213: -8909302519644231404
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_6
+  - first:
+      213: 5591036248613501967
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_7
+  - first:
+      213: 8098381041360493025
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_8
+  - first:
+      213: -1443146737639549536
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_9
+  - first:
+      213: -8415894664024959233
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_10
+  - first:
+      213: 781180893249664314
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_11
+  - first:
+      213: 4954256317842744319
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_12
+  - first:
+      213: 5140446947690182428
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_13
+  - first:
+      213: 6163606465025514767
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_14
+  - first:
+      213: -219372305476662326
+    second: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 387
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913766b133e7a10b0800000000000000
+      internalID: -5757150415671626983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 387
+        width: 87
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3523d9b14ac564ee0800000000000000
+      internalID: -1277231584405278125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 387
+        width: 79
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5129bbd0890fe480800000000000000
+      internalID: -8867858692222410403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 387
+        width: 79
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594b2b8d46ef6bf20800000000000000
+      internalID: 3438215074629727381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 259
+        width: 83
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1a38bfd2c417fc30800000000000000
+      internalID: 4393002788732811805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 259
+        width: 85
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e75a22054394c50800000000000000
+      internalID: 6649903843572547090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 259
+        width: 87
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 419ec18df8ccb5480800000000000000
+      internalID: -8909302519644231404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 259
+        width: 91
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cb0f478d9579d40800000000000000
+      internalID: 5591036248613501967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 131
+        width: 96
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9dc0a66aa336070800000000000000
+      internalID: 8098381041360493025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 131
+        width: 100
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a51b3030b9e8fbe0800000000000000
+      internalID: -1443146737639549536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 131
+        width: 118
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6dfa3746cb43b80800000000000000
+      internalID: -8415894664024959233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 131
+        width: 81
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35f77f22ef47da00800000000000000
+      internalID: 781180893249664314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 3
+        width: 98
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3604f4fdd01c440800000000000000
+      internalID: 4954256317842744319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 3
+        width: 96
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1770df7349865740800000000000000
+      internalID: 5140446947690182428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 3
+        width: 114
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d952b7c67898550800000000000000
+      internalID: 6163606465025514767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blonde_Ranger_Frost_Hunter_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb418aec02a4fcf0800000000000000
+      internalID: -219372305476662326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_0: -5757150415671626983
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_1: -1277231584405278125
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_10: -8415894664024959233
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_11: 781180893249664314
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_12: 4954256317842744319
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_13: 5140446947690182428
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_14: 6163606465025514767
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_15: -219372305476662326
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_2: -8867858692222410403
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_3: 3438215074629727381
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_4: 4393002788732811805
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_5: 6649903843572547090
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_6: -8909302519644231404
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_7: 5591036248613501967
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_8: 8098381041360493025
+      Blonde_Ranger_Frost_Hunter_spritesheet_4x4_9: -1443146737639549536
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

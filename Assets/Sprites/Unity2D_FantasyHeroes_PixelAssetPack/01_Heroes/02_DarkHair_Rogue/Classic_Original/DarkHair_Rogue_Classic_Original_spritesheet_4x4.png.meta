@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 345d07d646ae7e24782e04ac84345577
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 455000307063870513
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_0
+  - first:
+      213: 8667291776860303166
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_1
+  - first:
+      213: -5162102995600364877
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_2
+  - first:
+      213: 6245669488523007489
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_3
+  - first:
+      213: 7330185064206035004
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_4
+  - first:
+      213: 882985737693273843
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_5
+  - first:
+      213: -5742187024517684301
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_6
+  - first:
+      213: 551127628519635006
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_7
+  - first:
+      213: -7521331627320449356
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_8
+  - first:
+      213: 3480448816980305753
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_9
+  - first:
+      213: 3983116233561736080
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_10
+  - first:
+      213: -4100841783334788672
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_11
+  - first:
+      213: -8038688744248051634
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_12
+  - first:
+      213: -3472366079928438126
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_13
+  - first:
+      213: 6560515585835970495
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_14
+  - first:
+      213: -3997624983270934147
+    second: DarkHair_Rogue_Classic_Original_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 387
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1345c3b5e5c705600800000000000000
+      internalID: 455000307063870513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 387
+        width: 63
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f2c6423f7684870800000000000000
+      internalID: 8667291776860303166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 387
+        width: 57
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3baa24deca68c58b0800000000000000
+      internalID: -5162102995600364877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 387
+        width: 61
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106d8ef0f431da650800000000000000
+      internalID: 6245669488523007489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 259
+        width: 75
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38efd99a7c0ab560800000000000000
+      internalID: 7330185064206035004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 259
+        width: 61
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe91f4a9def04c00800000000000000
+      internalID: 882985737693273843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 259
+        width: 79
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b324c91357af40b0800000000000000
+      internalID: -5742187024517684301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 259
+        width: 81
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38f0db78aff5a700800000000000000
+      internalID: 551127628519635006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 131
+        width: 89
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b667a31cbcde9790800000000000000
+      internalID: -7521331627320449356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 131
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9572a0342c90d4030800000000000000
+      internalID: 3480448816980305753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 131
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0930a886c1fd64730800000000000000
+      internalID: 3983116233561736080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 131
+        width: 89
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c120401022e617c0800000000000000
+      internalID: -4100841783334788672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 3
+        width: 73
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48f92b8d27d07090800000000000000
+      internalID: -8038688744248051634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 87
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292ffbb927dafcfc0800000000000000
+      internalID: -3472366079928438126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbfaa2d8a22ab0b50800000000000000
+      internalID: 6560515585835970495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Classic_Original_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 3
+        width: 112
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d79b8ee02459588c0800000000000000
+      internalID: -3997624983270934147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_0: 455000307063870513
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_1: 8667291776860303166
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_10: 3983116233561736080
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_11: -4100841783334788672
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_12: -8038688744248051634
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_13: -3472366079928438126
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_14: 6560515585835970495
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_15: -3997624983270934147
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_2: -5162102995600364877
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_3: 6245669488523007489
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_4: 7330185064206035004
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_5: 882985737693273843
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_6: -5742187024517684301
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_7: 551127628519635006
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_8: -7521331627320449356
+      DarkHair_Rogue_Classic_Original_spritesheet_4x4_9: 3480448816980305753
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

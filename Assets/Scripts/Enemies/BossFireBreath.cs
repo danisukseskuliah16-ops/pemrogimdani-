@@ -49,6 +49,15 @@ namespace DaniGame.Enemies
                 Vector2 knockback = new Vector2(direction.x * 7f, 3.5f);
                 pStats.TakeDamage(damage, knockback);
                 Destroy(gameObject);
+                return;
+            }
+
+            var comp = collision.GetComponentInParent<CompanionAI>();
+            if (comp != null && comp.IsActiveForCombat)
+            {
+                Vector2 knockback = new Vector2(direction.x * 5f, 2.8f);
+                comp.TakeDamage(damage, knockback);
+                Destroy(gameObject);
             }
         }
 

@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: 28b02f485bdb27f42bf3345ae976c531
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -823441058694811852
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_0
+  - first:
+      213: 7921419235353945250
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_1
+  - first:
+      213: 7609137822266836310
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_2
+  - first:
+      213: 2032507550788058599
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_3
+  - first:
+      213: 2887060075392275272
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_4
+  - first:
+      213: -6201036428383923538
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_5
+  - first:
+      213: 6375246344799222967
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_6
+  - first:
+      213: 1510324467091758182
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_7
+  - first:
+      213: 8388743286091013262
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_8
+  - first:
+      213: -7924995280524593754
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_9
+  - first:
+      213: 1637872883594927668
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_10
+  - first:
+      213: 1631380546554326217
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_11
+  - first:
+      213: 4204549940522788848
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_12
+  - first:
+      213: -8062858271919962257
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_13
+  - first:
+      213: 3245009331150894616
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_14
+  - first:
+      213: -9220891588467599719
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_15
+  - first:
+      213: -4811806356682729484
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_16
+  - first:
+      213: 1167326779452824053
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_17
+  - first:
+      213: 7302656780766252400
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_18
+  - first:
+      213: -5540566259018198335
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_19
+  - first:
+      213: 827626171500904183
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_20
+  - first:
+      213: 2239034369404960668
+    second: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f260b48bc8294f0800000000000000
+      internalID: -823441058694811852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4e73833d88eed60800000000000000
+      internalID: 7921419235353945250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 655443fc886199960800000000000000
+      internalID: 7609137822266836310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed750849dae43c10800000000000000
+      internalID: 2032507550788058599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 259
+        width: 89
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84318fe97d5e01820800000000000000
+      internalID: 2887060075392275272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 259
+        width: 87
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea25bee093e71f9a0800000000000000
+      internalID: -6201036428383923538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 259
+        width: 87
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc7d59e5cc697850800000000000000
+      internalID: 6375246344799222967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 259
+        width: 87
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cd59cc910c5f410800000000000000
+      internalID: 1510324467091758182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 131
+        width: 90
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8cd56fb29dca6470800000000000000
+      internalID: 8388743286091013262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 131
+        width: 89
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53fa1e7c2c40290800000000000000
+      internalID: -7924995280524593754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 241
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e9be5b5b4eab610800000000000000
+      internalID: 1637872883594927668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 239
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc6ad2b6f3d3a610800000000000000
+      internalID: 1631380546554326217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 131
+        width: 112
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7204de4ef895a30800000000000000
+      internalID: 4204549940522788848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6704ebde19fa1090800000000000000
+      internalID: -8062858271919962257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 196
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 816b31c3bc6980d20800000000000000
+      internalID: 3245009331150894616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 188
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996500564ffc80080800000000000000
+      internalID: -9220891588467599719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f795f5dc97093db0800000000000000
+      internalID: -4811806356682729484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 3
+        width: 100
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9161a658d233010800000000000000
+      internalID: 1167326779452824053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 3
+        width: 63
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d8b26a6af385560800000000000000
+      internalID: 7302656780766252400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 13
+        width: 102
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c294b4b754fb13b0800000000000000
+      internalID: -5540566259018198335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 3
+        width: 108
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7feb0273e915c7b00800000000000000
+      internalID: 827626171500904183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 3
+        width: 114
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ff54465e5a21f10800000000000000
+      internalID: 2239034369404960668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_0: -823441058694811852
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_1: 7921419235353945250
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_10: 1637872883594927668
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_11: 1631380546554326217
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_12: 4204549940522788848
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_13: -8062858271919962257
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_14: 3245009331150894616
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_15: -9220891588467599719
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_16: -4811806356682729484
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_17: 1167326779452824053
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_18: 7302656780766252400
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_19: -5540566259018198335
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_2: 7609137822266836310
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_20: 827626171500904183
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_21: 2239034369404960668
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_3: 2032507550788058599
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_4: 2887060075392275272
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_5: -6201036428383923538
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_6: 6375246344799222967
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_7: 1510324467091758182
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_8: 8388743286091013262
+      Purple_Witch_Crimson_Pyromancer_spritesheet_4x4_9: -7924995280524593754
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

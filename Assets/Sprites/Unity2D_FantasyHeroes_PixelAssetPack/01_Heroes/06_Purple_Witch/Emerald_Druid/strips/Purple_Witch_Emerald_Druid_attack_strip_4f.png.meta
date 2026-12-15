@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 9a3d3d963cc50c843b72e66aeddfe477
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3306993159899087240
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_0
+  - first:
+      213: -1021831070905484137
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_1
+  - first:
+      213: 1400053151240920047
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_2
+  - first:
+      213: 6221544277435474962
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_3
+  - first:
+      213: 3013220938694526695
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_4
+  - first:
+      213: -3724063083171109452
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_5
+  - first:
+      213: 6691675197374389408
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_6
+  - first:
+      213: -8054459807645436866
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_7
+  - first:
+      213: 7511768763126725467
+    second: Purple_Witch_Emerald_Druid_attack_strip_4f_8
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 3
+        width: 90
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e71950e333b12d0800000000000000
+      internalID: -3306993159899087240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 3
+        width: 89
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79cb83e0e0ab1d1f0800000000000000
+      internalID: -1021831070905484137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 113
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb916a5cecfd6310800000000000000
+      internalID: 1400053151240920047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_3
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 111
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214e7e2ae8d575650800000000000000
+      internalID: 6221544277435474962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_4
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3
+        width: 112
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e608a0aa7c11d920800000000000000
+      internalID: 3013220938694526695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_5
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 3
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5a0765b58715cc0800000000000000
+      internalID: -3724063083171109452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_6
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 68
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0acdac3532b9ddc50800000000000000
+      internalID: 6691675197374389408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_7
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 60
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34f1a3ba7fc83090800000000000000
+      internalID: -8054459807645436866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_attack_strip_4f_8
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 56
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b3b0914e92f3860800000000000000
+      internalID: 7511768763126725467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple_Witch_Emerald_Druid_attack_strip_4f_0: -3306993159899087240
+      Purple_Witch_Emerald_Druid_attack_strip_4f_1: -1021831070905484137
+      Purple_Witch_Emerald_Druid_attack_strip_4f_2: 1400053151240920047
+      Purple_Witch_Emerald_Druid_attack_strip_4f_3: 6221544277435474962
+      Purple_Witch_Emerald_Druid_attack_strip_4f_4: 3013220938694526695
+      Purple_Witch_Emerald_Druid_attack_strip_4f_5: -3724063083171109452
+      Purple_Witch_Emerald_Druid_attack_strip_4f_6: 6691675197374389408
+      Purple_Witch_Emerald_Druid_attack_strip_4f_7: -8054459807645436866
+      Purple_Witch_Emerald_Druid_attack_strip_4f_8: 7511768763126725467
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

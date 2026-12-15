@@ -98,6 +98,9 @@ namespace DaniGame.Enemies
 
             if (isAttacking) return;
 
+            Transform combatTarget = AcquireCombatTarget(detectionRange + 6f);
+            if (combatTarget == null) combatTarget = playerTransform;
+            float distToTarget = combatTarget != null ? Vector2.Distance(transform.position, combatTarget.position) : float.MaxValue;
             float distToPlayer = Vector2.Distance(transform.position, playerTransform.position);
 
             // Once awakened or player enters arena, keep boss active and boss bar showing
@@ -111,7 +114,7 @@ namespace DaniGame.Enemies
                     GameUIManager.Instance.UpdateBossBar(this);
                 }
 
-                HandleBossCombat(distToPlayer);
+                HandleBossCombat(combatTarget, distToTarget);
             }
             else
             {
@@ -120,25 +123,25 @@ namespace DaniGame.Enemies
             }
         }
 
-        private void HandleBossCombat(float distToPlayer)
+        private void HandleBossCombat(Transform target, float distToTarget)
         {
-            float dirX = Mathf.Sign(playerTransform.position.x - transform.position.x);
+            float dirX = Mathf.Sign(target.position.x - transform.position.x);
             if (anim != null) anim.SetFacing(dirX > 0);
 
             // Priority 1: Fire breath ranged attack if cooldown ready
-            if (fireBreathTimer <= 0f && distToPlayer <= 22f)
+            if (fireBreathTimer <= 0f && distToTarget <= 22f)
             {
-                StartCoroutine(FireBreathRoutine(dirX));
+                StartCoroutine(FireBreathRoutine(target, dirX));
                 return;
             }
 
             // Priority 2: Stomp if in melee range
-            if (distToPlayer <= attackRange)
+            if (distToTarget <= attackRange)
             {
                 rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
                 if (stompTimer <= 0f)
                 {
-                    StartCoroutine(StompAttackRoutine(dirX));
+                    StartCoroutine(StompAttackRoutine(target, dirX));
                 }
                 else
                 {
@@ -147,13 +150,13 @@ namespace DaniGame.Enemies
             }
             else
             {
-                // Walk towards player
+                // Walk towards target
                 rb.linearVelocity = new Vector2(dirX * moveSpeed, rb.linearVelocity.y);
                 if (anim != null && anim.HasClip("walk")) anim.Play("walk");
             }
         }
 
-        private IEnumerator StompAttackRoutine(float dirX)
+        private IEnumerator StompAttackRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             stompTimer = attackCooldown;
@@ -169,17 +172,24 @@ namespace DaniGame.Enemies
             CameraFollow2D.TriggerShake(0.35f, 0.3f);
             FloatingTextManager.ShowText("STOMP!!", transform.position + Vector3.up * 2f, Color.red);
 
-            // Ground impact damage
-            if (!IsDead && playerTransform != null)
+            // Ground impact damage against Player & active Companions near stomp
+            if (!IsDead)
             {
-                float dist = Vector2.Distance(transform.position, playerTransform.position);
-                if (dist <= stompRadius)
+                if (playerTransform != null && Vector2.Distance(transform.position, playerTransform.position) <= stompRadius)
                 {
-                    var pStats = playerTransform.GetComponent<PlayerStats>();
-                    if (pStats != null)
+                    DealDamageToTarget(playerTransform, currentDamage, new Vector2(dirX * 6f, 4f));
+                }
+                var tm = TeamManager.Instance;
+                if (tm != null)
+                {
+                    var roster = tm.Roster;
+                    for (int i = 0; i < roster.Count; i++)
                     {
-                        Vector2 knockback = new Vector2(dirX * 6f, 4f);
-                        pStats.TakeDamage(currentDamage, knockback);
+                        var c = roster[i];
+                        if (c != null && c.IsActiveForCombat && Vector2.Distance(transform.position, c.transform.position) <= stompRadius + 0.5f)
+                        {
+                            c.TakeDamage(currentDamage, new Vector2(dirX * 5f, 3.5f));
+                        }
                     }
                 }
             }
@@ -188,7 +198,7 @@ namespace DaniGame.Enemies
             isAttacking = false;
         }
 
-        private IEnumerator FireBreathRoutine(float dirX)
+        private IEnumerator FireBreathRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             fireBreathTimer = isEnraged ? (fireBreathCooldown * 0.75f) : fireBreathCooldown;
@@ -204,10 +214,10 @@ namespace DaniGame.Enemies
             int fireballCount = isEnraged ? 3 : 2;
             for (int i = 0; i < fireballCount; i++)
             {
-                if (IsDead) break;
+                if (IsDead || target == null) break;
 
                 Vector3 mouthPos = transform.position + new Vector3(dirX * 1.5f, 0.25f, 0);
-                Vector2 targetDir = (playerTransform.position - mouthPos).normalized;
+                Vector2 targetDir = (target.position - mouthPos).normalized;
                 // Add slight spread
                 targetDir += new Vector2(0, (i - (fireballCount - 1) / 2f) * 0.12f);
                 targetDir.Normalize();

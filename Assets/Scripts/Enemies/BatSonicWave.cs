@@ -15,8 +15,14 @@ namespace DaniGame.Enemies
 
         public void Initialize(Vector2 dir, float waveDamage)
         {
+            Initialize(dir, waveDamage, new Color(0.75f, 0.4f, 1f, 0.95f), speed, 1.4f);
+        }
+
+        public void Initialize(Vector2 dir, float waveDamage, Color tint, float customSpeed, float scale)
+        {
             direction = dir.normalized;
             damage = waveDamage;
+            speed = customSpeed;
 
             sr = GetComponent<SpriteRenderer>();
             if (sr == null) sr = gameObject.AddComponent<SpriteRenderer>();
@@ -26,13 +32,13 @@ namespace DaniGame.Enemies
                 sr.sprite = CreateSonicWaveSprite();
             }
 
-            sr.color = new Color(0.75f, 0.4f, 1f, 0.95f);
+            sr.color = tint;
             sr.sortingOrder = 5;
 
             // Orient towards flight direction
             float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
             transform.rotation = Quaternion.Euler(0, 0, angle);
-            transform.localScale = new Vector3(1.4f, 1.4f, 1f);
+            transform.localScale = new Vector3(scale, scale, 1f);
 
             var col = GetComponent<CircleCollider2D>();
             col.isTrigger = true;
@@ -53,6 +59,15 @@ namespace DaniGame.Enemies
             {
                 Vector2 knockback = new Vector2(direction.x * 5.5f, 2.5f);
                 pStats.TakeDamage(damage, knockback);
+                Destroy(gameObject);
+                return;
+            }
+
+            var comp = collision.GetComponentInParent<CompanionAI>();
+            if (comp != null && comp.IsActiveForCombat)
+            {
+                Vector2 knockback = new Vector2(direction.x * 4.5f, 2.0f);
+                comp.TakeDamage(damage, knockback);
                 Destroy(gameObject);
             }
         }

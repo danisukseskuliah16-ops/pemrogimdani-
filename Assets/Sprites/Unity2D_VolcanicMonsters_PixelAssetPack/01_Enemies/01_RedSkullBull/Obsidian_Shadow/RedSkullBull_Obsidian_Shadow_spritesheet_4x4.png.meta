@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 67bed758674718b4aacc1c690af31e29
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8114594462501587483
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_0
+  - first:
+      213: -1875297243046582484
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_1
+  - first:
+      213: -5259545826977893747
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_2
+  - first:
+      213: 8885998968318162990
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_3
+  - first:
+      213: -4896574262596551264
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_4
+  - first:
+      213: 6187620738589170192
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_5
+  - first:
+      213: 7207490586536782594
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_6
+  - first:
+      213: 4348390931946622431
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_7
+  - first:
+      213: -774481633716928632
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_8
+  - first:
+      213: -5026570699917299666
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_9
+  - first:
+      213: -456617462413749418
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_10
+  - first:
+      213: 5638055946678835973
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_11
+  - first:
+      213: 8020555031417971874
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_12
+  - first:
+      213: -5074481263557554555
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_13
+  - first:
+      213: -5087977682637363305
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_14
+  - first:
+      213: -7106799168477567449
+    second: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 387
+        width: 100
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5bd3e445b236f80800000000000000
+      internalID: -8114594462501587483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 387
+        width: 106
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2760fbd71b99f5e0800000000000000
+      internalID: -1875297243046582484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 387
+        width: 108
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d823817cfe65207b0800000000000000
+      internalID: -5259545826977893747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 387
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28771d4bf8615b70800000000000000
+      internalID: 8885998968318162990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 259
+        width: 112
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adbc9db6afdb0cb0800000000000000
+      internalID: -4896574262596551264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 259
+        width: 114
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a92704748ded550800000000000000
+      internalID: 6187620738589170192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 259
+        width: 120
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b2f746086260460800000000000000
+      internalID: 7207490586536782594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 259
+        width: 116
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd453b8386985c30800000000000000
+      internalID: 4348390931946622431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 131
+        width: 114
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ffc39be0d7045f0800000000000000
+      internalID: -774481633716928632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 122
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20fa0194980e3ab0800000000000000
+      internalID: -5026570699917299666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 131
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653969256d4c9a9f0800000000000000
+      internalID: -456617462413749418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 131
+        width: 106
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b129503066e3e40800000000000000
+      internalID: 5638055946678835973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a4e32d6e4cbe4f60800000000000000
+      internalID: 8020555031417971874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 3
+        width: 118
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec6423d22d399b0800000000000000
+      internalID: -5074481263557554555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 3
+        width: 118
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797e841414fd369b0800000000000000
+      internalID: -5087977682637363305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Obsidian_Shadow_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 3
+        width: 120
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7266ad84fc39f5d90800000000000000
+      internalID: -7106799168477567449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_0: -8114594462501587483
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_1: -1875297243046582484
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_10: -456617462413749418
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_11: 5638055946678835973
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_12: 8020555031417971874
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_13: -5074481263557554555
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_14: -5087977682637363305
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_15: -7106799168477567449
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_2: -5259545826977893747
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_3: 8885998968318162990
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_4: -4896574262596551264
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_5: 6187620738589170192
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_6: 7207490586536782594
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_7: 4348390931946622431
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_8: -774481633716928632
+      RedSkullBull_Obsidian_Shadow_spritesheet_4x4_9: -5026570699917299666
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

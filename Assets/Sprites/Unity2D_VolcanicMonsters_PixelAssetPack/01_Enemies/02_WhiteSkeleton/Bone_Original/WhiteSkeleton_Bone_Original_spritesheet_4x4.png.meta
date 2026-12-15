@@ -1,0 +1,587 @@
+fileFormatVersion: 2
+guid: 1464342110afda34f87088ebf81c26cc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2157680446525522141
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_0
+  - first:
+      213: 2512526587225936375
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_1
+  - first:
+      213: 2364054311450017568
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_2
+  - first:
+      213: -7086015632536508888
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_3
+  - first:
+      213: -8326440595352388614
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_4
+  - first:
+      213: 7548714504716344682
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_5
+  - first:
+      213: -1084811553854444388
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_6
+  - first:
+      213: 4009584441360917065
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_7
+  - first:
+      213: 4790592616670256252
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_8
+  - first:
+      213: -4588827435296977708
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_9
+  - first:
+      213: -8595383706839150023
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_10
+  - first:
+      213: 708713240681859224
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_11
+  - first:
+      213: 8992305468232422593
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_12
+  - first:
+      213: 4419441914444798778
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_13
+  - first:
+      213: 9005007543133720038
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_14
+  - first:
+      213: 211885436968144172
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_15
+  - first:
+      213: -8475791222355152896
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_16
+  - first:
+      213: -5883494173078729093
+    second: WhiteSkeleton_Bone_Original_spritesheet_4x4_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 387
+        width: 71
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f3a06d0116e02e0800000000000000
+      internalID: -2157680446525522141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 387
+        width: 67
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f193508e994ed220800000000000000
+      internalID: 2512526587225936375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 387
+        width: 61
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f75b7fedecec020800000000000000
+      internalID: 2364054311450017568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 387
+        width: 71
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826ebc5535a69ad90800000000000000
+      internalID: -7086015632536508888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 259
+        width: 77
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afbf0a6d46a827c80800000000000000
+      internalID: -8326440595352388614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 259
+        width: 53
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dd474e8db62c860800000000000000
+      internalID: 7548714504716344682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 259
+        width: 77
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c244ca3a9f1f0f0800000000000000
+      internalID: -1084811553854444388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 259
+        width: 53
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94220444ec7e4a730800000000000000
+      internalID: 4009584441360917065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 131
+        width: 91
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c5d3c6a9a9b7240800000000000000
+      internalID: 4790592616670256252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 131
+        width: 104
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc8e8f92c53150c0800000000000000
+      internalID: -4588827435296977708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 131
+        width: 122
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9321ca51f0017b880800000000000000
+      internalID: -8595383706839150023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 131
+        width: 77
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898457effead5d900800000000000000
+      internalID: 708713240681859224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 3
+        width: 91
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4dbc91e261bcc70800000000000000
+      internalID: 8992305468232422593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 87
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b54f78103055d30800000000000000
+      internalID: 4419441914444798778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 3
+        width: 112
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edc23066a638fc70800000000000000
+      internalID: 9005007543133720038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 74
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d809baea4c0f200800000000000000
+      internalID: 211885436968144172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 54
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000b5293ac0ff5a80800000000000000
+      internalID: -8475791222355152896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WhiteSkeleton_Bone_Original_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 3
+        width: 122
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ecf8fb831a95ea0800000000000000
+      internalID: -5883494173078729093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_0: -2157680446525522141
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_1: 2512526587225936375
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_10: -8595383706839150023
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_11: 708713240681859224
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_12: 8992305468232422593
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_13: 4419441914444798778
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_14: 9005007543133720038
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_15: 211885436968144172
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_16: -8475791222355152896
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_17: -5883494173078729093
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_2: 2364054311450017568
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_3: -7086015632536508888
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_4: -8326440595352388614
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_5: 7548714504716344682
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_6: -1084811553854444388
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_7: 4009584441360917065
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_8: 4790592616670256252
+      WhiteSkeleton_Bone_Original_spritesheet_4x4_9: -4588827435296977708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

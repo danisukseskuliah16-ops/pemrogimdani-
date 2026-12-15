@@ -20,7 +20,7 @@ namespace DaniGame.Core
 
         [Header("Bounds")]
         [SerializeField] private float minX = -4f;
-        [SerializeField] private float maxX = 900f;
+        [SerializeField] private float maxX = 935f;
         [SerializeField] private float minY = -0.5f;
         [SerializeField] private float maxY = 14f;
 

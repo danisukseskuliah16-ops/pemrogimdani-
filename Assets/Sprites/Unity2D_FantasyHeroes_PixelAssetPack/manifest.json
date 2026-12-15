@@ -1,0 +1,248 @@
+{
+  "heroes": {
+    "01_Bearded_Brawler": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Classic_Original",
+        "Frost_Woodsman",
+        "Crimson_Berserker"
+      ]
+    },
+    "02_DarkHair_Rogue": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Classic_Original",
+        "Shadow_Assassin",
+        "Scarlet_Scout"
+      ]
+    },
+    "03_Crimson_Duelist": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Crimson_Original",
+        "Sapphire_Noble",
+        "Emerald_Captain"
+      ]
+    },
+    "04_Blue_Knight": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Azure_Original",
+        "Crimson_Paladin",
+        "Emerald_Sentinel"
+      ]
+    },
+    "05_Blonde_Ranger": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Forest_Original",
+        "Frost_Hunter",
+        "Autumn_Archer"
+      ]
+    },
+    "06_Purple_Witch": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Arcane_Original",
+        "Crimson_Pyromancer",
+        "Emerald_Druid"
+      ]
+    }
+  },
+  "tilesets": {
+    "Highland_Spring_Original": {
+      "grid_64px": "Highland_Spring_Original_Tileset_4x4_64px.png",
+      "grid_128px": "Highland_Spring_Original_Tileset_4x4_128px.png",
+      "tile_names": [
+        [
+          "grass_cliff_top_left",
+          "grass_cliff_top_mid",
+          "grass_cliff_top_right",
+          "stone_stairs"
+        ],
+        [
+          "cliff_wall_left",
+          "cliff_wall_center",
+          "cliff_wall_right",
+          "cliff_overhang"
+        ],
+        [
+          "floating_island_left",
+          "floating_island_mid",
+          "floating_island_right",
+          "floating_island_single"
+        ],
+        [
+          "castle_brick_mossy",
+          "castle_brick_plain",
+          "wooden_bridge",
+          "water_surface"
+        ]
+      ],
+      "props": [
+        "prop_wooden_signpost",
+        "prop_treasure_chest",
+        "prop_pine_tree",
+        "prop_stone_lantern",
+        "prop_barrel_and_crate"
+      ]
+    },
+    "Highland_Autumn_Gold": {
+      "grid_64px": "Highland_Autumn_Gold_Tileset_4x4_64px.png",
+      "grid_128px": "Highland_Autumn_Gold_Tileset_4x4_128px.png",
+      "tile_names": [
+        [
+          "grass_cliff_top_left",
+          "grass_cliff_top_mid",
+          "grass_cliff_top_right",
+          "stone_stairs"
+        ],
+        [
+          "cliff_wall_left",
+          "cliff_wall_center",
+          "cliff_wall_right",
+          "cliff_overhang"
+        ],
+        [
+          "floating_island_left",
+          "floating_island_mid",
+          "floating_island_right",
+          "floating_island_single"
+        ],
+        [
+          "castle_brick_mossy",
+          "castle_brick_plain",
+          "wooden_bridge",
+          "water_surface"
+        ]
+      ],
+      "props": [
+        "prop_wooden_signpost",
+        "prop_treasure_chest",
+        "prop_pine_tree",
+        "prop_stone_lantern",
+        "prop_barrel_and_crate"
+      ]
+    },
+    "Highland_Twilight_Frost": {
+      "grid_64px": "Highland_Twilight_Frost_Tileset_4x4_64px.png",
+      "grid_128px": "Highland_Twilight_Frost_Tileset_4x4_128px.png",
+      "tile_names": [
+        [
+          "grass_cliff_top_left",
+          "grass_cliff_top_mid",
+          "grass_cliff_top_right",
+          "stone_stairs"
+        ],
+        [
+          "cliff_wall_left",
+          "cliff_wall_center",
+          "cliff_wall_right",
+          "cliff_overhang"
+        ],
+        [
+          "floating_island_left",
+          "floating_island_mid",
+          "floating_island_right",
+          "floating_island_single"
+        ],
+        [
+          "castle_brick_mossy",
+          "castle_brick_plain",
+          "wooden_bridge",
+          "water_surface"
+        ]
+      ],
+      "props": [
+        "prop_wooden_signpost",
+        "prop_treasure_chest",
+        "prop_pine_tree",
+        "prop_stone_lantern",
+        "prop_barrel_and_crate"
+      ]
+    }
+  },
+  "backgrounds": [
+    "bg_highland_sky_day",
+    "bg_highland_sky_sunset",
+    "bg_highland_sky_night"
+  ]
+}

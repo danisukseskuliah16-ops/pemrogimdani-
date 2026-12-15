@@ -1,0 +1,691 @@
+fileFormatVersion: 2
+guid: f0fa561bcc10ebd4bb62ec5ea167ccb8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1526213853046442739
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_0
+  - first:
+      213: 534334110868984716
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_1
+  - first:
+      213: -3141615842072795667
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_2
+  - first:
+      213: -6526884925698601716
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_3
+  - first:
+      213: 2176738680194621887
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_4
+  - first:
+      213: 7737598524036177655
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_5
+  - first:
+      213: -4577711759781478261
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_6
+  - first:
+      213: -7367734765784997851
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_7
+  - first:
+      213: -1291299140970437224
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_8
+  - first:
+      213: -5271228926960715379
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_9
+  - first:
+      213: -2502848962848275435
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_10
+  - first:
+      213: -4970348187381015351
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_11
+  - first:
+      213: -9127795946161718901
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_12
+  - first:
+      213: -1675541030894227465
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_13
+  - first:
+      213: -5167760508509281392
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_14
+  - first:
+      213: 6918611297396805058
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_15
+  - first:
+      213: 1953117580815488597
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_16
+  - first:
+      213: -1028497234230832451
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_17
+  - first:
+      213: -8176613599959207846
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_18
+  - first:
+      213: 3322520152805393831
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_19
+  - first:
+      213: 1621647418675368247
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_20
+  - first:
+      213: -6466416852765322333
+    second: Purple_Witch_Emerald_Druid_spritesheet_4x4_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa0d12c9633e2510800000000000000
+      internalID: 1526213853046442739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8358b5fa065a6700800000000000000
+      internalID: 534334110868984716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de5e280690db664d0800000000000000
+      internalID: -3141615842072795667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 387
+        width: 77
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d02e1bdb8db65a0800000000000000
+      internalID: -6526884925698601716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 259
+        width: 89
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb16ad9fb44553e10800000000000000
+      internalID: 2176738680194621887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 259
+        width: 87
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe53cfacd8716b60800000000000000
+      internalID: 7737598524036177655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 259
+        width: 87
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c8128863b870c0800000000000000
+      internalID: -4577711759781478261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 259
+        width: 87
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520e616344c80c990800000000000000
+      internalID: -7367734765784997851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 131
+        width: 90
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895a0bbd542641ee0800000000000000
+      internalID: -1291299140970437224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 131
+        width: 89
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d893eb61835d8d6b0800000000000000
+      internalID: -5271228926960715379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 241
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51449f20128144dd0800000000000000
+      internalID: -2502848962848275435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 239
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ccd52958a6c50bb0800000000000000
+      internalID: -4970348187381015351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 131
+        width: 112
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89b7c6b2fd835180800000000000000
+      internalID: -9127795946161718901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 131
+        width: 98
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff25fe4f484fb8e0800000000000000
+      internalID: -1675541030894227465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 196
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093230e823d6848b0800000000000000
+      internalID: -5167760508509281392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 188
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd47509158d30060800000000000000
+      internalID: 6918611297396805058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_16
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 184
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 556d319771eda1b10800000000000000
+      internalID: 1953117580815488597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_17
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 3
+        width: 100
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db21335f63b0ab1f0800000000000000
+      internalID: -1028497234230832451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_18
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 3
+        width: 63
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50bdcc9045d68e80800000000000000
+      internalID: -8176613599959207846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_19
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 13
+        width: 102
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a5ca0bb976fb1e20800000000000000
+      internalID: 3322520152805393831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_20
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 3
+        width: 108
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73113154cbf318610800000000000000
+      internalID: 1621647418675368247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Purple_Witch_Emerald_Druid_spritesheet_4x4_21
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 3
+        width: 114
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3d259022ca246a0800000000000000
+      internalID: -6466416852765322333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_0: 1526213853046442739
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_1: 534334110868984716
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_10: -2502848962848275435
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_11: -4970348187381015351
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_12: -9127795946161718901
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_13: -1675541030894227465
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_14: -5167760508509281392
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_15: 6918611297396805058
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_16: 1953117580815488597
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_17: -1028497234230832451
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_18: -8176613599959207846
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_19: 3322520152805393831
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_2: -3141615842072795667
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_20: 1621647418675368247
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_21: -6466416852765322333
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_3: -6526884925698601716
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_4: 2176738680194621887
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_5: 7737598524036177655
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_6: -4577711759781478261
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_7: -7367734765784997851
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_8: -1291299140970437224
+      Purple_Witch_Emerald_Druid_spritesheet_4x4_9: -5271228926960715379
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

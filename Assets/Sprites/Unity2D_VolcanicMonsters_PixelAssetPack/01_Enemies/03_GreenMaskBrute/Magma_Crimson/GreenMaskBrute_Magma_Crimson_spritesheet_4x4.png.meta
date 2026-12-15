@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 6af0ada8972cdfc4e9aa1c7f7b50e194
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9169746916117164792
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_0
+  - first:
+      213: 307607563518049199
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_1
+  - first:
+      213: 890138468511328550
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_2
+  - first:
+      213: -6551532152129253947
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_3
+  - first:
+      213: 6171380950234676183
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_4
+  - first:
+      213: -1612013297274538952
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_5
+  - first:
+      213: 2276154667477953875
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_6
+  - first:
+      213: 688523745270473439
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_7
+  - first:
+      213: 7935565254617754391
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_8
+  - first:
+      213: 3053654827488266731
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_9
+  - first:
+      213: -6891384220305191993
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_10
+  - first:
+      213: 2171769546386373037
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_11
+  - first:
+      213: 6815815500337151557
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_12
+  - first:
+      213: -4330978487833393536
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_13
+  - first:
+      213: -1938781322861177413
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_14
+  - first:
+      213: 8295680422573840004
+    second: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 387
+        width: 81
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2b56f9c3c714f70800000000000000
+      internalID: 9169746916117164792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 387
+        width: 107
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab77b10377d44400800000000000000
+      internalID: 307607563518049199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 387
+        width: 109
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629278098386a5c00800000000000000
+      internalID: 890138468511328550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 387
+        width: 81
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd09c918384415a0800000000000000
+      internalID: -6551532152129253947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 259
+        width: 109
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbb950e64625a550800000000000000
+      internalID: 6171380950234676183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 259
+        width: 101
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 834beba627af0a9e0800000000000000
+      internalID: -1612013297274538952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 259
+        width: 81
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35deed84c96869f10800000000000000
+      internalID: 2276154667477953875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 259
+        width: 76
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2a448c2b02e8900800000000000000
+      internalID: 688523745270473439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 131
+        width: 114
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b6c6dfd8ac02e60800000000000000
+      internalID: 7935565254617754391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 131
+        width: 96
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be9481bf2e2c06a20800000000000000
+      internalID: 3053654827488266731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 131
+        width: 102
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb0af15092ec50a0800000000000000
+      internalID: -6891384220305191993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 131
+        width: 94
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9fe5a55eca32e10800000000000000
+      internalID: 2171769546386373037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 3
+        width: 112
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e7238f514a69e50800000000000000
+      internalID: 6815815500337151557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 3
+        width: 117
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08605d6030645e3c0800000000000000
+      internalID: -4330978487833393536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 3
+        width: 104
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb592b1b8a01815e0800000000000000
+      internalID: -1938781322861177413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GreenMaskBrute_Magma_Crimson_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 3
+        width: 120
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4861da5546d202370800000000000000
+      internalID: 8295680422573840004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_0: 9169746916117164792
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_1: 307607563518049199
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_10: -6891384220305191993
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_11: 2171769546386373037
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_12: 6815815500337151557
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_13: -4330978487833393536
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_14: -1938781322861177413
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_15: 8295680422573840004
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_2: 890138468511328550
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_3: -6551532152129253947
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_4: 6171380950234676183
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_5: -1612013297274538952
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_6: 2276154667477953875
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_7: 688523745270473439
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_8: 7935565254617754391
+      GreenMaskBrute_Magma_Crimson_spritesheet_4x4_9: 3053654827488266731
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

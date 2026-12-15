@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 7fd123be921db8d459746258004c24f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3479658171373915587
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_0
+  - first:
+      213: -713289591480530836
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_1
+  - first:
+      213: 5246852251638794674
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_2
+  - first:
+      213: 2289008102091146377
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_3
+  - first:
+      213: -7317218356778686203
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_4
+  - first:
+      213: 3742507051792198700
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_5
+  - first:
+      213: -6821093377084830457
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_6
+  - first:
+      213: 6901025244475838223
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_7
+  - first:
+      213: 235099346205075614
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_8
+  - first:
+      213: 6231640098379647654
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_9
+  - first:
+      213: 89424720663177928
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_10
+  - first:
+      213: 1309347667330758068
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_11
+  - first:
+      213: 7258268046633436029
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_12
+  - first:
+      213: 8214381692729788245
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_13
+  - first:
+      213: 3448120362942609647
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_14
+  - first:
+      213: 6719771333870257291
+    second: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 387
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd078cbbaa3a4030800000000000000
+      internalID: 3479658171373915587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 387
+        width: 73
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68c1dd45e2e916f0800000000000000
+      internalID: -713289591480530836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 387
+        width: 73
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b983e7e25090d840800000000000000
+      internalID: 5246852251638794674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 387
+        width: 73
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984422dbdb034cf10800000000000000
+      internalID: 2289008102091146377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5092d3c3ca4047a90800000000000000
+      internalID: -7317218356778686203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ce77fb55e00f330800000000000000
+      internalID: 3742507051792198700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 259
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70dc61796bb9651a0800000000000000
+      internalID: -6821093377084830457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 259
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f4cfa85ed55cf50800000000000000
+      internalID: 6901025244475838223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 131
+        width: 89
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98ea791c9d334300800000000000000
+      internalID: 235099346205075614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 122
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aacfff17ab3b7650800000000000000
+      internalID: 6231640098379647654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 131
+        width: 98
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca64454f43bd3100800000000000000
+      internalID: 89424720663177928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 131
+        width: 71
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b57cb624ccbb2210800000000000000
+      internalID: 1309347667330758068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 3
+        width: 69
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73872c155c8ab460800000000000000
+      internalID: 7258268046633436029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 3
+        width: 83
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55781acb0a85ff170800000000000000
+      internalID: 8214381692729788245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 3
+        width: 89
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe83cff733f2adf20800000000000000
+      internalID: 3448120362942609647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crimson_Duelist_Emerald_Captain_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 3
+        width: 106
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84803fdc6c614d50800000000000000
+      internalID: 6719771333870257291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_0: 3479658171373915587
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_1: -713289591480530836
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_10: 89424720663177928
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_11: 1309347667330758068
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_12: 7258268046633436029
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_13: 8214381692729788245
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_14: 3448120362942609647
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_15: 6719771333870257291
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_2: 5246852251638794674
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_3: 2289008102091146377
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_4: -7317218356778686203
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_5: 3742507051792198700
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_6: -6821093377084830457
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_7: 6901025244475838223
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_8: 235099346205075614
+      Crimson_Duelist_Emerald_Captain_spritesheet_4x4_9: 6231640098379647654
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

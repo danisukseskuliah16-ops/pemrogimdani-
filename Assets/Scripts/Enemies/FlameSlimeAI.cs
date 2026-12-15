@@ -69,11 +69,12 @@ namespace DaniGame.Enemies
 
             if (isAttacking) return;
 
-            float distToPlayer = Vector2.Distance(transform.position, playerTransform.position);
+            Transform target = AcquireCombatTarget(detectionRange);
+            float distToTarget = target != null ? Vector2.Distance(transform.position, target.position) : float.MaxValue;
 
-            if (distToPlayer <= detectionRange)
+            if (target != null && distToTarget <= detectionRange)
             {
-                HandleSlimeCombat(distToPlayer);
+                HandleSlimeCombat(target, distToTarget);
             }
             else
             {
@@ -81,9 +82,9 @@ namespace DaniGame.Enemies
             }
         }
 
-        private void HandleSlimeCombat(float distToPlayer)
+        private void HandleSlimeCombat(Transform target, float distToPlayer)
         {
-            float dirX = Mathf.Sign(playerTransform.position.x - transform.position.x);
+            float dirX = Mathf.Sign(target.position.x - transform.position.x);
             if (anim != null) anim.SetFacing(dirX > 0);
 
             if (distToPlayer > attackRange)
@@ -115,11 +116,11 @@ namespace DaniGame.Enemies
                 {
                     if (Random.value < 0.4f)
                     {
-                        StartCoroutine(FlameBurstSkillRoutine(dirX));
+                        StartCoroutine(FlameBurstSkillRoutine(target, dirX));
                     }
                     else
                     {
-                        StartCoroutine(SlimeLungeAttackRoutine(dirX));
+                        StartCoroutine(SlimeLungeAttackRoutine(target, dirX));
                     }
                 }
                 else
@@ -129,7 +130,7 @@ namespace DaniGame.Enemies
             }
         }
 
-        private IEnumerator SlimeLungeAttackRoutine(float dirX)
+        private IEnumerator SlimeLungeAttackRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             attackTimer = attackCooldown;
@@ -148,17 +149,13 @@ namespace DaniGame.Enemies
 
             yield return new WaitForSeconds(0.25f);
 
-            if (!IsDead && playerTransform != null)
+            if (!IsDead && target != null)
             {
-                float currentDist = Vector2.Distance(transform.position, playerTransform.position);
+                float currentDist = Vector2.Distance(transform.position, target.position);
                 if (currentDist <= attackRange + 0.8f)
                 {
-                    var pStats = playerTransform.GetComponent<PlayerStats>();
-                    if (pStats != null && !pStats.isDead)
-                    {
-                        Vector2 knockback = new Vector2(dirX * 6.5f, 3.0f);
-                        pStats.TakeDamage(currentDamage, knockback);
-                    }
+                    Vector2 knockback = new Vector2(dirX * 6.5f, 3.0f);
+                    DealDamageToTarget(target, currentDamage, knockback);
                 }
             }
 
@@ -166,7 +163,7 @@ namespace DaniGame.Enemies
             isAttacking = false;
         }
 
-        private IEnumerator FlameBurstSkillRoutine(float dirX)
+        private IEnumerator FlameBurstSkillRoutine(Transform target, float dirX)
         {
             isAttacking = true;
             attackTimer = attackCooldown;
@@ -182,19 +179,14 @@ namespace DaniGame.Enemies
 
             yield return new WaitForSeconds(0.35f);
 
-            if (!IsDead && playerTransform != null)
+            if (!IsDead)
             {
-                // Flame impact burst around slime
-                Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, 2.2f);
-                foreach (var hit in hits)
+                if (target != null && Vector2.Distance(transform.position, target.position) <= 2.4f)
                 {
-                    var pStats = hit.GetComponentInParent<PlayerStats>();
-                    if (pStats != null && !pStats.isDead)
+                    Vector2 knockback = new Vector2(dirX * 5.5f, 3.5f);
+                    if (DealDamageToTarget(target, currentDamage * 1.15f, knockback))
                     {
-                        Vector2 knockback = new Vector2(dirX * 5.5f, 3.5f);
-                        pStats.TakeDamage(currentDamage * 1.15f, knockback);
-                        FloatingTextManager.ShowText("🔥 Burn!", playerTransform.position + Vector3.up * 1.2f, new Color(1f, 0.45f, 0.1f, 1f));
-                        break;
+                        FloatingTextManager.ShowText("🔥 Burn!", target.position + Vector3.up * 1.2f, new Color(1f, 0.45f, 0.1f, 1f));
                     }
                 }
             }

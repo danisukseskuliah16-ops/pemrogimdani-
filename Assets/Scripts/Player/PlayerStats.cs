@@ -17,6 +17,10 @@ namespace DaniGame.Player
         [SerializeField] private int skillLevel = 1;
         [SerializeField] private int gold = 0;
 
+        [Header("Stage 2 Crystal Requirement")]
+        [SerializeField] private int crystals = 0;
+        [SerializeField] private int requiredCrystalsForStage2 = 3;
+
         [Header("Defense & Guard")]
         [Range(0f, 1f)] public float blockDamageReduction = 0.85f;
         public bool isBlocking = false;
@@ -25,6 +29,7 @@ namespace DaniGame.Player
 
         public event Action<float, float> OnHealthChanged;
         public event Action<int> OnGoldChanged;
+        public event Action<int, int> OnCrystalsChanged;
         public event Action OnPlayerDied;
         public event Action OnPlayerRespawn;
 
@@ -37,6 +42,10 @@ namespace DaniGame.Player
         public float AttackDamage => baseAttackDamage;
         public int SkillLevel => skillLevel;
         public int Gold => gold;
+        public int Crystals => crystals;
+        public int RequiredCrystalsForStage2 => requiredCrystalsForStage2;
+        public bool HasAllStage2Crystals => crystals >= requiredCrystalsForStage2;
+        public Vector3 SpawnPoint => spawnPoint;
 
         private void Awake()
         {
@@ -57,6 +66,7 @@ namespace DaniGame.Player
         {
             OnHealthChanged?.Invoke(currentHealth, maxHealth);
             OnGoldChanged?.Invoke(gold);
+            OnCrystalsChanged?.Invoke(crystals, requiredCrystalsForStage2);
         }
 
         public void TakeDamage(float damage, Vector2 knockback)
@@ -103,6 +113,12 @@ namespace DaniGame.Player
             gold += amount;
             OnGoldChanged?.Invoke(gold);
             UI.FloatingTextManager.ShowText($"+{amount} Gold", transform.position + Vector3.up * 1.5f, Color.yellow);
+        }
+
+        public void AddCrystal(int amount = 1)
+        {
+            crystals = Mathf.Max(0, crystals + amount);
+            OnCrystalsChanged?.Invoke(crystals, requiredCrystalsForStage2);
         }
 
         public bool SpendGold(int amount)

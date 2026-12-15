@@ -47,6 +47,7 @@ namespace DaniGame.EditorTools
             SetupEnemies();
             SetupShops();
             SetupCamera();
+            Stage2BuilderEditor.EnsureStage2Built(forceRebuild: false, showDialog: false);
 
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene);
@@ -67,6 +68,7 @@ namespace DaniGame.EditorTools
             EnsureComponent<WaveManager>(gm);
             EnsureComponent<ShopManager>(gm);
             EnsureComponent<FloatingTextManager>(gm);
+            EnsureComponent<TeamManager>(gm);
         }
 
         private static void SetupGround()
@@ -143,6 +145,7 @@ namespace DaniGame.EditorTools
                 LoadSkeletonAnimations(anim, "White");
 
                 EnsureComponent<SkeletonMeleeAI>(e1);
+                GroundSnapUtility.SnapColliderAndTransformToGround(e1);
             }
 
             // Enemy 2: Kobold Warrior (height 4.0 units, feet at -2.0)
@@ -154,13 +157,14 @@ namespace DaniGame.EditorTools
                 rb.constraints = RigidbodyConstraints2D.FreezeRotation;
 
                 var col = EnsureComponent<BoxCollider2D>(e2);
-                col.size = new Vector2(1.0f, 3.6f);
-                col.offset = new Vector2(0f, -0.15f);
+                col.size = new Vector2(1.0f, 3.1f);
+                col.offset = new Vector2(0f, -0.10f);
 
                 var anim = EnsureComponent<FrameAnimation2D>(e2);
                 LoadKoboldAnimations(anim);
 
                 EnsureComponent<KoboldWarriorAI>(e2);
+                GroundSnapUtility.SnapColliderAndTransformToGround(e2);
             }
 
             // Enemy 3: Yellow Skeleton
@@ -179,6 +183,7 @@ namespace DaniGame.EditorTools
                 LoadSkeletonAnimations(anim, "Yellow");
 
                 EnsureComponent<SkeletonMeleeAI>(e3);
+                GroundSnapUtility.SnapColliderAndTransformToGround(e3);
             }
 
             // Boss: Dragon Boss
@@ -191,13 +196,14 @@ namespace DaniGame.EditorTools
                 rb.mass = 12f;
 
                 var col = EnsureComponent<BoxCollider2D>(boss);
-                col.size = new Vector2(5.5f, 4.5f);
-                col.offset = new Vector2(0f, 0.5f);
+                col.size = new Vector2(7.5f, 9.5f);
+                col.offset = new Vector2(0f, 4.75f);
 
                 var anim = EnsureComponent<FrameAnimation2D>(boss);
                 LoadDragonBossAnimations(anim);
 
                 EnsureComponent<DragonBossAI>(boss);
+                GroundSnapUtility.SnapColliderAndTransformToGround(boss);
             }
         }
 
@@ -241,7 +247,11 @@ namespace DaniGame.EditorTools
         private static void SetupShops()
         {
             SetupShopTrigger("rumah checkpoint", 8.5f, "Toko Pemula & Checkpoint");
-            SetupShopTrigger("rumah checkpoint (1)", 8.5f, "Toko Akhir & Sanctuary");
+            SetupShopTrigger("rumah checkpoint (1)", 8.5f, "Toko Gerbang Mistik & Checkpoint");
+            SetupShopTrigger("rumah checkpoint_stage2_mid", 8.5f, "Pos Hutan Mistik & Checkpoint");
+            SetupShopTrigger("rumah checkpoint_stage2_boss", 8.5f, "Sanctuary Kuil Petir & Checkpoint");
+            SetupShopTrigger("rumah checkpoint_stage3_start", 8.5f, "Pos Ngarai Obsidian & Checkpoint");
+            SetupShopTrigger("rumah checkpoint_stage3_boss", 8.5f, "Kuil Raja Obsidian & Checkpoint");
             SetupShopTrigger("shop1", 6.5f, "Toko Hutan Tengah");
             SetupShopTrigger("shop2", 6.5f, "Toko Pos Terdepan");
         }

@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: ef45c35466b7e06408c353ed72f901ee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2526869527543498945
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_0
+  - first:
+      213: 406432913852046902
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_1
+  - first:
+      213: -4110856602584240361
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_2
+  - first:
+      213: 7712084051855825447
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_3
+  - first:
+      213: -8341705758758768237
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_4
+  - first:
+      213: -639109572095323735
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_5
+  - first:
+      213: 4302497968525680896
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_6
+  - first:
+      213: 5178186077279336927
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_7
+  - first:
+      213: 3603381817309424654
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_8
+  - first:
+      213: 1572609717223513212
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_9
+  - first:
+      213: -511873625848126077
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_10
+  - first:
+      213: 7615276555079092859
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_11
+  - first:
+      213: -393335667724349712
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_12
+  - first:
+      213: -7385951365504253772
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_13
+  - first:
+      213: 6819656175966890269
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_14
+  - first:
+      213: 740082664663423268
+    second: RedSkullBull_Molten_Gold_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 387
+        width: 100
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c84df6827e311320800000000000000
+      internalID: 2526869527543498945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 387
+        width: 106
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e9d2fe490f3a500800000000000000
+      internalID: 406432913852046902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 387
+        width: 108
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71fa56043bd43f6c0800000000000000
+      internalID: -4110856602584240361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 387
+        width: 102
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a52d4b593d60b60800000000000000
+      internalID: 7712084051855825447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 259
+        width: 112
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3917a540fce4c3c80800000000000000
+      internalID: -8341705758758768237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 259
+        width: 114
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1d4b6fa3d6127f0800000000000000
+      internalID: -639109572095323735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 259
+        width: 120
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00120d45b1b85bb30800000000000000
+      internalID: 4302497968525680896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 259
+        width: 116
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9bb155dcc9cd740800000000000000
+      internalID: 5178186077279336927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 131
+        width: 114
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c64dadba8c10230800000000000000
+      internalID: 3603381817309424654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 131
+        width: 122
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c5f6da43803d510800000000000000
+      internalID: 1572609717223513212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 131
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3856e6936a575e8f0800000000000000
+      internalID: -511873625848126077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 131
+        width: 106
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a89dbeda5eea960800000000000000
+      internalID: 7615276555079092859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3
+        width: 102
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe8ccf4b479a8af0800000000000000
+      internalID: -393335667724349712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 3
+        width: 118
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0cec29d54df7990800000000000000
+      internalID: -7385951365504253772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 3
+        width: 118
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d192ec2f82944ae50800000000000000
+      internalID: 6819656175966890269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RedSkullBull_Molten_Gold_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 3
+        width: 120
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42910bb234d454a00800000000000000
+      internalID: 740082664663423268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RedSkullBull_Molten_Gold_spritesheet_4x4_0: 2526869527543498945
+      RedSkullBull_Molten_Gold_spritesheet_4x4_1: 406432913852046902
+      RedSkullBull_Molten_Gold_spritesheet_4x4_10: -511873625848126077
+      RedSkullBull_Molten_Gold_spritesheet_4x4_11: 7615276555079092859
+      RedSkullBull_Molten_Gold_spritesheet_4x4_12: -393335667724349712
+      RedSkullBull_Molten_Gold_spritesheet_4x4_13: -7385951365504253772
+      RedSkullBull_Molten_Gold_spritesheet_4x4_14: 6819656175966890269
+      RedSkullBull_Molten_Gold_spritesheet_4x4_15: 740082664663423268
+      RedSkullBull_Molten_Gold_spritesheet_4x4_2: -4110856602584240361
+      RedSkullBull_Molten_Gold_spritesheet_4x4_3: 7712084051855825447
+      RedSkullBull_Molten_Gold_spritesheet_4x4_4: -8341705758758768237
+      RedSkullBull_Molten_Gold_spritesheet_4x4_5: -639109572095323735
+      RedSkullBull_Molten_Gold_spritesheet_4x4_6: 4302497968525680896
+      RedSkullBull_Molten_Gold_spritesheet_4x4_7: 5178186077279336927
+      RedSkullBull_Molten_Gold_spritesheet_4x4_8: 3603381817309424654
+      RedSkullBull_Molten_Gold_spritesheet_4x4_9: 1572609717223513212
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

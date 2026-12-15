@@ -1,0 +1,206 @@
+{
+  "characters": {
+    "01_RedSkullBull": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Crimson_Original",
+        "Obsidian_Shadow",
+        "Molten_Gold"
+      ]
+    },
+    "02_WhiteSkeleton": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Bone_Original",
+        "Cursed_Jade",
+        "Volcanic_Ash"
+      ]
+    },
+    "03_GreenMaskBrute": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Moss_Original",
+        "Magma_Crimson",
+        "Abyss_Indigo"
+      ]
+    },
+    "04_PinkSkullDemon": {
+      "cell_size": [
+        128,
+        128
+      ],
+      "grid": [
+        4,
+        4
+      ],
+      "animations": [
+        "idle",
+        "walk",
+        "attack",
+        "death"
+      ],
+      "variants": [
+        "Magenta_Original",
+        "Inferno_Flame",
+        "Venom_Teal"
+      ]
+    }
+  },
+  "tilesets": {
+    "Volcanic_Lava_Original": {
+      "grid_64px": "Volcanic_Lava_Original_Tileset_4x4_64px.png",
+      "grid_128px": "Volcanic_Lava_Original_Tileset_4x4_128px.png",
+      "tile_names": [
+        [
+          "ground_top_left",
+          "ground_top_mid",
+          "ground_top_right",
+          "ground_corner_step"
+        ],
+        [
+          "wall_left",
+          "wall_center",
+          "wall_right",
+          "ceiling_lava_drip"
+        ],
+        [
+          "platform_left",
+          "platform_mid",
+          "platform_right",
+          "platform_single"
+        ],
+        [
+          "lava_bubbling",
+          "lava_surface",
+          "lava_molten",
+          "lava_deep"
+        ]
+      ],
+      "props": [
+        "prop_stone_pillar",
+        "prop_lava_spikes",
+        "prop_skull_pile",
+        "prop_obsidian_crystal",
+        "prop_lava_rubble"
+      ]
+    },
+    "Cursed_Poison_Green": {
+      "grid_64px": "Cursed_Poison_Green_Tileset_4x4_64px.png",
+      "grid_128px": "Cursed_Poison_Green_Tileset_4x4_128px.png",
+      "tile_names": [
+        [
+          "ground_top_left",
+          "ground_top_mid",
+          "ground_top_right",
+          "ground_corner_step"
+        ],
+        [
+          "wall_left",
+          "wall_center",
+          "wall_right",
+          "ceiling_lava_drip"
+        ],
+        [
+          "platform_left",
+          "platform_mid",
+          "platform_right",
+          "platform_single"
+        ],
+        [
+          "lava_bubbling",
+          "lava_surface",
+          "lava_molten",
+          "lava_deep"
+        ]
+      ],
+      "props": [
+        "prop_stone_pillar",
+        "prop_lava_spikes",
+        "prop_skull_pile",
+        "prop_obsidian_crystal",
+        "prop_lava_rubble"
+      ]
+    },
+    "Void_Obsidian_Purple": {
+      "grid_64px": "Void_Obsidian_Purple_Tileset_4x4_64px.png",
+      "grid_128px": "Void_Obsidian_Purple_Tileset_4x4_128px.png",
+      "tile_names": [
+        [
+          "ground_top_left",
+          "ground_top_mid",
+          "ground_top_right",
+          "ground_corner_step"
+        ],
+        [
+          "wall_left",
+          "wall_center",
+          "wall_right",
+          "ceiling_lava_drip"
+        ],
+        [
+          "platform_left",
+          "platform_mid",
+          "platform_right",
+          "platform_single"
+        ],
+        [
+          "lava_bubbling",
+          "lava_surface",
+          "lava_molten",
+          "lava_deep"
+        ]
+      ],
+      "props": [
+        "prop_stone_pillar",
+        "prop_lava_spikes",
+        "prop_skull_pile",
+        "prop_obsidian_crystal",
+        "prop_lava_rubble"
+      ]
+    }
+  },
+  "backgrounds": [
+    "bg_volcanic_canyon_sunset",
+    "bg_volcanic_canyon_eclipse",
+    "bg_volcanic_canyon_toxic"
+  ]
+}

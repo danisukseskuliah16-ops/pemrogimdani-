@@ -1,0 +1,535 @@
+fileFormatVersion: 2
+guid: 3ee9897976247b04f8a589028d072a8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6818572535047069839
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_0
+  - first:
+      213: -615556210296840520
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_1
+  - first:
+      213: 4910173544100950325
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_2
+  - first:
+      213: -5643965098500256291
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_3
+  - first:
+      213: -2750106528921815377
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_4
+  - first:
+      213: 6935744937480141713
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_5
+  - first:
+      213: 976557951056579769
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_6
+  - first:
+      213: 962965085356115034
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_7
+  - first:
+      213: 7140828801341413061
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_8
+  - first:
+      213: 4484662900754530831
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_9
+  - first:
+      213: 8306970470253792235
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_10
+  - first:
+      213: -9150271336029409992
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_11
+  - first:
+      213: -8203642907926743572
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_12
+  - first:
+      213: 6109563238464951979
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_13
+  - first:
+      213: 5266590315285848891
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_14
+  - first:
+      213: 3526153514854365395
+    second: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_0
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 387
+        width: 65
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8027b2289f60ae50800000000000000
+      internalID: 6818572535047069839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_1
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 387
+        width: 63
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8be98f953ea1577f0800000000000000
+      internalID: -615556210296840520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_2
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 387
+        width: 57
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53178a9b2d0742440800000000000000
+      internalID: 4910173544100950325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_3
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 387
+        width: 61
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd803b55ab9ca1b0800000000000000
+      internalID: -5643965098500256291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_4
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 259
+        width: 75
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6f121cea8a5d9d0800000000000000
+      internalID: -2750106528921815377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_5
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 259
+        width: 61
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19bb7330647b04060800000000000000
+      internalID: 6935744937480141713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_6
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 259
+        width: 79
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc8f4f484e6d8d00800000000000000
+      internalID: 976557951056579769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_7
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 259
+        width: 81
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5441c3a4a32d5d00800000000000000
+      internalID: 962965085356115034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 131
+        width: 89
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c655d906f1591360800000000000000
+      internalID: 7140828801341413061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_9
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 131
+        width: 100
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02c8d0c529bc3e30800000000000000
+      internalID: 4484662900754530831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_10
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 131
+        width: 122
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb032761a9484370800000000000000
+      internalID: 8306970470253792235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_11
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 131
+        width: 89
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d278933b4b30180800000000000000
+      internalID: -9150271336029409992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_12
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 3
+        width: 73
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce5bfd07d3ec62e80800000000000000
+      internalID: -8203642907926743572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_13
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 3
+        width: 87
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba61d71456789c450800000000000000
+      internalID: 6109563238464951979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_14
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 3
+        width: 100
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b332028fcffa61940800000000000000
+      internalID: 5266590315285848891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_15
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 3
+        width: 112
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8b36c70f96fe030800000000000000
+      internalID: 3526153514854365395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_0: 6818572535047069839
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_1: -615556210296840520
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_10: 8306970470253792235
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_11: -9150271336029409992
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_12: -8203642907926743572
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_13: 6109563238464951979
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_14: 5266590315285848891
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_15: 3526153514854365395
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_2: 4910173544100950325
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_3: -5643965098500256291
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_4: -2750106528921815377
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_5: 6935744937480141713
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_6: 976557951056579769
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_7: 962965085356115034
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_8: 7140828801341413061
+      DarkHair_Rogue_Scarlet_Scout_spritesheet_4x4_9: 4484662900754530831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
